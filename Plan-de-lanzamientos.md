@@ -14,8 +14,8 @@ Tras la reunión de puesta en marcha del proyecto, los roles definitivos que se 
 #Definiciones de hecho
 - Todo el equipo de desarrollo pre-verifica los criterios de satisfacción (10 minutos).
 - El producto ha sido incluido en la rama master del repositorio de la organización y supera todos los test de integración y automáticos con TravisCI, siguiendo un *[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)* (10 minutos).
-- Tanto código de producto como su API están correctamente documentados siguiendo los estándares definidos en [REF] (10 minutos).
-- El código del producto sigue los estándares de codificación definidos en [REF] (5 minutos).
+- Tanto código de producto como su API están correctamente documentados siguiendo los estándares definidos en el documento de [estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares) (10 minutos).
+- El código del producto sigue los estándares de codificación definidos en el documento de [estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares) (5 minutos).
 - Los nombres de las variables, métodos y clases tienen que ser mínimamente descriptivos, así como guardar una consistencia semántica entre las distintas capas de implementación si se refieren al mismo concepto.
 
 <a name="pila" />
