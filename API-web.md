@@ -1,8 +1,8 @@
 #API web
-1. <a href="#roles">Sign Up/a>
-2. <a href="#hecho">Sign In</a>
+1. <a href="#signUp">Sign Up/a>
+2. <a href="#signIn">Sign In</a>
 
-<a name="roles" />
+<a name="signUp" />
 # Sign Up
 POST /signUp
 **Request headers:**
@@ -15,7 +15,7 @@ Status 200: | Status 404:
 ----------- | -----------
 `{ "user":"", "email":"" }` | A string with a description message.
 
-<a name="roles" />
+<a name="signIn" />
 # Sign In
 POST /signIn
 **Request headers:**
