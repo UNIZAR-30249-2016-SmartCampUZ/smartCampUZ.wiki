@@ -11,4 +11,4 @@
 <a name="12" />
 ##1.2 Visión general del sistema - Vista de CyC
 <a name="13" />
-###1.3 Despliegue - Vista de distribución
+##1.3 Despliegue - Vista de distribución
