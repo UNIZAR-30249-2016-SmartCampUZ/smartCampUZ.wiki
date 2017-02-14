@@ -1,5 +1,5 @@
 #API web
-1. <a href="#signUp">Sign Up/a>
+1. <a href="#signUp">Sign Up</a>
 2. <a href="#signIn">Sign In</a>
 
 <a name="signUp" />
