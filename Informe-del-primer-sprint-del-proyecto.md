@@ -92,15 +92,3 @@ Estado actual    | Entrada de la pila |
 X | **Registro (2):**
 X | **Inicio de sesión (3):**
 
-<a name="25" />
-##2.5 Estado de la aplicación en el primer sprint
-<a name="26" />
-##2.6 Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
-<a name="261" />
-###2.6.1 Modelo de datos - Vista de módulos
-<a name="262" />
-###2.6.2 Visión general del sistema - Vista de CyC
-<a name="263" />
-###2.6.3 Despliegue - Vista de distribución
-<a name="3" />
-#3 Proceso
