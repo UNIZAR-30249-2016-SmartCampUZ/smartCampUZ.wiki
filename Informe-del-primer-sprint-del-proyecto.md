@@ -34,11 +34,12 @@ El equipo del proyecto está formado por cuatro miembros: Rubén Moreno Jimeno, 
 - **Dueño del producto:** Rubén Béjar
 - **Scrum master:** Sergio Martín
 - **Equipo de desarrollo:** Rubén Moreno, Sergio Martín, Iñigo Gascón y Catalin Dumitrache
+
 Dado que es un equipo multidisciplinar en el que cada uno de los miembros domina lenguajes distintos de programación, se ha decidido que cada uno de ellos se encargue de unos temas en específico:
-- Rubén Moreno Jimeno: Front-end Developer, Configuration Manager, Graphical Designer, Testing Engineer.
-- Iñigo Gascón Royo: Back-end Developer, Testing Engineer, Quality Assurance, Configuration Manager.
-- Sergio Martín Segura: Back-end Developer, Testing Engineer.
-- Catalin Constantine Dumitrache: Front-end Developer, Back-end Developer, Testing Engineer.
+- **Rubén Moreno Jimeno:** Front-end Developer, Configuration Manager, Graphical Designer, Testing Engineer.
+- **Iñigo Gascón Royo:** Back-end Developer, Testing Engineer, Quality Assurance, Configuration Manager.
+- **Sergio Martín Segura:** Back-end Developer, Testing Engineer.
+- **Catalin Constantine Dumitrache:** Front-end Developer, Back-end Developer, Testing Engineer.
 
 <a name="2" />
 #2 Producto
