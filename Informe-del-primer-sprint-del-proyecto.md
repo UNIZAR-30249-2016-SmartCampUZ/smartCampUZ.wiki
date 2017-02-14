@@ -13,6 +13,20 @@
     1. <a href="#262">Visión general del sistema - Vista de CyC</a>
     1. <a href="#263">Despliegue - Vista de distribución</a>
 1. <a href="#3">Proceso</a>
+  1. <a href="#31">Estrategia y herramientas usadas para tests</a>
+  1. <a href="#32">Definición de hecho</a>
+  1. <a href="#33">Estrategia para la construcción automática del software</a>
+  1. <a href="#34">Estrategia de control de versiones</a>
+  1. <a href="#35">Esfuerzos por persona y por actividad</a>
+  1. <a href="#36">Diagramas de trabajo</a>
+  1. <a href="#37">Velocidad del equipo</a>
+  1. <a href="#38">Resultados de la retrospectiva</a>
+  1. <a href="#39">Medidas que se llevarán a cabo para mejorar</a>
+1. <a href="#4">Conclusiones</a>
+  1. <a href="#41">Resumen principal del documento</a>
+  1. <a href="#42">Grado de cumplimiento de los objetivos</a>
+1. <a href="#anexo1">ANEXO I: Bocetos de GUI</a>
+1. <a href="#anexo2">ANEXO II: Manual de usuario</a>
 
 <a name="1" />
 #1 Introducción
