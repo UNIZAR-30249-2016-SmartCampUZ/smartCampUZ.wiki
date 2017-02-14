@@ -92,3 +92,8 @@ Estado actual    | Entrada de la pila |
 X | **Registro (2):**
 X | **Inicio de sesión (3):**
 
+<a name="25" />
+##2.5 Estado de la aplicación en el primer sprint
+<a name="26" />
+##2.6 Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
+Estos aspectos se pueden encontrar en este otro documento [Vistas del sistema](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Vistas-del-sistema).
