@@ -51,7 +51,7 @@ Para comprobar que todas las peticiones siguen los estándares citados anteriorm
 1. Se colocan todos los ficheros de Web Services que contienen los end-points de la aplicación en una misma carpeta.
 2. Se le da un papel a cada uno de los cuatro integrantes del grupo. En él, deben escribir un número sin que nadie más lo vea del 1 al 10.
 3. Se muestran los resultados, se suman y se escoge el número del fichero que haya salido. En caso de haber menos ficheros que el número resultante, se vuelve a iterar desde el primero con la operación módulo.
-4. Se comprueba que todas las peticiones de ese fichero están recogidas en el archivo /STW/3_Documetación software/3.01_Análisis y Diseño/API.pdf y que cumple los requisitos citados anteriormente.
+4. Se comprueba que todas las peticiones de ese fichero están recogidas en el documento de la [API web](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/API-web) y que cumple los requisitos citados anteriormente.
 5. Si cumple el estándar se acaba la verificación, si no, se realiza el paso anterior para todos los ficheros asumiendo que puede haber fallo en más de uno.
 
 #4. Codificación
@@ -66,6 +66,7 @@ Para comprobar que todas las peticiones siguen los estándares citados anteriorm
 <a name="42" />
 #4.2 Verificación
 Para cada uno de los lenguajes se han de seguir los siguientes pasos para verificar que cumple con los estándares del código:
+
 1. Se colocan todos los ficheros en una misma carpeta
 2. Se le da un papel a cada uno de los cuatro integrantes del grupo. En él, deben escribir un número sin que nadie más lo vea del 1 al 10.
 3. Se muestran los resultados, se suman y se escoge el número del fichero que haya salido. En caso de haber menos ficheros que el número resultante, se vuelve a iterar desde el primero con la operación módulo.
