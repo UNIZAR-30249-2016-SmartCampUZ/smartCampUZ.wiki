@@ -9,9 +9,6 @@
   1. <a href="#24">Pila de producto en su estado actual</a>
   1. <a href="#25">Estado de la aplicación en el primer sprint</a>
   1. <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>
-    1. <a href="#261">Modelo de datos - Vista de módulos</a>
-    1. <a href="#262">Visión general del sistema - Vista de CyC</a>
-    1. <a href="#263">Despliegue - Vista de distribución</a>
 1. <a href="#3">Proceso</a>
   1. <a href="#31">Estrategia y herramientas usadas para tests</a>
   1. <a href="#32">Definición de hecho</a>
