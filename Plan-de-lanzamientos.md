@@ -4,14 +4,14 @@
 3. <a href="#pila">Creación de la pila del producto inicial y planificación del lanzamiento</a>
 
 <a name="roles" />
-## Roles de Scrum
+# Roles de Scrum
 Tras la reunión de puesta en marcha del proyecto, los roles definitivos que se han decidido asumir son:
 - **Dueño del producto:** Rubén Béjar
 - **Scrum Master:** Sergio Martín
 - **Equipo de desarrollo:** Catalin Dumitrache, Iñigo Gascón, Sergio Martín y Rubén Moreno
 
 <a name="hecho" />
-##Definiciones de hecho
+#Definiciones de hecho
 - Todo el equipo de desarrollo pre-verifica los criterios de satisfacción (10 minutos).
 - El producto ha sido incluido en la rama master del repositorio de la organización y supera todos los test de integración y automáticos con TravisCI, siguiendo un *[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)* (10 minutos).
 - Tanto código de producto como su API están correctamente documentados siguiendo los estándares definidos en [REF] (10 minutos).
@@ -19,10 +19,10 @@ Tras la reunión de puesta en marcha del proyecto, los roles definitivos que se 
 - Los nombres de las variables, métodos y clases tienen que ser mínimamente descriptivos, así como guardar una consistencia semántica entre las distintas capas de implementación si se refieren al mismo concepto.
 
 <a name="pila" />
-##Creación de la pila del producto inicial y planificación del lanzamiento
+#Creación de la pila del producto inicial y planificación del lanzamiento
 Tras realizar el refinamiento de las historias de usuario con el dueño de producto, la pila resultante con sus respectivos hitos y condiciones de satisfacción es:
 
-###Lanzamiento 1
+##Lanzamiento 1
 
 Registro (2):
 - El usuario podrá llegar a esta funcionalidad desde la pantalla de login y pulsando el botón de registro.
