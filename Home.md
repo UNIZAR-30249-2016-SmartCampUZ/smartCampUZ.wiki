@@ -1,4 +1,5 @@
-![SmartCampUZ logo](images/SmartCampUZ_transparent.png)
+[[images/SmartCampUZ_transparent.png]]
+
 
 ***Smart CampUZ*** es un  [EDIT]
 
