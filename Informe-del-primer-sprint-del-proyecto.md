@@ -1,4 +1,22 @@
+#Informe del primer sprint del proyecto
+1. <a href="#1">Introducción</a>
+  1. <a href="#11">Descripción del documento</a>
+  1. <a href="#12">Descripción del proyecto y del equipo</a>
+1. <a href="#2">Producto</a>
+  1. <a href="#21">Plan de producto</a>
+  1. <a href="#22">Planificación de lanzamientos</a>
+  1. <a href="#23">Análisis de riesgos</a>
+  1. <a href="#24">Pila de producto en su estado actual</a>
+  1. <a href="#25">Estado de la aplicación en el primer sprint</a>
+  1. <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>
+    1. <a href="#261">Modelo de datos - Vista de módulos</a>
+    1. <a href="#262">Visión general del sistema - Vista de CyC</a>
+    1. <a href="#263">Despliegue - Vista de distribución</a>
+1. <a href="#3">Proceso</a>
+
+<a name="1" />
 #1 Introducción
+<a name="11" />
 ##1.1 Descripción del documento
 En este documento se describe el informe final del proyecto Smart CampUZ, desarrollado por el grupo “lis16_g1” y recoge los resultados de su primer sprint. En primer lugar, se va a realizar una descripción del proyecto junto con la descripción del equipo de desarrollo.
 
@@ -8,6 +26,7 @@ En tercer lugar se desarrollan los detalles del proceso de desarrollo de la apli
 
 En último lugar se realiza una conclusión del proyecto, además de un resumen de lo principal del documento y el grado de cumplimiento de cada objetivo de los indicados en la sección de evaluación del proyecto de la presentación de la asignatura. Además, se incluye un anexo con el manual de usuario de la aplicación.
 
+<a name="12" />
 ##1.2 Descripción del proyecto y del equipo
 Smart CampUZ es una aplicación web para [EDITAR]
 
@@ -21,12 +40,52 @@ Dado que es un equipo multidisciplinar en el que cada uno de los miembros domina
 - Sergio Martín Segura: Back-end Developer, Testing Engineer.
 - Catalin Constantine Dumitrache: Front-end Developer, Back-end Developer, Testing Engineer.
 
+<a name="2" />
 #2 Producto
+<a name="21" />
 ##2.1 Plan de producto
 
+<a name="22" />
 ##2.2 Planificación de lanzamientos
 
+<a name="23" />
 ##2.3 Análisis de riesgos
 Esta sección realiza un inventario de los riesgos potenciales del proceso de desarrollo más importante. Anticipando lo que puede ocurrir, es posible mitigar el riesgo tomando las medidas oportunas. Los riesgos aplican directamente al proceso de desarrollo o tienen una consecuencia directa sobre el proceso de desarrollo. El registro y monitorización de estos riesgos continúa después de que se haya redactado este informe, ya que es un proceso continuo.
 
 Los siguientes riesgos se han identificado para el proceso de desarrollo, con un total de 4 riesgos de nivel alto, y 2 de nivel medio:
+
+Nº   | Evento | Consecuencia | Impacto (1-5) | Probabilidad (1-5)| Exp. al riesgo | Medidas | Responsable de tomar medidas
+-----|--------|--------------|---------------|-------------------|--------------- | ------- | ----------------------------
+1 | Falta de formación de los desarrolladores en el proceso. | Retraso en general en el proceso debido a una baja eficiencia de alguno de los miembros del equipo de desarrollo. | 2 | 3 | 6 | Establecer un periodo de aprendizaje para formar al equipo de desarrollo correctamente. | Todo el equipo de desarrollo.
+2 | Falta de gestión en el proceso mediante el uso de métricas e indicadores. | Falta del uso de métricas e indicadores para poder analizarlas y mejorar la gestión del proceso. | 4 | 2 | 8 | Realizar una recopilación y análisis de métricas del proceso durante la duración del mismo. | Todo el equipo de desarrollo.
+3 | Falta una herramienta de gestión de proyectos de software. | Falta del uso de herramientas específicas para la gestión del proyecto. | 4 | 2 | 8 | Buscar una herramienta específica para la gestión del proyecto adecuada al entorno actual. | Scrum Master.
+4 | Falta de formación del equipo en el uso de algunas herramientas. | Retraso en general en el proyecto debido a una baja eficiencia del equipo de desaarrollo. | 2 | 3 | 6 | Establecer un periodo de aprendizaje para formar al equipo de desarrollo correctamente. | Todo el equipo de desarrollo.
+5 | Novedad de la tecnología a construir en la organización. | Posibilidad de no finalización del proyecto. | 4 | 4 | 16 | Establecer un periodo de aprendizaje para formar al equipo de desarrollo correctamente. | Todo el equipo de desarrollo.
+6 | Creación de nuevos algoritmos para los requisitos. | Posibilidad de no finalización del proyecto. | 3 | 3 | 9| Estudiar con detenimiento el comportamiento de los algoritmos a implementar. | Todo el equipo de desarrollo.
+7 | Creación de nuevos componentes para los requisitos. | Posibilidad de no finalización del proyecto. | 4 | 4 | 16 | Estudiar con detenimiento el comportamiento de los componentes a implementar. | Todo el equipo de desarrollo.
+8 | Personas que trabajan en múltiples proyectos. | Retrasos en las estimaciones realizadas en el proecto y posibilidad de no finalización del mismo. | 5 | 1 | 5 | Tratar de que el equipo de desarrollo no esté inmerso en múltiples proyectos o tenerlo en cuenta para las estimaciones. | Scrum Master.
+9 | El equipo de desarrollo no ha recibido la capacitación necesaria. | Posibilidad de no finalización del proyecto. | 4 | 4 | 16 | Encargarse de que el equipo de desarrollo reciba la capacitación necesaria de parte de los docentes de la asignatura. | Scrum Master y todo el equipo de desarrollo.
+
+El equipo de desarrollo, el Scrum Master, y el dueño del producto son conscientes de los riesgos y monitorizan las medidas adoptadas.
+
+<a name="24" />
+##2.4 Pila de producto en su estado actual
+En la siguiente tabla se recoge el estado actual de la pila junto con los criterios de aceptación. Las pantallas mencionadas hacen referencia a los bocetos de GUI incluidos en el <a href="#anexo1">ANEXO I</a>.
+
+Estado actual    | Entrada de la pila |
+-----------------|--------------------|
+X | **Registro (2):**
+X | **Inicio de sesión (3):**
+
+<a name="25" />
+##2.5 Estado de la aplicación en el primer sprint
+<a name="26" />
+##2.6 Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
+<a name="261" />
+###2.6.1 Modelo de datos - Vista de módulos
+<a name="262" />
+###2.6.2 Visión general del sistema - Vista de CyC
+<a name="263" />
+###2.6.3 Despliegue - Vista de distribución
+<a name="3" />
+#3 Proceso
