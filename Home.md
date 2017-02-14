@@ -1,3 +1,12 @@
-Welcome to the smartCampUZ wiki!
+***Smart CampUZ*** es un  [EDIT]
 
-#index
+Bienvenido a la wiki de ***Smart CampUZ***. Por favor, elige un tema en la barra de navegación lateral de la derecha o en el índice a continuación:
+
+**Documentación del producto**
+* [Plan de lanzamientos](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Plan-de-lanzamientos)
+* [Informe del primer sprint](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Informe-del-primer-sprint-del-proyecto)
+
+**Documentación del software**
+* [Vistas del sistema](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Vistas-del-sistema)
+* [API web](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/API-web)
+* [Estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares)
