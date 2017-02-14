@@ -5,6 +5,6 @@ Documentación del producto
 * [Informe del primer sprint](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Informe-del-primer-sprint-del-proyecto)
 
 Documentación del software
-* [Diagramas](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki)
+* [Diagramas](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Vistas-del-sistema)
 * [API web](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/API-web)
 * [Estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares)
