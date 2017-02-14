@@ -6,5 +6,5 @@ Documentación del producto
 
 Documentación del software
 * [Diagramas](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki)
-* [API web](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki)
-* [Estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki)
+* [API web](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/API-web)
+* [Estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares)
