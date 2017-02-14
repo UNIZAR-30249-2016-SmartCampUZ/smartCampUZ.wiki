@@ -5,7 +5,7 @@
   1. <a href="#13">Despliegue - Vista de distribución</a>
 
 <a name="1" />
-#1 Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
+#1. Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
 <a name="11" />
 ##1.1 Modelo de datos - Vista de módulos
 <a name="12" />
