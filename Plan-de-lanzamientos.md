@@ -11,7 +11,7 @@ Tras la reunión de puesta en marcha del proyecto, los roles definitivos que se 
 - **Equipo de desarrollo:** Catalin Dumitrache, Iñigo Gascón, Sergio Martín y Rubén Moreno
 
 <a name="hecho" />
-#Definiciones de hecho
+#Definición de hecho
 - Todo el equipo de desarrollo pre-verifica los criterios de satisfacción (10 minutos).
 - El producto ha sido incluido en la rama master del repositorio de la organización y supera todos los test de integración y automáticos con TravisCI, siguiendo un *[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)* (10 minutos).
 - Tanto código de producto como su API están correctamente documentados siguiendo los estándares definidos en el documento de [estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares) (10 minutos).
