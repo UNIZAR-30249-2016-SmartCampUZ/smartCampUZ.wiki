@@ -1,19 +1,5 @@
 #API web
-1. <a href="#signUp">Sign Up</a>
-2. <a href="#signIn">Sign In</a>
-
-<a name="signUp" />
-# Sign Up
-POST /signUp
-**Request headers:**
-```json
-{ "user":"", "pass":"", "email":"" }
-```
-**Response:**
-
-Status 200: | Status 404: 
------------ | -----------
-`{ "user":"", "email":"" }` | A string with a description message.
+1. <a href="#signIn">Sign In</a>
 
 <a name="signIn" />
 # Sign In
@@ -26,4 +12,9 @@ POST /signIn
 
 Status 200: | Status 404: 
 ----------- | -----------
-`{ "user":"", "email":"" }` | A string with a description message.
+**Headers:** `{ "Token":"" }` **Body:**`{ "userName":"", "email":"", "type":"" }` | A string with a description message.
+
+*Note: Type values can be: 'professor', 'maintenance', 'admin'.*
+
+Nota provisional, para todas las peticiones posteriores estando logeado se necesitará enviar el siguiente header:
+`{ "Authorization": "Bearer " + token }`
