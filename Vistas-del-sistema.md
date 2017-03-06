@@ -6,9 +6,16 @@
 
 <a name="1" />
 #1. Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
+
 <a name="11" />
 ##1.1 Modelo de datos - Vista de módulos
+
+[[images/diagrams/Modelo.png]]
+
 <a name="12" />
 ##1.2 Visión general del sistema - Vista de CyC
+
+[[images/diagrams/Bajo nivel - Diagrama CyC.png]]
+
 <a name="13" />
 ##1.3 Despliegue - Vista de distribución
