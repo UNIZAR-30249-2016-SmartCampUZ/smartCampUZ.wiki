@@ -1,7 +1,7 @@
 #Plan de lanzamientos
 1. <a href="#roles">Roles de Scrum</a>
 2. <a href="#hecho">Definiciones de hecho</a>
-3. <a href="#pila">Creación de la pila del producto inicial y planificación del lanzamiento</a>
+3. <a href="#pila">Creación de la pila del producto inicial y planificación de los lanzamientos</a>
 
 <a name="roles" />
 # Roles de Scrum
@@ -55,13 +55,21 @@ Tras realizar el refinamiento de las historias de usuario con el dueño de produ
 - El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar feedback.
 
 **Gestionar estado de feedback (5)**
+
 **Asignar trabajador a un feedback (5)**
+
 **Listar incidencias asignadas a worker (S)**
+
 **Indicar tarea hecha/problema (S)**
+
 **Solicitar reserva de aula (L)**
+
 **Mandar correo de confirmación (S)**
+
 **Aprobar/denegar reserva de aula (M)**
+
 **Aplicar estilo cartográfico al servicio WMS (M)**
+
 **Teselar el servicio de mapas WMS (M)**
 
 ##Lanzamiento 2
