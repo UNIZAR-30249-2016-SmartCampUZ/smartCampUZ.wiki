@@ -131,7 +131,44 @@ Estos aspectos se pueden encontrar en este otro documento: [Vistas del sistema](
 ##3.3. Estrategia para la construcción automática del software
 <a name="34" />
 ##3.4. Estrategia de control de versiones
+Dada la importancia de agilizar el proceso de desarrollo del proyecto, pero sin dejar de
+lado un buen control de versiones, se ha decidido usar la herramienta GitHub creando una
+organización llamada smartCampUZ y siguiendo un workflow tipo “*[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)*". De esta forma la organización posee un repositorio upstream al cual nadie puede hacer ningún tipo de push directo (salvo en excepciones y situaciones extremas). A su vez, cada
+miembro de la organización realiza un fork del upstream para tener su propio repositorio local
+y remoto. Los miembros de la organización van realizando sus cambios en local y haciendo
+push a su remoto. Cuando quieran integrar algo lo suficientemente interesante y estable al
+upstream realizan una pull request desde su remoto. Una vez hecha, dos miembros del grupo
+se encargan de revisarla, dar su aprobación, dejar feedback, o requerir cambios en la misma.
+Dicha pull request solo puede ser mergeada cuando los dos revisores han dado su aprobación,
+se ha hecho pull del upstream en la rama remota y resuelto los conflictos, y se han pasado con
+éxito los tests automáticos de *TravisCI*.
 
+De esta forma se consigue mantener una frecuencia de trabajo paralela y rápida entre
+los miembros del grupo, una rama upstream lo más estable posible, y un control mínimo de
+que todo el trabajo integrado en la misma ha pasado una revisión y posee un grado de calidad
+aceptable.
+
+Para la organización de los documentos y de la gestión del proyecto se han usado dos herramientas: 
+Por un lado la plataforma de Google Drive, en la cual se ha mantenido un seguimiento de los documentos
+en formato pdf de las versiones finales entregables, y algunos datos que se querían mantener en privado, sobre todo relacionados con la gestión. Se ha creado una organización en el directorio para que se pueda realizar una gestión adecuada del mismo siguiendo la siguiente estructura:
+````
+1_Gestión
+2_Documentación producto
+  2.01_Memorias
+    2.01.01_Lanzamiento del producto
+    2.01.02_Informe de lanzamiento del primer sprint
+    2.01.03_Informe final del proyecto
+  Z_Otros
+3_Documentación software
+  3.01_Análisis y diseño
+    3.01.01_Diagramas
+  3.02_Estándares
+4_Multimedia
+  4.01_Logos
+5_Presentaciones
+Z_Cosas
+````
+Por otro lado se han utilizado la wiki de GitHub del repositorio principal de la organización [Smart CampUZ](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki) en la cual se ha mantenido la documentación del producto constantemente actualizada por el equipo.
 
 <a name="35" />
 ##3.5. Esfuerzos por persona y por actividad
