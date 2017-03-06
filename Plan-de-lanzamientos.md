@@ -23,21 +23,60 @@ Tras la reunión de puesta en marcha del proyecto, los roles definitivos que se 
 Tras realizar el refinamiento de las historias de usuario con el dueño de producto, la pila resultante con sus respectivos hitos y condiciones de satisfacción es:
 
 ##Lanzamiento 1
-
-Registro (2):
-- El usuario podrá llegar a esta funcionalidad desde la pantalla de login y pulsando el botón de registro.
-- El usuario podrá introducir un nombre de usuario, una contraseña (dos veces) y una dirección de correo para completar el registro y poder acceder a la aplicación.
-- El usuario podrá decidir si quiere registrarse con rol de administrador o con rol de trabajador.
-- El usuario no podrá introducir un nombre de usuario, una contraseña y una dirección de correo con una longitud mayor a 50 caracteres en cada una de ellas.
-- El sistema comprobará que las contraseñas introducidas coinciden, y que la dirección de correo es válida.
-- El usuario no podrá registrarse con un nombre ya registrado, o con un nombre en blanco.
-- El sistema redirigirá a la pantalla de home.
-- Esta funcionalidad estará disponible en la pantalla de registro.
-
-Inicio de sesión (3):
-- Esta funcionalidad será la primera que un nuevo usuario verá.
+**Login (13)**
+- Esta funcionalidad estará accesible siempre desde el navbar.
 - El usuario podrá introducir un nombre de usuario ya registrado y una contraseña para completar el login y poder acceder a la aplicación.
-- El usuario no podrá entrar a la aplicación con un nombre de usuario no registrado.
+- El usuario no podrá autenticarse en el sistema con un nombre de usuario no registrado.
 - El sistema comprobará que la contraseña introducida coincide con la contraseña del usuario.
-- El sistema redirigirá a la pantalla de home.
-- Esta funcionalidad estará disponible en la pantalla de login.
+- El sistema redirigirá a la pantalla de administrador, a la de mantenimiento, o se quedará en la actual, dependiendo de si se ha autenticado como un usuario tipo administrador, mantenimiento, o profesor respectivamente.
+- Esta funcionalidad estará disponible como un *modal* que se abre desde el botón iniciar sesión en el navbar.
+
+**Dashboard (8)**
+- El sistema siempre mostrará el mismo esqueleto en la pantalla de usuario independientemente de si ha iniciado sesión o no.
+- El sistema siempre mostrará un mapa con el cual se puede interactuar para ayudar a las tareas de localización/filtrado en la mitad izquierda de la pantalla.
+- El sistema siempre mostrará una lista de acciones asociada al tipo de usuario que se encuentre utilizándolo en la mitad derecha de la pantalla.
+- El sistema siempre mostrará un navbar con el logo y al menos, la funcionalidad de inicio de sesión en la parte superior de la pantalla.
+
+**Indicar feedback (8)**
+- El usuario anónimo y el usuario profesor podrán reportar feedback.
+- El usuario podrá seleccionar una localización en el mapa, en la sección de la izquierda de la pantalla, para marcar la zona en la que quiere reportar feedback.
+- El sistema mostrará siempre la localización que se tiene seleccionada del mapa para reportar feedback.
+- El usuario no podrá reportar feedback sin haber seleccionado previamente una localización en el mapa.
+- El usuario tendrá visible permanentemente una opción en la sección de la derecha de la pantalla que muestre un formulario para reportar feedback.
+- El formulario constará de una descripción de texto que no puede ser nulo y un botón para enviar la información al sistema.
+- El sistema mostrará un mensaje indicando si se ha realizado o no la petición y un breve texto explicativo.
+
+**Listar y filtrar todos los feedback (8)**
+- El usuario administrador podrá listar y filtrar todos los feedbacks.
+- El usuario administrador tendrá visible permanentemente una opción en la sección de la derecha de la pantalla que permitirá mostrar el listado de todos los feedback.
+- El sistema mostrará inicialmente toda la lista de feedbacks sin aplicarle ningún filtro.
+- El usuario administrador podrá seleccionar una localización en el mapa, en la sección de la izquierda de la pantalla, para filtrar la lista de feedbacks por zona.
+- El usuario administrador podrá filtrar el listado con unas opciones, en la sección de la derecha de la pantalla, por el estado de los feedback.
+- El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar feedback.
+
+**Gestionar estado de feedback (5)**
+- 
+
+**Asignar trabajador a un feedback (5)**
+- 
+
+**Listar incidencias asignadas a worker (S)**
+- 
+
+**Indicar tarea hecha/problema (S)**
+- 
+**Solicitar reserva de aula (L)**
+- 
+**Mandar correo de confirmación (S)**
+- 
+**Aprobar/denegar reserva de aula (M)**
+- 
+**Aplicar estilo cartográfico al servicio WMS (M)**
+- 
+**Teselar el servicio de mapas WMS (M)**
+- 
+
+##Lanzamiento 2
+**Listar los feedback de una localización**
+**Solicitar cancelación de reserva de aula**
+**Cancelación de reserva de aula**
