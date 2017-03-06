@@ -19,7 +19,7 @@ Tras la reunión de puesta en marcha del proyecto, los roles definitivos que se 
 - Los nombres de las variables, métodos y clases tienen que ser mínimamente descriptivos, así como guardar una consistencia semántica entre las distintas capas de implementación si se refieren al mismo concepto.
 
 <a name="pila" />
-#Creación de la pila del producto inicial y planificación del lanzamiento
+#Creación de la pila del producto inicial y planificación de los lanzamientos
 Tras realizar el refinamiento de las historias de usuario con el dueño de producto, la pila resultante con sus respectivos hitos y condiciones de satisfacción es:
 
 ##Lanzamiento 1
@@ -55,26 +55,14 @@ Tras realizar el refinamiento de las historias de usuario con el dueño de produ
 - El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar feedback.
 
 **Gestionar estado de feedback (5)**
-- 
-
 **Asignar trabajador a un feedback (5)**
-- 
-
 **Listar incidencias asignadas a worker (S)**
-- 
-
 **Indicar tarea hecha/problema (S)**
-- 
 **Solicitar reserva de aula (L)**
-- 
 **Mandar correo de confirmación (S)**
-- 
 **Aprobar/denegar reserva de aula (M)**
-- 
 **Aplicar estilo cartográfico al servicio WMS (M)**
-- 
 **Teselar el servicio de mapas WMS (M)**
-- 
 
 ##Lanzamiento 2
 **Listar los feedback de una localización**
