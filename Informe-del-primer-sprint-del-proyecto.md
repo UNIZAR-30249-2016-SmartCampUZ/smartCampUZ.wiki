@@ -109,8 +109,52 @@ X | **Inicio de sesión (3):**
 
 <a name="25" />
 ##2.5 Estado actual de la aplicación
-El estado actual de la aplicación se puede ver en el siguiente [documento](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Estado-actual-de-la-aplicaci%C3%B3n).
+El estado actual de la aplicación se puede ver en el siguiente documento: [Estado actual de la aplicación](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Estado-actual-de-la-aplicaci%C3%B3n).
 
 <a name="26" />
 ##2.6 Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
-Estos aspectos se pueden encontrar en este otro documento [Vistas del sistema](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Vistas-del-sistema).
+Estos aspectos se pueden encontrar en este otro documento: [Vistas del sistema](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Vistas-del-sistema).
+
+<a name="#3" />
+#3. Proceso
+<a name="#31" />
+##3.1. Estrategia y herramientas usadas para tests
+<a name="#32" />
+##3.2. Definición de hecho
+- Todo el equipo de desarrollo pre-verifica los criterios de satisfacción (10 minutos).
+- El producto ha sido incluido en la rama master del repositorio de la organización y supera todos los test de integración y automáticos con TravisCI, siguiendo un *[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)* (10 minutos).
+- Tanto código de producto como su API están correctamente documentados siguiendo los estándares definidos en el documento de [estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares) (10 minutos).
+- El código del producto sigue los estándares de codificación definidos en el documento de [estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares) (5 minutos).
+- Los nombres de las variables, métodos y clases tienen que ser mínimamente descriptivos, así como guardar una consistencia semántica entre las distintas capas de implementación si se refieren al mismo concepto.
+
+<a name="#33" />
+##3.3. Estrategia para la construcción automática del software
+<a name="#34" />
+##3.4. Estrategia de control de versiones
+
+
+<a name="#35" />
+##3.5. Esfuerzos por persona y por actividad
+Esta sección permanece de forma privada, siendo interna de la organización. únicamente se incluirá en la entrega final del documento.
+
+<a name="#36" />
+##3.6. Diagramas de trabajo
+<a name="#37" />
+##3.7. Velocidad del equipo
+<a name="#38" />
+##3.8. Resultados de la retrospectiva
+<a name="#39" />
+##3.9. Medidas que se llevarán a cabo para mejorar
+<a name="#4" />
+#4. Conclusiones
+<a name="#41" />
+##4.1. Resumen principal del documento
+<a name="#42" />
+##4.2. Grado de cumplimiento de los objetivos
+<a name="#anexo1" />
+#ANEXO I: Bocetos de GUI
+El anexo I se encuentra contenido en el documento: [Bocetos de GUI](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Bocetos-de-GUI).
+
+<a name="#anexo2" />
+#ANEXO II: Manual de usuario
+El anexo II se encuentra contenido en el documento: [Manual de usuario](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Manual-de-usuario).
