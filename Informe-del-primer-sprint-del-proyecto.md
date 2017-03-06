@@ -39,7 +39,7 @@ En último lugar se realiza una conclusión del proyecto, además de un resumen 
 
 <a name="12" />
 ##1.2 Descripción del proyecto y del equipo
-Smart CampUZ es una aplicación web para [EDITAR]
+*Smart CampUZ* es una aplicación web centrada en ser un *"Smart Campus"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
 
 El equipo del proyecto está formado por cuatro miembros: Rubén Moreno Jimeno, Iñigo Gascón Royo, Sergio Martín Segura y Catalin Constantine Dumitrache. Para el desarrollo de la aplicación se ha seguido la metodología Scrum, distribuyendo así los roles en:
 - **Dueño del producto:** Rubén Béjar
@@ -56,7 +56,7 @@ Dado que es un equipo multidisciplinar en el que cada uno de los miembros domina
 #2 Producto
 <a name="21" />
 ##2.1 Plan de producto
-Smart CampUZ es una aplicación web centrada en ser un "Smart Campus" del campus Río Ebro. Un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario. La aplicación cuenta con un mapa interactivo, con el cual se puede interactuar para facilitar la localización/filtro de incidencias, sugerencias y/o reservas.
+Smart CampUZ es una aplicación web centrada en ser un *"Smart Campus"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de incidencias, sugerencias y/o reservas.
 
 Un usuario anónimo o un usuario de tipo profesor puede indicar sugerencias o incidencias, y reservar un aula durante un periodo de horas en una determinada localización del campus interactuando con el mapa, teniendo los profesores preferencia en la reserva. 
 
