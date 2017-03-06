@@ -7,7 +7,7 @@
   1. <a href="#22">Planificación de lanzamientos</a>
   1. <a href="#23">Análisis de riesgos</a>
   1. <a href="#24">Pila de producto en su estado actual</a>
-  1. <a href="#25">Estado de la aplicación en el primer sprint</a>
+  1. <a href="#25">Estado actual de la aplicación</a>
   1. <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>
 1. <a href="#3">Proceso</a>
   1. <a href="#31">Estrategia y herramientas usadas para tests</a>
@@ -108,7 +108,9 @@ X | **Registro (2):**
 X | **Inicio de sesión (3):**
 
 <a name="25" />
-##2.5 Estado de la aplicación en el primer sprint
+##2.5 Estado actual de la aplicación
+El estado actual de la aplicación se puede ver en el siguiente [documento](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Estado-actual-de-la-aplicaci%C3%B3n).
+
 <a name="26" />
 ##2.6 Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
 Estos aspectos se pueden encontrar en este otro documento [Vistas del sistema](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Vistas-del-sistema).
