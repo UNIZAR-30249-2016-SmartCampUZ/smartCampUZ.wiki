@@ -56,9 +56,27 @@ Dado que es un equipo multidisciplinar en el que cada uno de los miembros domina
 #2 Producto
 <a name="21" />
 ##2.1 Plan de producto
+Smart CampUZ es una aplicación web centrada en ser un "Smart Campus" del campus Río Ebro. Un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario. La aplicación cuenta con un mapa interactivo, con el cual se puede interactuar para facilitar la localización/filtro de incidencias, sugerencias y/o reservas.
+
+Un usuario anónimo o un usuario de tipo profesor puede indicar sugerencias o incidencias, y reservar un aula durante un periodo de horas en una determinada localización del campus interactuando con el mapa, teniendo los profesores preferencia en la reserva. 
+
+Un usuario de tipo administrador puede ver y filtrar, gracias al mapa interactivo, todas las sugerencias del campus, así como gestionar el estado en el que se encuentran o asignar a un trabajador de mantenimiento a la incidencia que se desee. Además, puede aceptar o denegar la reserva de aula que haya realizado algún usuario previamente.
+
+Por último, un usuario de tipo mantenimiento, puede ver las incidencias que tiene asignadas y filtrarlas mediante el mapa interactivo, así como indicar cuando una de ellas se ha completado.
 
 <a name="22" />
 ##2.2 Planificación de lanzamientos
+**- Lanzamiento del proyecto (2016/09/03 - 2016/10/14)**
+
+Reunión de lanzamiento del proyecto en la que se decidirán los roles de *Scrum* a seguir por el equipo de desarrollo, definición del primer sprint, creación de la pila del producto inicial y la planificación de lanzamiento y *grooming* inicial de la pila del producto
+
+**- Primer lanzamiento - Primer Sprint (2016/09/03 - 2016/10/14)**
+Realización del primer Sprint del primer lanzamiento del producto, incluyendo blabla
+
+**- Primer lanzamiento - Segundo Sprint (2016/09/03 - 2016/10/14)**
+Realización del segundo Sprint del primer lanzamiento del producto y finalización del mismo, incluyendo blabla
+
+**- Segundo lanzamiento (2016/09/03 - 2016/10/14)**
 
 <a name="23" />
 ##2.3 Análisis de riesgos
