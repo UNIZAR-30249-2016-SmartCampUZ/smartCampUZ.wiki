@@ -117,15 +117,31 @@ X **Dashboard (8)**
 - El sistema siempre mostrará un navbar con el logo y al menos, la funcionalidad de inicio de sesión en la parte superior de la pantalla.
 
 X **Indicar feedback (8)**
-- 
+- El usuario anónimo y el usuario profesor podrán reportar feedback.
+- El usuario podrá seleccionar una localización en el mapa, en la sección de la izquierda de la pantalla, para marcar la zona en la que quiere reportar feedback.
+- El sistema mostrará siempre la localización que se tiene seleccionada del mapa para reportar feedback.
+- El usuario no podrá reportar feedback sin haber seleccionado previamente una localización en el mapa.
+- El usuario tendrá visible permanentemente una opción en la sección de la derecha de la pantalla que muestre un formulario para reportar feedback.
+- El formulario constará de una descripción de texto que no puede ser nulo y un botón para enviar la información al sistema.
+- El sistema mostrará un mensaje indicando si se ha realizado o no la petición y un breve texto explicativo.
+
 X **Listar y filtrar todos los feedback (8)**
-- 
+- El usuario administrador podrá listar y filtrar todos los feedbacks.
+- El usuario administrador tendrá visible permanentemente una opción en la sección de la derecha de la pantalla que permitirá mostrar el listado de todos los feedback.
+- El sistema mostrará inicialmente toda la lista de feedbacks sin aplicarle ningún filtro.
+- El usuario administrador podrá seleccionar una localización en el mapa, en la sección de la izquierda de la pantalla, para filtrar la lista de feedbacks por zona.
+- El usuario administrador podrá filtrar el listado con unas opciones, en la sección de la derecha de la pantalla, por el estado de los feedback.
+- El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar feedback.
+
 X **Gestionar estado de feedback (5)**
 - 
+
 X **Asignar trabajador a un feedback (5)**
 - 
+
 X **Listar incidencias asignadas a worker (S)**
 - 
+
 X **Indicar tarea hecha/problema (S)**
 - 
 X **Solicitar reserva de aula (L)**
