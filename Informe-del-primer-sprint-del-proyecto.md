@@ -102,10 +102,44 @@ El equipo de desarrollo, el Scrum Master, y el dueño del producto son conscient
 ##2.4 Pila de producto en su estado actual
 En la siguiente tabla se recoge el estado actual de la pila junto con los criterios de aceptación. Las pantallas mencionadas hacen referencia a los bocetos de GUI incluidos en el <a href="#anexo1">ANEXO I</a>.
 
-Estado actual    | Entrada de la pila |
------------------|--------------------|
-X | **Registro (2):**
-X | **Inicio de sesión (3):**
+X **Login (13)**
+- Esta funcionalidad estará accesible siempre desde el navbar.
+- El usuario podrá introducir un nombre de usuario ya registrado y una contraseña para completar el login y poder acceder a la aplicación.
+- El usuario no podrá autenticarse en el sistema con un nombre de usuario no registrado.
+- El sistema comprobará que la contraseña introducida coincide con la contraseña del usuario.
+- El sistema redirigirá a la pantalla de administrador, a la de mantenimiento, o se quedará en la actual, dependiendo de si se ha autenticado como un usuario tipo administrador, mantenimiento, o profesor respectivamente.
+- Esta funcionalidad estará disponible como un *modal* que se abre desde el botón iniciar sesión en el navbar.
+
+X **Dashboard (8)**
+- El sistema siempre mostrará el mismo esqueleto en la pantalla de usuario independientemente de si ha iniciado sesión o no.
+- El sistema siempre mostrará un mapa con el cual se puede interactuar para ayudar a las tareas de localización/filtrado en la mitad izquierda de la pantalla.
+- El sistema siempre mostrará una lista de acciones asociada al tipo de usuario que se encuentre utilizándolo en la mitad derecha de la pantalla.
+- El sistema siempre mostrará un navbar con el logo y al menos, la funcionalidad de inicio de sesión en la parte superior de la pantalla.
+
+X **Indicar feedback (8)**
+- 
+X **Listar y filtrar todos los feedback (8)**
+- 
+X **Gestionar estado de feedback (5)**
+- 
+X **Asignar trabajador a un feedback (5)**
+- 
+X **Listar incidencias asignadas a worker (S)**
+- 
+X **Indicar tarea hecha/problema (S)**
+- 
+X **Solicitar reserva de aula (L)**
+- 
+X **Mandar correo de confirmación (S)**
+- 
+X **Aprobar/denegar reserva de aula (M)**
+- 
+X **Aplicar estilo cartográfico al servicio WMS (M)**
+- 
+X **Aplicar estilo cartográfico al servicio WMS (M)**
+- 
+X **Teselar el servicio de mapas WMS (M)**
+- 
 
 <a name="25" />
 ##2.5 Estado actual de la aplicación
