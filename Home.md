@@ -1,7 +1,6 @@
 [[images/SmartCampUZ_transparent.png]]
 
-
-***Smart CampUZ*** es un  [EDIT]
+***Smart CampUZ*** es una aplicación web centrada en ser un *"Smart Campus"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
 
 Bienvenido a la wiki de ***Smart CampUZ***. Por favor, elige un tema en la barra de navegación lateral de la derecha o en el índice a continuación:
 
