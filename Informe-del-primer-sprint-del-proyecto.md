@@ -66,17 +66,17 @@ Por último, un usuario de tipo mantenimiento, puede ver las incidencias que tie
 
 <a name="22" />
 ##2.2 Planificación de lanzamientos
-**- Lanzamiento del proyecto (2016/09/03 - 2016/10/14)**
-
+**- Lanzamiento del proyecto (2017/02/13 - 2017/02/22)**
 Reunión de lanzamiento del proyecto en la que se decidirán los roles de *Scrum* a seguir por el equipo de desarrollo, definición del primer sprint, creación de la pila del producto inicial y la planificación de lanzamiento y *grooming* inicial de la pila del producto
 
-**- Primer lanzamiento - Primer Sprint (2016/09/03 - 2016/10/14)**
-Realización del primer Sprint del primer lanzamiento del producto, incluyendo blabla
+**- Primer lanzamiento - Primer Sprint (2017/02/23- 2017/04/06)**
+Realización del primer Sprint del primer lanzamiento del producto, incluyendo únicamente los requisitos de iniciar sesión, visualizar dashboard, indicar feedback, listar y filtrar feedback, gestionar estado de feedback, y asignar trabajador a un feedback.
 
-**- Primer lanzamiento - Segundo Sprint (2016/09/03 - 2016/10/14)**
-Realización del segundo Sprint del primer lanzamiento del producto y finalización del mismo, incluyendo blabla
+**- Primer lanzamiento - Segundo Sprint (2017/04/07 - 2017/05/18)**
+Realización del segundo Sprint del primer lanzamiento del producto y finalización del mismo, incluyendo las funcionalidades del primer sprint y las siguientes: listar incidencias asignadas a worker, indicar tarea hecha/problema, solicitar reserva de aula, mandar correo de confirmación, aprobar/denegar reserva de aula, aplicar estilo cartográfico al servicio WMS, y teselar el servicio de mapas WMS.
 
-**- Segundo lanzamiento (2016/09/03 - 2016/10/14)**
+**- Segundo lanzamiento (2017/05/18 - 2017/07/01)**
+Realización del segundo lanzamiento, incluyendo las funcionalidades del primero y las siguientes: listar los feedback de una localización, solicitar cancelación de reserva de aula, y cancelación de reserva de aula.
 
 <a name="23" />
 ##2.3 Análisis de riesgos
@@ -134,28 +134,22 @@ X **Listar y filtrar todos los feedback (8)**
 - El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar feedback.
 
 X **Gestionar estado de feedback (5)**
-- 
 
 X **Asignar trabajador a un feedback (5)**
-- 
 
 X **Listar incidencias asignadas a worker (S)**
-- 
 
 X **Indicar tarea hecha/problema (S)**
-- 
+
 X **Solicitar reserva de aula (L)**
-- 
+
 X **Mandar correo de confirmación (S)**
-- 
+
 X **Aprobar/denegar reserva de aula (M)**
-- 
+
 X **Aplicar estilo cartográfico al servicio WMS (M)**
-- 
-X **Aplicar estilo cartográfico al servicio WMS (M)**
-- 
+
 X **Teselar el servicio de mapas WMS (M)**
-- 
 
 <a name="25" />
 ##2.5 Estado actual de la aplicación
