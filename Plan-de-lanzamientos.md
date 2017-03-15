@@ -1,9 +1,10 @@
-#Plan de lanzamientos
+# Plan de lanzamientos
 1. <a href="#roles">Roles de Scrum</a>
 2. <a href="#hecho">Definiciones de hecho</a>
 3. <a href="#pila">Creación de la pila del producto inicial y planificación de los lanzamientos</a>
 
 <a name="roles" />
+
 # Roles de Scrum
 Tras la reunión de puesta en marcha del proyecto, los roles definitivos que se han decidido asumir son:
 - **Dueño del producto:** Rubén Béjar
@@ -11,7 +12,8 @@ Tras la reunión de puesta en marcha del proyecto, los roles definitivos que se 
 - **Equipo de desarrollo:** Catalin Dumitrache, Iñigo Gascón, Sergio Martín y Rubén Moreno
 
 <a name="hecho" />
-#Definición de hecho
+
+# Definición de hecho
 - Todo el equipo de desarrollo pre-verifica los criterios de satisfacción (10 minutos).
 - El producto ha sido incluido en la rama master del repositorio de la organización y supera todos los test de integración y automáticos con TravisCI, siguiendo un *[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)* (10 minutos).
 - Tanto código de producto como su API están correctamente documentados siguiendo los estándares definidos en el documento de [estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares) (10 minutos).
@@ -19,10 +21,11 @@ Tras la reunión de puesta en marcha del proyecto, los roles definitivos que se 
 - Los nombres de las variables, métodos y clases tienen que ser mínimamente descriptivos, así como guardar una consistencia semántica entre las distintas capas de implementación si se refieren al mismo concepto.
 
 <a name="pila" />
-#Creación de la pila del producto inicial y planificación de los lanzamientos
+
+# Creación de la pila del producto inicial y planificación de los lanzamientos
 Tras realizar el refinamiento de las historias de usuario con el dueño de producto, la pila resultante con sus respectivos hitos y condiciones de satisfacción es:
 
-##Lanzamiento 1
+## Lanzamiento 1
 **Login (13)**
 - Esta funcionalidad estará accesible siempre desde el navbar.
 - El usuario podrá introducir un nombre de usuario ya registrado y una contraseña para completar el login y poder acceder a la aplicación.
@@ -72,7 +75,7 @@ Tras realizar el refinamiento de las historias de usuario con el dueño de produ
 
 **Teselar el servicio de mapas WMS (M)**
 
-##Lanzamiento 2
+## Lanzamiento 2
 **Listar los feedback de una localización**
 **Solicitar cancelación de reserva de aula**
 **Cancelación de reserva de aula**
