@@ -110,7 +110,7 @@ El equipo de desarrollo, el Scrum Master, y el dueño del producto son conscient
 
 En la siguiente tabla se recoge el estado actual de la pila junto con los criterios de aceptación. Las pantallas mencionadas hacen referencia a los bocetos de GUI incluidos en el <a href="#anexo1">ANEXO I</a>.
 
-X **Login (13)**
+V **Login (13)**
 - Esta funcionalidad estará accesible siempre desde el navbar.
 - El usuario podrá introducir un nombre de usuario ya registrado y una contraseña para completar el login y poder acceder a la aplicación.
 - El usuario no podrá autenticarse en el sistema con un nombre de usuario no registrado.
@@ -118,7 +118,7 @@ X **Login (13)**
 - El sistema redirigirá a la pantalla de administrador, a la de mantenimiento, o se quedará en la actual, dependiendo de si se ha autenticado como un usuario tipo administrador, mantenimiento, o profesor respectivamente.
 - Esta funcionalidad estará disponible como un *modal* que se abre desde el botón iniciar sesión en el navbar.
 
-X **Dashboard (8)**
+V **Dashboard (8)**
 - El sistema siempre mostrará el mismo esqueleto en la pantalla de usuario independientemente de si ha iniciado sesión o no.
 - El sistema siempre mostrará un mapa con el cual se puede interactuar para ayudar a las tareas de localización/filtrado en la mitad izquierda de la pantalla.
 - El sistema siempre mostrará una lista de acciones asociada al tipo de usuario que se encuentre utilizándolo en la mitad derecha de la pantalla.
@@ -187,6 +187,28 @@ Estos aspectos se pueden encontrar en este otro documento: [Vistas del sistema](
 ## 3.3. Estrategia para la construcción automática del software
 <a name="33" />
 
+TODO
+Para la construcción automática del software se ha hecho uso de la herramienta
+Gradle. Esta herramienta es un sistema de construcción automático open source que se basa
+en los conceptos de construcción de Apache Ant y Apache Maven, e introduce un lenguaje
+específico de dominio basado en Groovy (DLS) en lugar del formulario XML utilizado por
+Apache Maven para declarar la configuración del proyecto.
+
+También se ha hecho uso del plugin de Gradle llamado Gretty. Dicho plugin permite
+ejecutar aplicaciones web en contenedores de servlet embebidos. A su vez, da soporte a las
+versiones 7, 8 y 9 de Jetty y a las versiones 7 y 8 de Tomcat, entre otras características.
+Envuelve las funciones del contenedor del servlet como tareas convenientes de Gradle y
+configuración DSL.
+
+Se ha decidido usar esa estrategia de construcción, ya que se trata de una aplicación
+Web. De esta forma se puede probar la aplicación desplegándola en un servidor de forma rápida y sencilla con tan solo un comando. Además, se ha configurado el contenedor del plugin
+Gretty para que se despliegue en la dirección “localhost:8080”, que realice cambios en caliente
+del código con refrescos frecuentes del mismo, y también con pulsar una sola tecla durante la
+ejecución, poder reconstruir y reiniciar el servidor, o pararlo definitivamente. Todo ello resulta
+especialmente útil a la hora de desarrollar o probar la aplicación Web, agilizando así el proceso
+del feedback.
+
+
 ## 3.4. Estrategia de control de versiones
 <a name="34" />
 
@@ -213,10 +235,8 @@ en formato pdf de las versiones finales entregables, y algunos datos que se quer
 ````
 1_Gestión
 2_Documentación producto
-  2.01_Memorias
-    2.01.01_Lanzamiento del producto
-    2.01.02_Informe de lanzamiento del primer sprint
-    2.01.03_Informe final del proyecto
+  2.01_Informe de lanzamiento del primer sprint
+  2.02_Informe final del proyecto
   Z_Otros
 3_Documentación software
   3.01_Análisis y diseño
