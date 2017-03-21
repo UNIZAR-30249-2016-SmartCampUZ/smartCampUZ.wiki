@@ -25,12 +25,12 @@
 1. <a href="#anexo1">ANEXO I: Bocetos de GUI</a>
 1. <a href="#anexo2">ANEXO II: Manual de usuario</a>
 
+# 1 Introducción
 <a name="1" />
 
-# 1 Introducción
+## 1.1 Descripción del documento
 <a name="11" />
 
-## 1.1 Descripción del documento
 En este documento se describe el informe final del proyecto Smart CampUZ, desarrollado por el grupo “lis16_g1” y recoge los resultados de su primer sprint. En primer lugar, se va a realizar una descripción del proyecto junto con la descripción del equipo de desarrollo.
 
 En segundo lugar, se va a hablar sobre el producto y su estado actual, enumerando así: el plan del producto, la planificación de los lanzamientos, un análisis de riesgos, la pila del producto en su estado actual, estado actual de la aplicación y vistas de la arquitectura del sistema.
@@ -39,9 +39,9 @@ En tercer lugar se desarrollan los detalles del proceso de desarrollo de la apli
 
 En último lugar se realiza una conclusión del proyecto, además de un resumen de lo principal del documento y el grado de cumplimiento de cada objetivo de los indicados en la sección de evaluación del proyecto de la presentación de la asignatura. Además, se incluye un anexo con el manual de usuario de la aplicación.
 
+## 1.2 Descripción del proyecto y del equipo
 <a name="12" />
 
-## 1.2 Descripción del proyecto y del equipo
 *Smart CampUZ* es una aplicación web centrada en ser un *"Smart Campus"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
 
 El equipo del proyecto está formado por cuatro miembros: Rubén Moreno Jimeno, Iñigo Gascón Royo, Sergio Martín Segura y Catalin Constantine Dumitrache. Para el desarrollo de la aplicación se ha seguido la metodología Scrum, distribuyendo así los roles en:
@@ -55,12 +55,12 @@ Dado que es un equipo multidisciplinar en el que cada uno de los miembros domina
 - **Sergio Martín Segura:** Back-end Developer, Testing Engineer.
 - **Catalin Constantine Dumitrache:** Front-end Developer, Back-end Developer, Testing Engineer.
 
+# 2 Producto
 <a name="2" />
 
-# 2 Producto
+## 2.1 Plan de producto
 <a name="21" />
 
-## 2.1 Plan de producto
 Smart CampUZ es una aplicación web centrada en ser un *"Smart Campus"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de incidencias, sugerencias y/o reservas.
 
 Un usuario anónimo o un usuario de tipo profesor puede indicar sugerencias o incidencias, y reservar un aula durante un periodo de horas en una determinada localización del campus interactuando con el mapa, teniendo los profesores preferencia en la reserva. 
@@ -69,9 +69,9 @@ Un usuario de tipo administrador puede ver y filtrar, gracias al mapa interactiv
 
 Por último, un usuario de tipo mantenimiento, puede ver las incidencias que tiene asignadas y filtrarlas mediante el mapa interactivo, así como indicar cuando una de ellas se ha completado.
 
+## 2.2 Planificación de lanzamientos
 <a name="22" />
 
-## 2.2 Planificación de lanzamientos
 **- Lanzamiento del proyecto (2017/02/13 - 2017/02/22)**
 Reunión de lanzamiento del proyecto en la que se decidirán los roles de *Scrum* a seguir por el equipo de desarrollo, definición del primer sprint, creación de la pila del producto inicial y la planificación de lanzamiento y *grooming* inicial de la pila del producto
 
@@ -84,9 +84,9 @@ Realización del segundo Sprint del primer lanzamiento del producto y finalizaci
 **- Segundo lanzamiento (2017/05/18 - 2017/07/01)**
 Realización del segundo lanzamiento, incluyendo las funcionalidades del primero y las siguientes: listar los feedback de una localización, solicitar cancelación de reserva de aula, y cancelación de reserva de aula.
 
+## 2.3 Análisis de riesgos
 <a name="23" />
 
-## 2.3 Análisis de riesgos
 Esta sección realiza un inventario de los riesgos potenciales del proceso de desarrollo más importante. Anticipando lo que puede ocurrir, es posible mitigar el riesgo tomando las medidas oportunas. Los riesgos aplican directamente al proceso de desarrollo o tienen una consecuencia directa sobre el proceso de desarrollo. El registro y monitorización de estos riesgos continúa después de que se haya redactado este informe, ya que es un proceso continuo.
 
 Los siguientes riesgos se han identificado para el proceso de desarrollo, con un total de 4 riesgos de nivel alto, y 2 de nivel medio:
@@ -105,9 +105,9 @@ Nº   | Evento | Consecuencia | Impacto (1-5) | Probabilidad (1-5)| Exp. al ries
 
 El equipo de desarrollo, el Scrum Master, y el dueño del producto son conscientes de los riesgos y monitorizan las medidas adoptadas.
 
+## 2.4 Pila de producto en su estado actual
 <a name="24" />
 
-## 2.4 Pila de producto en su estado actual
 En la siguiente tabla se recoge el estado actual de la pila junto con los criterios de aceptación. Las pantallas mencionadas hacen referencia a los bocetos de GUI incluidos en el <a href="#anexo1">ANEXO I</a>.
 
 X **Login (13)**
@@ -159,37 +159,37 @@ X **Aplicar estilo cartográfico al servicio WMS (M)**
 
 X **Teselar el servicio de mapas WMS (M)**
 
+## 2.5 Estado actual de la aplicación
 <a name="25" />
 
-## 2.5 Estado actual de la aplicación
 El estado actual de la aplicación se puede ver en el siguiente documento: [Estado actual de la aplicación](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Estado-actual-de-la-aplicaci%C3%B3n).
 
+## 2.6 Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
 <a name="26" />
 
-## 2.6 Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
 Estos aspectos se pueden encontrar en este otro documento: [Vistas del sistema](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Vistas-del-sistema).
 
+# 3. Proceso
 <a name="3" />
 
-# 3. Proceso
+## 3.1. Estrategia y herramientas usadas para tests
 <a name="31" />
 
-## 3.1. Estrategia y herramientas usadas para tests
+## 3.2. Definición de hecho
 <a name="32" />
 
-## 3.2. Definición de hecho
 - Todo el equipo de desarrollo pre-verifica los criterios de satisfacción (10 minutos).
 - El producto ha sido incluido en la rama master del repositorio de la organización y supera todos los test de integración y automáticos con TravisCI, siguiendo un *[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)* (10 minutos).
 - Tanto código de producto como su API están correctamente documentados siguiendo los estándares definidos en el documento de [estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares) (10 minutos).
 - El código del producto sigue los estándares de codificación definidos en el documento de [estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares) (5 minutos).
 - Los nombres de las variables, métodos y clases tienen que ser mínimamente descriptivos, así como guardar una consistencia semántica entre las distintas capas de implementación si se refieren al mismo concepto.
 
+## 3.3. Estrategia para la construcción automática del software
 <a name="33" />
 
-## 3.3. Estrategia para la construcción automática del software
+## 3.4. Estrategia de control de versiones
 <a name="34" />
 
-## 3.4. Estrategia de control de versiones
 Dada la importancia de agilizar el proceso de desarrollo del proyecto, pero sin dejar de
 lado un buen control de versiones, se ha decidido usar la herramienta GitHub creando una
 organización llamada smartCampUZ y siguiendo un workflow tipo “*[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)*". De esta forma la organización posee un repositorio upstream al cual nadie puede hacer ningún tipo de push directo (salvo en excepciones y situaciones extremas). A su vez, cada
@@ -229,38 +229,38 @@ Z_Cosas
 ````
 Por otro lado se han utilizado la wiki de GitHub del repositorio principal de la organización [Smart CampUZ](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki) en la cual se ha mantenido la documentación del producto constantemente actualizada por el equipo.
 
+## 3.5. Esfuerzos por persona y por actividad
 <a name="35" />
 
-## 3.5. Esfuerzos por persona y por actividad
 Esta sección permanece de forma privada, siendo interna de la organización. únicamente se incluirá en la entrega final del documento.
 
+## 3.6. Diagramas de trabajo
 <a name="36" />
 
-## 3.6. Diagramas de trabajo
+## 3.7. Velocidad del equipo
 <a name="37" />
 
-## 3.7. Velocidad del equipo
+## 3.8. Resultados de la retrospectiva
 <a name="38" />
 
-## 3.8. Resultados de la retrospectiva
+## 3.9. Medidas que se llevarán a cabo para mejorar
 <a name="39" />
 
-## 3.9. Medidas que se llevarán a cabo para mejorar
+# 4. Conclusiones
 <a name="4" />
 
-# 4. Conclusiones
+## 4.1. Resumen principal del documento
 <a name="41" />
 
-## 4.1. Resumen principal del documento
+## 4.2. Grado de cumplimiento de los objetivos
 <a name="42" />
 
-## 4.2. Grado de cumplimiento de los objetivos
+# ANEXO I: Bocetos de GUI
 <a name="anexo1" />
 
-# ANEXO I: Bocetos de GUI
 El anexo I se encuentra contenido en el documento: [Bocetos de GUI](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Bocetos-de-GUI).
 
+# ANEXO II: Manual de usuario
 <a name="anexo2" />
 
-# ANEXO II: Manual de usuario
 El anexo II se encuentra contenido en el documento: [Manual de usuario](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Manual-de-usuario).
