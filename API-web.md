@@ -2,6 +2,7 @@
 1. <a href="#signIn">Sign In</a>
 1. <a href="#feedack">Feedback</a>
 1. <a href="#list">List and filter feedback</a>
+1. <a href="#state">Manage feedback state</a>
 
 # 1. Sign In
 <a name="signIn" />
@@ -54,3 +55,22 @@ Status 200: | Status 404:
 `{ "feedbacks":[{"state":"", "worker":"", "description":"", "title":"", "location":""}] }` | A string with a description message.
 
 *Note: A request with an empty location field will result in a response with all of the feedbacks.*
+
+# 4. Manage feedback state
+<a name="state" />
+
+PUT /state
+
+**Request headers**
+```json
+{ "Authorization": "Bearer " + token }
+```
+**Request body:**
+```json
+{ "id":"", "state":"", "worker":"" }
+```
+**Response:**
+
+Status 200: | Status 404: 
+----------- | -----------
+A string with a description message. | A string with a description message.
