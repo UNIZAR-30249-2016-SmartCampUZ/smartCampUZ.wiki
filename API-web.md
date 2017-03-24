@@ -16,7 +16,7 @@ POST /signIn
 
 Status 200: | Status 404: 
 ----------- | -----------
-**Headers:** `{ "Token":"" }` **Body:**`{ "userName":"", "email":"", "type":"" }` | A string with a description message.
+**Headers:** `{ "Token":String}` **Body:**`{ "userName":String, "email":String, "type":String}` | A string with a description message.
 
 *Note: Type values can be: 'professor', 'maintenance', 'admin'.*
 
@@ -27,7 +27,7 @@ POST /reportFeedback
 
 **Request body:**
 ```json
-{ "description":"", "location":"" }
+{ "description":String, "location":String }
 ```
 **Response:**
 
@@ -46,13 +46,13 @@ POST /listFeedback
 ```
 **Request body:**
 ```json
-{ "location":"" }
+{ "location":String }
 ```
 **Response:**
 
 Status 200: | Status 404: 
 ----------- | -----------
-`{ "feedbacks":[{"state":"", "worker":"", "description":"", "title":"", "location":""}] }` | A string with a description message.
+`{ "feedbacks":[{"state":String, "worker":String, "description":String, "title":String, "location":String, "id":Integer}] }` | A string with a description message.
 
 *Note: A request with an empty location field will result in a response with all of the feedbacks.*
 
@@ -67,7 +67,7 @@ PUT /state
 ```
 **Request body:**
 ```json
-{ "id":"", "state":"", "worker":"" }
+{ "id":Integer, "state":String, "worker":String }
 ```
 **Response:**
 
