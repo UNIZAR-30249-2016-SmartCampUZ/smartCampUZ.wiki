@@ -28,7 +28,7 @@ POST /reportFeedback
 
 **Request body:**
 ```json
-{ "description":String, "location":Integer}
+{ "description":String, "location":String}
 ```
 **Response:**
 
@@ -47,7 +47,7 @@ POST /listFeedback
 ```
 **Request body:**
 ```json
-{ "location":Integer}
+{ "location":String}
 ```
 **Response:**
 
@@ -89,4 +89,4 @@ GET /locationFromCoords
 
 Status 200: | Status 404: 
 ----------- | -----------
-`{"id":Integer,"type":String,"name":String}` | A string with a description message.
+`{"id":String,"type":String,"name":String}` | A string with a description message.
