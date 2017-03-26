@@ -3,6 +3,7 @@
 1. <a href="#feedack">Feedback</a>
 1. <a href="#list">List and filter feedback</a>
 1. <a href="#state">Manage feedback state</a>
+1. <a href="#locationFromCoords">Get location information from specific coordinates</a>
 
 # 1. Sign In
 <a name="signIn" />
@@ -27,7 +28,7 @@ POST /reportFeedback
 
 **Request body:**
 ```json
-{ "description":String, "location":String }
+{ "description":String, "location":Integer}
 ```
 **Response:**
 
@@ -46,7 +47,7 @@ POST /listFeedback
 ```
 **Request body:**
 ```json
-{ "location":String }
+{ "location":Integer}
 ```
 **Response:**
 
@@ -74,3 +75,18 @@ PUT /state
 Status 200: | Status 404: 
 ----------- | -----------
 A string with a description message. | A string with a description message.
+
+# 5. Get location information from specific coordinates
+<a name="locationFromCoords" />
+
+GET /locationFromCoords
+
+**Request headers**
+```json
+{ "lat":Integer, "lng":Integer }
+```
+**Response:**
+
+Status 200: | Status 404: 
+----------- | -----------
+`{"id":Integer,"type":String,"name":String}` | A string with a description message.
