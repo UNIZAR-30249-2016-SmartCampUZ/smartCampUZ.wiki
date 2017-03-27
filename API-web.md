@@ -39,16 +39,13 @@ A string with a description message. | A string with a description message.
 # 3. List and filter feedback
 <a name="list" />
 
-POST /listFeedback
+GET /listFeedback
 
 **Request headers**
 ```json
-{ "Authorization": "Bearer " + token }
+{ "Authorization": "Bearer " + token, "location":String }
 ```
-**Request body:**
-```json
-{ "location":String}
-```
+
 **Response:**
 
 Status 200: | Status 404: 
