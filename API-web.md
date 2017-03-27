@@ -4,6 +4,7 @@
 1. <a href="#list">List and filter feedback</a>
 1. <a href="#state">Manage feedback state</a>
 1. <a href="#woker">Assign worker to report</a>
+1. <a href="#listWokers">List all the workers in the system</a>
 1. <a href="#locationFromCoords">Get location information from specific coordinates</a>
 
 # 1. Sign In
@@ -93,7 +94,23 @@ Status 200: | Status 404:
 ----------- | -----------
 A string with a description message. | A string with a description message.
 
-# 6. Get location information from specific coordinates
+# 6. List all the workers in the system
+<a name="listWorkers" />
+
+GET /listWorkers
+
+**Request headers**
+```json
+{ "Authorization": "Bearer " + token }
+```
+
+**Response:**
+
+Status 200: | Status 404: 
+----------- | -----------
+`{ "workers":[{"id":long, "email":String, "name":String}] }` | A string with a description message.
+
+# 7. Get location information from specific coordinates
 <a name="locationFromCoords" />
 
 GET /locationFromCoords
