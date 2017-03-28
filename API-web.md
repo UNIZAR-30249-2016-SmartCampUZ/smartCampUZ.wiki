@@ -29,7 +29,7 @@ Status 200: | Status 404:
 POST /reportFeedback
 
 **Request body:**
-```json
+```
 { "description":String, "location":String}
 ```
 **Response:**
@@ -44,7 +44,7 @@ A string with a description message. | A string with a description message.
 GET /listFeedback
 
 **Request headers**
-```json
+```
 { "Authorization": "Bearer " + token, "location":String }
 ```
 
@@ -62,11 +62,11 @@ Status 200: | Status 404:
 PUT /state
 
 **Request headers**
-```json
+```
 { "Authorization": "Bearer " + token }
 ```
 **Request body:**
-```json
+```
 { "id":Integer, "state":String }
 ```
 **Response:**
@@ -81,11 +81,11 @@ A string with a description message. | A string with a description message.
 PUT /assignWorker
 
 **Request headers**
-```json
+```
 { "Authorization": "Bearer " + token }
 ```
 **Request body:**
-```json
+```
 { "id":Integer, "worker":String }
 ```
 **Response:**
@@ -100,7 +100,7 @@ A string with a description message. | A string with a description message.
 GET /listWorkers
 
 **Request headers**
-```json
+```
 { "Authorization": "Bearer " + token }
 ```
 
@@ -116,11 +116,11 @@ Status 200: | Status 404:
 GET /locationFromCoords
 
 **Request headers**
-```json
-{ "lat":Integer, "lng":Integer }
+```
+{ "x":number, "y":number, "buildingFloors":[ String ] }
 ```
 **Response:**
 
 Status 200: | Status 404: 
 ----------- | -----------
-`{"id":String,"type":String,"name":String}` | A string with a description message.
+`{ "id":String, "type":String, "name":String }` | A string with a description message.
