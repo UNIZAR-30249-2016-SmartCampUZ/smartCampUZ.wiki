@@ -19,7 +19,7 @@ POST /signIn
 
 Status 200: | Status 404: 
 ----------- | -----------
-**Headers:** `{ "Token":String}` **Body:**`{ "userName":String, "email":String, "type":String}` | A string with a description message.
+**Headers:** `{ "Token":string }` **Body:**`{ "userName":string, "email":string, "type":string }` | A string with a description message.
 
 *Note: Type values can be: 'professor', 'maintenance', 'admin'.*
 
@@ -30,7 +30,7 @@ POST /reportFeedback
 
 **Request body:**
 ```
-{ "description":String, "location":String}
+{ "description":string, "location":string}
 ```
 **Response:**
 
@@ -45,14 +45,14 @@ GET /listFeedback
 
 **Request headers**
 ```
-{ "Authorization": "Bearer " + token, "location":String }
+{ "Authorization": "Bearer " + token, "location":string }
 ```
 
 **Response:**
 
 Status 200: | Status 404: 
 ----------- | -----------
-`{ "feedbacks":[{"state":String, "worker":String, "description":String, "title":String, "location":String, "id":Integer}] }` | A string with a description message.
+`{ "feedbacks":[{ "state":string, "worker":string, "description":string, "title":string, "location":string, "id":number }] }` | A string with a description message.
 
 *Note: A request with an empty location field will result in a response with all of the feedbacks.*
 
@@ -67,7 +67,7 @@ PUT /state
 ```
 **Request body:**
 ```
-{ "id":Integer, "state":String }
+{ "id":number, "state":string }
 ```
 **Response:**
 
@@ -86,7 +86,7 @@ PUT /assignWorker
 ```
 **Request body:**
 ```
-{ "id":Integer, "worker":String }
+{ "id":number, "worker":string }
 ```
 **Response:**
 
@@ -108,7 +108,7 @@ GET /listWorkers
 
 Status 200: | Status 404: 
 ----------- | -----------
-`{ "workers":[{"id":long, "email":String, "name":String}] }` | A string with a description message.
+`{ "workers":[{"id":long, "email":string, "name":string}] }` | A string with a description message.
 
 # 7. Get location information from specific coordinates
 <a name="locationFromCoords" />
@@ -117,10 +117,10 @@ GET /locationFromCoords
 
 **Request headers**
 ```
-{ "x":number, "y":number, "buildingFloors":[ String ] }
+{ "x":number, "y":number, "buildingFloors":[ string ] }
 ```
 **Response:**
 
 Status 200: | Status 404: 
 ----------- | -----------
-`{ "id":String, "type":String, "name":String }` | A string with a description message.
+`{ "id":string, "type":string, "name":string }` | A string with a description message.
