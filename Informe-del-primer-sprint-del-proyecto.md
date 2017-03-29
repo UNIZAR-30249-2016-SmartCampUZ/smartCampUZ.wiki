@@ -23,7 +23,6 @@
    1. <a href="#41">Resumen principal del documento</a>
    1. <a href="#42">Grado de cumplimiento de los objetivos</a>
 1. <a href="#anexo1">ANEXO I: Bocetos de GUI</a>
-1. <a href="#anexo2">ANEXO II: Manual de usuario</a>
 
 # 1 Introducción
 <a name="1" />
@@ -279,8 +278,3 @@ Esta sección permanece de forma privada, siendo interna de la organización. ú
 <a name="anexo1" />
 
 El anexo I se encuentra contenido en el documento: [Bocetos de GUI](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Bocetos-de-GUI).
-
-# ANEXO II: Manual de usuario
-<a name="anexo2" />
-
-El anexo II se encuentra contenido en el documento: [Manual de usuario](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Manual-de-usuario).
