@@ -76,6 +76,6 @@ Tras realizar el refinamiento de las historias de usuario con el dueño de produ
 **Teselar el servicio de mapas WMS (M)**
 
 ## Lanzamiento 2
-**Listar los feedback de una localización**
-**Solicitar cancelación de reserva de aula**
+**Listar los feedback de una localización**  
+**Solicitar cancelación de reserva de aula**  
 **Cancelación de reserva de aula**
