@@ -186,24 +186,16 @@ Estos aspectos se pueden encontrar en este otro documento: [Vistas del sistema](
 ## 3.3. Estrategia para la construcción automática del software
 <a name="33" />
 
-TODO
 Para la construcción automática del software se ha hecho uso de la herramienta
 Gradle. Esta herramienta es un sistema de construcción automático open source que se basa
 en los conceptos de construcción de Apache Ant y Apache Maven, e introduce un lenguaje
 específico de dominio basado en Groovy (DLS) en lugar del formulario XML utilizado por
 Apache Maven para declarar la configuración del proyecto.
 
-También se ha hecho uso del plugin de Gradle llamado Gretty. Dicho plugin permite
-ejecutar aplicaciones web en contenedores de servlet embebidos. A su vez, da soporte a las
-versiones 7, 8 y 9 de Jetty y a las versiones 7 y 8 de Tomcat, entre otras características.
-Envuelve las funciones del contenedor del servlet como tareas convenientes de Gradle y
-configuración DSL.
+Se ha añadido la dependencia de un plugin de Spring llamado Spring-Boot-Starter, gracias al cual se consiguen unos despliegues automáticos de la aplicación con un simple comando (`gradle bootRun`), pudiendo elegir el puerto local a desplegar. Además, se ha añadido el plugin Spring-Boot-Devtools, el cual permite hacer auto-recargas cada vez que se realizan cambios en los ficheros binarios.
 
 Se ha decidido usar esa estrategia de construcción, ya que se trata de una aplicación
-Web. De esta forma se puede probar la aplicación desplegándola en un servidor de forma rápida y sencilla con tan solo un comando. Además, se ha configurado el contenedor del plugin
-Gretty para que se despliegue en la dirección “localhost:8080”, que realice cambios en caliente
-del código con refrescos frecuentes del mismo, y también con pulsar una sola tecla durante la
-ejecución, poder reconstruir y reiniciar el servidor, o pararlo definitivamente. Todo ello resulta
+Web. De esta forma se puede probar la aplicación desplegándola en un servidor de forma rápida y sencilla con tan solo un comando. La aplicación está configurada para que el comando `gradle bootRun` despliegue en la dirección “localhost:8090”. Todo ello resulta
 especialmente útil a la hora de desarrollar o probar la aplicación Web, agilizando así el proceso
 del feedback.
 
