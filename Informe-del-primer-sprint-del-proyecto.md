@@ -279,6 +279,29 @@ Finalmente, se ha implementado una batería de tests unitarios automáticos con 
 
 ## 4.2. Grado de cumplimiento de los objetivos
 <a name="42" />
+En esta sección se va a indicar explícitamente el grado de cumplimiento de cada objetivo de los indicados en la sección de evaluación de la presentación de la asignatura.
+
+Se van a numerar todos los puntos mínimos, de notable, y de sobresaliente, indicando si se cumplen o no para poder sacar una conclusión de la nota a la que se quiere optar.
+
+**Mínimos**
+* El código del proyecto se encuentran alojados en el repositorio https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ y todo el trabajo de la aplicación ha sido desarrollada sobre él pudiéndose observar en las gráficas. Para la documentación se ha ido utilizando la wiki del repositorio anterior https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki. 
+* Para la compilación y gestión de dependencias se ha utilizado la herramienta gradle, y se puede ver en el fichero https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/blob/master/build.gradle.
+* Se ha llevado un control de esfuerzos continuo en el apartado "1_Gestión" de la plataforma Google Drive y se puede ver que se han ido realizando todas las entregas mensualmente en el moodle de la asignatura.
+* Como se puede ver en el apartado <a href="#24">Pila de producto en su estado actual</a>, la aplicación cumple adecuadamente con sus requisitos.
+* La documentación arquitectural es la adecuada al momento del proyecto, refleja fielmente el sistema, e incluye las tres vistas exigidas: módulos, componentes y conectores, y despliegue del sistema. Se puede comprobar en el apartado <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>.
+* La arquitectura del sistema es por capas como se puede ver en el apartado <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>.
+* Se usan adecuadamente los conceptos de entidades, objetos valor, agregados, fatorías y respositorios como se pueden ver en el apartado <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>.
+* Se ha puesto en marcha y se usa un servicio de mapas tipo WMS con los edificios disponibles del campus Río Ebro. Los mapas de este servicio se superponen en el cliente sobre el servicio externo de Open Street Map utilizando la herramienta Leaflet.js que proporciona un mapa de la zona. Esto se puede ver en la pantalla <a href="#25">Estado actual de la aplicación</a>.
+
+**Notable**
+* Se ha conseguido una cobertura de código con tests automáticos de más del 25%, en concreto un **XXX**. Esto se puede comprobar en el apartado <a href="#31">Estrategia y herramientas usadas para tests</a>, y además, gracias al *Badge* de la herramienta Codecov, en el readme del repositorio: https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ.
+* El modelo de dominio utiliza adecuadamente los servicios paquetes interfaces reveladoras, aserciones, funciones libres de efectos secundarios, y se puede comprobar en el apartado <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>.
+* El estilo cartográfico de los edificios en el servicio de tipo WMS refleja el tipo de uso de cada espacio pudiéndose ver en la pantalla <a href="#25">Estado actual de la aplicación</a>.
+
+**Sobresaliente**
+* La funcionalidad obligatoria elegida es la cuatro, como es puede ver en el apartado <a href="#24">Pila de producto en su estado actual</a>.
+* Se ha dejado para el segundo sprint que la arquitectura del sistema es hexagonal como se puede ver en el apartado <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>.
+* Se ha dejado para el segundo sprint que el servicio de mapas WMS se haya teselado y se use así desde el cliente.
 
 # ANEXO I: Bocetos de GUI
 <a name="anexo1" />
