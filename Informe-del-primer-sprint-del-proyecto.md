@@ -199,6 +199,7 @@ Web. De esta forma se puede probar la aplicación desplegándola en un servidor 
 especialmente útil a la hora de desarrollar o probar la aplicación Web, agilizando así el proceso
 del feedback.
 
+**añadir el despliegue de geoserver**
 
 ## 3.4. Estrategia de control de versiones
 <a name="34" />
@@ -262,6 +263,19 @@ Esta sección permanece de forma privada, siendo interna de la organización. ú
 
 ## 4.1. Resumen principal del documento
 <a name="41" />
+*Smart CampUZ* es una aplicación web centrada en ser un *"Smart Campus"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
+
+En este sprint se han completado las 6 entradas de la pila que se habían planificado, pasando todas ellas la definición de hecho establecida. La velocidad del sprint ha sido de **XXX** puntos de historia con un **XXX** de confianza, dado que solo hay un sprint de momento.
+
+Se ha conseguido un patrón **XXX** para la arquitectura del sistema y se han empleado numerosas tecnologías para la implementación del mismo. El despliegue se hace en local de forma automática gracias al software empleado para la construcción automática de la aplicación. Para ello se ha empleado la herramienta Gradle junto con el plugin Spring-Boot-Starter.
+
+Como estrategia para el control de versiones se ha decidido emplear git y su aplicación web GitHub, y se ha creado una organización específica para el proyecto. Además, se sigue un workflow de tipo "integration-manager-workflow". Junto con esta herramienta se ha integrado otra más, en esta ocasión una de integración continua para verificar que la aplicación sigue compilándose y funcionando correctamente después de cada actualización del códifo. La herramienta empleada es TravisCI, y se ha hecho uso de ella también para la ejecución de tests automáticos. Para la documentación se ha empleado la wiki del repositorio de GitHub de la organización mientras se realizan los cambios en vivo y se mantiene actualizada, por otro lado también se ha empleado la herramienta de CVS Google Drive para mantener versiones entregables de la documentación en pdf de la wiki, así como algunos datos que no se quería que fuesen públicos, sobre todo los relacionados con la gestión.
+
+Aprovechando las funcionalidades que ofrece GitHub, se ha hecho uso de su tablero para emplearlo como tablero de Scrum, junto con sus funcionalidades de issues y milestones, permitiendo una organización muy cómoda y útil del trabajo del equipo.
+
+Durante la retrospectiva realizada **XXX**
+
+Finalmente, se ha implementado una batería de tests unitarios automáticos con la herramienta MockMVC y JUnit 5, para el código de la API y la BBDD. Dichos tests se ejecutan en TravisCI cada vez que se hacen cambios en el código y cubren un total de **XXX**.
 
 ## 4.2. Grado de cumplimiento de los objetivos
 <a name="42" />
