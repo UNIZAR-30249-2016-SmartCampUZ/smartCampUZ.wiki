@@ -10,21 +10,27 @@ Las funcionalidades actuales con sus respectivas GUI se pueden ver en el siguien
 
 # 1. Acceso de usuario
 <a name="1" />
-[[images/captures/1.png]]
+[[images/captures/1_acceso_usuario.png]]
+
 # 2. Dashboard
 <a name="2" />
+[[images/captures/2_dashboard.png]]
 
 # 3. Indicar feedback
 <a name="3" />
+[[images/captures/3_indicar_feedback.png]]
 
 # 4. Listar y filtrar feedback
 <a name="4" />
+[[images/captures/4_listar_feedback.png]]
 
 # 5. Gestionar estado de feedback
 <a name="5" />
+[[images/captures/5_gestionar_estado_feedback.png]]
 
 # 6. Asignar trabajador a un feedback
 <a name="6" />
+[[images/captures/6_asignar_trabajador.png]]
 
 Todas las funcionalidades implementadas son plenamente usables y alcanzan un nivel de calidad suficiente para un lanzamiento al final del sprint. La navegación por la web se realiza de forma cómoda e intuitiva mejorando la experiencia de usuario gracias a una implementación del cliente de tipo SPA (Single Page Application).
 
