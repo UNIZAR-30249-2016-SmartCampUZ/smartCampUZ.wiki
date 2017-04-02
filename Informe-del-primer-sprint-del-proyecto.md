@@ -249,6 +249,12 @@ Esta sección permanece de forma privada, siendo interna de la organización. ú
 ## 3.6. Diagramas de trabajo
 <a name="36" />
 
+Como muestra el diagrama de *burnup* de la **Figura X**, durante las cuatro primeras semanas incluidas en el sprint no se pudieron completar ninguna de las entradas planificadas, principalmente debido al desconocimiento de algunas de las tecnologías involucradas en su funcionamiento. Además, el modelo de dominio de la aplicación también se fue discutiendo y refinando a lo largo de esas semanas, por lo que otras entradas que no requerían necesariamente de las tecnologías mencionadas también quedaron pendientes de desarrollo para semanas posteriores. 
+
+A lo largo de la quinta semana, se finalizó el Login del sistema, el cual había empezado a desarrollarse en semanas previas y se alargó debido a una de las nuevas tecnologías empleadas en su implementación y, principalmente, al refinamiento del modelo de dominio, que obligó a realizar ciertas modificaciones sobre este. De esta forma, se completaron los primeros 13 puntos de historia del sprint.
+
+En las dos semanas posteriores se finalizaron el resto de entradas pendientes, completando 13 puntos de historia más en la primera semana y los 21 restantes en la segunda, llegando así a los 47 PH totales que conformaban el sprint. Como ya se ha mencionado, la tardía finalización de estas entradas se ha debido al progresivo aprendizaje de las tecnologías necesarias que le eran desconocidas al equipo de desarrollo, así como al refinamiento del modelo de dominio. La semana final del sprint, habiendo finalizado las entradas de la pila previstas, se dedicó a realizar retrospectiva y la debida documentación.
+
 ## 3.7. Velocidad del equipo
 <a name="37" />
 
