@@ -258,6 +258,10 @@ En las dos semanas posteriores se finalizaron el resto de entradas pendientes, c
 ## 3.7. Velocidad del equipo
 <a name="37" />
 
+Dado que el equipo sólo ha llevado a cabo un sprint, y por tanto sólo se tienen datos de éste, se ha decidido tomar datos históricos de proyectos anteriores en los que han participado 3 de los 4 miembros del equipo. De esta forma, tenemos unos datos aproximados para calcular un rango de velocidades, el cual se desechará una vez se tengan suficientes datos del equipo actual para calcular una velocidad más precisa.
+
+Se han tomado como datos históricos las velocidades de 28 y 47 puntos de historia, los cuales se han sumado a los 47 puntos de historia del sprint actual para realizar la media. Mediante el cálculo de una distribución normal al 95%, se ha concluido que el rango de velocidades del equipo es de entre 23 y 59 puntos de historia (calculados como la media de los 3 datos +- la desviación típica [8.96]*2).
+
 ## 3.8. Resultados de la retrospectiva
 <a name="38" />
 
