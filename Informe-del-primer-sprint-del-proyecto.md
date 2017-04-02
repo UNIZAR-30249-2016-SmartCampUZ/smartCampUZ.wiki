@@ -156,6 +156,8 @@ X **Listar incidencias asignadas a worker (S)**
 - El usuario trabajador dispondrá de una lista con las incidencias que se le asignan. 
 
 X **Indicar tarea hecha/problema (S)**
+- El sistema permitirá que una tarea(feedback) se almacene como finalizada, bien porque ha sido completada, bien porque ha surgido un problema y no se puede arreglar. 
+- El usuario administrador podrá marcar el estado de un feedback como Hecho ó Notificado, indicando que ese feedback no se debería seguir procesando. 
 
 X **Solicitar reserva de aula (L)**
 

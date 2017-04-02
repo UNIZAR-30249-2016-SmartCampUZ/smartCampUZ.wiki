@@ -10,7 +10,7 @@ Las funcionalidades actuales con sus respectivas GUI se pueden ver en el siguien
 
 # 1. Acceso de usuario
 <a name="1" />
-
+[[images/captures/1.png]]
 # 2. Dashboard
 <a name="2" />
 
