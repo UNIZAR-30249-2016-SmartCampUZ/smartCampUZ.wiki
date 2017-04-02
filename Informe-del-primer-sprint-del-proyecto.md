@@ -174,6 +174,14 @@ Estos aspectos se pueden encontrar en este otro documento: [Vistas del sistema](
 ## 3.1. Estrategia y herramientas usadas para tests
 <a name="31" />
 
+Las pruebas para el sistema se han decidido realizar mediante tests automáticos unitarios. Para ello, se han empleado las herramientas JUnit 5 y MockMVC, proporcionadas por el framework SpringMVC. Mediante estos tests, se han probado tanto la API pública con las funcionalidades que se le ofrecen al cliente, como los servicios privados empleados por estas funcionalidades. Además, también se han probado los repositorios, entidades y objetos valor pertenecientes al modelo de datos del sistema. 
+
+MockMVC permite realizar peticiones REST a un *endpoint* de la misma forma que la haría el cliente desde el front-end. De esta forma, se realizan peticiones a cada uno de los servicios que se ofrecen para probar que todos y cada uno de ellos funcionan correctamente, no sólo con peticiones válidas sino, claro está, con todas aquellas que podrían dar problemas, probando así la gestión de errores de cada funcionalidad. Podrían no considerarse tests unitarios estrictamente debido a que no están llamando directamente a una función para probarla, sino a un *endpoint*, en este caso asociado a una función, por lo que realmente Spring está haciendo internamente el mapeo para redireccionar a la función correcta. No obstante, dado que se sabe que se está llamando a ese método que se encuentra en ese *endpoint*, se ha decidido considerar que son tests unitarios.
+
+En relación a la cobertura de los tests que se han mencionado, se ha decidido integrar en el proyecto una nueva herramienta que permite, mediante un análisis estático del código, mostrar en cada estado del proyecto la cobertura del código en ese momento. Dicha herramienta es Codecov, la cual puede integrarse fácilmente con GitHub, dándole acceso al repositorio para realizar el análisis tras cada *commit* y *pull request* y mostrarlo en un nuevo comentario. De esta forma, Codecov muestra si la cobertura del código ha aumentado, descendido o si sigue igual tras añadir el contenido que se incluya en dicho *commit* o *pull request*.
+
+En el momento de la finalización de este primer sprint se ha conseguido alcanzar un 64,59% de cobertura total del proyecto, como puede verse en las figuras **X1**, que muestra el estado actual del proyecto, y **X2**, que muestra el progreso de la cobertura del proyecto a lo largo del sprint.
+
 ## 3.2. Definición de hecho
 <a name="32" />
 
