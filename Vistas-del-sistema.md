@@ -7,6 +7,16 @@
 
 ## 1.1 Modelo de datos - Vista de módulos
 
+En este vista se puede apreciar los elementos del modelo de datos así como sus relaciones entre sí. El diseó s eha hecho bajo la técnica de *Domain Driven Design* cumpliendo sus pautas y principios. Por ello los únicos elementos que aparecen en él son Entidades, Objetos Valor, Servicios y Repositorios. De manera inherente encontramos también los agregados de Worker y Report. En este momento aun no se ha considerado necesaria la inclusión de ningun objeto factoría.
+
+Las únicas decisiones de peso que cabría destacar con la relación entre la entidad Worker y la entidad Report ya que existían tres soluciones posibles:
+
+La primera de ellas era prescindir totalmente de su relación y referenciar al Worker desde el Report mediante su id. Se desechó esa opción ya que no era la más conveniente.
+
+La segunda opción era una relación bidireccional que permitiera la navegabilidad desde ambos puntos. Si bien era interesante dicha posibilidad, no era necesaría en este momento así que tampoco se optó por esta.
+
+Finalmente la tercera opción y la que fue escogida por equipo fue dotar de navegabilidad desde el Report al Worker ya que era una relación más intuitiva y que iba a ser necesaría en un futuro temprano.
+
 [[images/diagrams/Modelo.png]]
 
 <a name="2" />
