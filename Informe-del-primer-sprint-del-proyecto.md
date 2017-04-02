@@ -141,10 +141,19 @@ X **Listar y filtrar todos los feedback (8)**
 - El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar feedback.
 
 X **Gestionar estado de feedback (5)**
+- El usuario administrador dispondrá de un listado con todos los posibles estados de cada feedback que aparecerán en la parte izquierda de la pantalla, una vez que pulse un determinado feedback.
+- El usuario administrador podrá asignar un estado a un feedback desde el menú que aparezca cuando pulse sobre un feedback existente.
+- El sistema contendrá los siguientes estados disponibles para los feedbacks: Asignado, Aprobado, Hecho, Confirmado, Denegado, Notificado.
+- El sistema dispondrá de una política interna que regulará las transiciones de un estado a otro, permitiéndo únicamente las transiciones válidas. 
+- El usuario administrador podrá cambiar el estado de un feedback, desde el menú que aparece cuando pulse sobre un feedback de la lista de la derecha de la pantalla. 
 
 X **Asignar trabajador a un feedback (5)**
+- El usuario administrador podrá asignar un trabajador a un feedback cuando el estado del mismo es Aprobado. Esto se hará desde la parte derecha de la pantalla, una vez que se pulse sobre un feedback.
+- El sistema permitirá asignar un trabajador a un feedback desde el menú que aparece una vez que pulse sobre un feedback en la parte derecha de la pantalla.
 
 X **Listar incidencias asignadas a worker (S)**
+- El sistema permitirá listar las incidencias que tiene asignadas un trabajador. Se mostrará un listado permanente en la parte derecha de la pantalla del trabajador
+- El usuario trabajador dispondrá de una lista con las incidencias que se le asignan. 
 
 X **Indicar tarea hecha/problema (S)**
 
