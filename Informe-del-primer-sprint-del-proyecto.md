@@ -182,6 +182,12 @@ En relación a la cobertura de los tests que se han mencionado, se ha decidido i
 
 En el momento de la finalización de este primer sprint se ha conseguido alcanzar un 64,59% de cobertura total del proyecto, como puede verse en las figuras **X1**, que muestra el estado actual del proyecto, y **X2**, que muestra el progreso de la cobertura del proyecto a lo largo del sprint.
 
+[[images/charts/Coverage.png]]
+**Figura X1**. Cobertura del proyecto al final del primer sprint.
+
+[[images/charts/coverage_chart.png]]
+**Figura X2**. Gráfica del progreso de la cobertura del proyecto en el primer sprint.
+
 ## 3.2. Definición de hecho
 <a name="32" />
 
@@ -262,6 +268,9 @@ Como muestra el diagrama de *burnup* de la **Figura X**, durante las cuatro prim
 A lo largo de la quinta semana, se finalizó el Login del sistema, el cual había empezado a desarrollarse en semanas previas y se alargó debido a una de las nuevas tecnologías empleadas en su implementación y, principalmente, al refinamiento del modelo de dominio, que obligó a realizar ciertas modificaciones sobre este. De esta forma, se completaron los primeros 13 puntos de historia del sprint.
 
 En las dos semanas posteriores se finalizaron el resto de entradas pendientes, completando 13 puntos de historia más en la primera semana y los 21 restantes en la segunda, llegando así a los 47 PH totales que conformaban el sprint. Como ya se ha mencionado, la tardía finalización de estas entradas se ha debido al progresivo aprendizaje de las tecnologías necesarias que le eran desconocidas al equipo de desarrollo, así como al refinamiento del modelo de dominio. La semana final del sprint, habiendo finalizado las entradas de la pila previstas, se dedicó a realizar retrospectiva y la debida documentación.
+
+[[images/charts/Diagrama_burnup.png]]
+**Figura X**. Diagrama de burnup del primer sprint.
 
 ## 3.7. Velocidad del equipo
 <a name="37" />
