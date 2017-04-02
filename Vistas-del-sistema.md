@@ -23,8 +23,16 @@ Finalmente la tercera opción y la que fue escogida por equipo fue dotar de nave
 
 ## 1.2 Visión general del sistema - Vista de CyC
 
+Este vista es especialmente interesante debido a que muestra la clara organización en 3 capas siguiendo el principio de arquitectura exagonal. Gracias al principio de inversión de dependencias los objetos del modelo no actuan directamente con las implementaciones de la capa de infraestructura, la cual no están autorizados a usar.
+
+También es interesante el papel que juega GeoServer, que ofrece una API propia que es usada automáticamente por el frontend para visualizar los mapas de forma transparente para el usuario.
+
 [[images/diagrams/Bajo nivel - Diagrama CyC.png]]
 
 <a name="3" />
 
 ## 1.3 Despliegue - Vista de distribución
+
+En este vista se puede apreciar el despliegue de la aplicación siendo Spring el contenedor de la misma y con GeoServer como servicio auxiliar. La base de datos en PostgreSQL almacena tanto los mapas como la información necesaria para le funcionamiento de la aplicación y el modelo.
+
+[[images/diagrams/Despliegue.png]]
