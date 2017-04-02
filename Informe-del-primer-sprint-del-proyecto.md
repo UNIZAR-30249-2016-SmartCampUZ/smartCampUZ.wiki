@@ -185,7 +185,7 @@ En el momento de la finalización de este primer sprint se ha conseguido alcanza
 [[images/charts/Coverage.png]]
 **Figura X1**. Cobertura del proyecto al final del primer sprint.
 
-[[images/charts/coverage_chart.png]]
+[[images/charts/coverage-chart.png]]
 **Figura X2**. Gráfica del progreso de la cobertura del proyecto en el primer sprint.
 
 ## 3.2. Definición de hecho
@@ -270,6 +270,7 @@ A lo largo de la quinta semana, se finalizó el Login del sistema, el cual habí
 En las dos semanas posteriores se finalizaron el resto de entradas pendientes, completando 13 puntos de historia más en la primera semana y los 21 restantes en la segunda, llegando así a los 47 PH totales que conformaban el sprint. Como ya se ha mencionado, la tardía finalización de estas entradas se ha debido al progresivo aprendizaje de las tecnologías necesarias que le eran desconocidas al equipo de desarrollo, así como al refinamiento del modelo de dominio. La semana final del sprint, habiendo finalizado las entradas de la pila previstas, se dedicó a realizar retrospectiva y la debida documentación.
 
 [[images/charts/Diagrama_burnup.png]]
+
 **Figura X**. Diagrama de burnup del primer sprint.
 
 ## 3.7. Velocidad del equipo
