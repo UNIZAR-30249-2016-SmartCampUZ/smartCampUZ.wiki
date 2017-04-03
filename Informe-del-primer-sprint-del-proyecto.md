@@ -123,7 +123,7 @@ V **Dashboard (8)**
 - El sistema siempre mostrará una lista de acciones asociada al tipo de usuario que se encuentre utilizándolo en la mitad derecha de la pantalla.
 - El sistema siempre mostrará un navbar con el logo y al menos, la funcionalidad de inicio de sesión en la parte superior de la pantalla.
 
-X **Indicar feedback (8)**
+V **Indicar feedback (8)**
 - El usuario anónimo y el usuario profesor podrán reportar feedback.
 - El usuario podrá seleccionar una localización en el mapa, en la sección de la izquierda de la pantalla, para marcar la zona en la que quiere reportar feedback.
 - El sistema mostrará siempre la localización que se tiene seleccionada del mapa para reportar feedback.
@@ -132,7 +132,7 @@ X **Indicar feedback (8)**
 - El formulario constará de una descripción de texto que no puede ser nulo y un botón para enviar la información al sistema.
 - El sistema mostrará un mensaje indicando si se ha realizado o no la petición y un breve texto explicativo.
 
-X **Listar y filtrar todos los feedback (8)**
+V **Listar y filtrar todos los feedback (8)**
 - El usuario administrador podrá listar y filtrar todos los feedbacks.
 - El usuario administrador tendrá visible permanentemente una opción en la sección de la derecha de la pantalla que permitirá mostrar el listado de todos los feedback.
 - El sistema mostrará inicialmente toda la lista de feedbacks sin aplicarle ningún filtro.
@@ -140,22 +140,22 @@ X **Listar y filtrar todos los feedback (8)**
 - El usuario administrador podrá filtrar el listado con unas opciones, en la sección de la derecha de la pantalla, por el estado de los feedback.
 - El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar feedback.
 
-X **Gestionar estado de feedback (5)**
+V **Gestionar estado de feedback (5)**
 - El usuario administrador dispondrá de un listado con todos los posibles estados de cada feedback que aparecerán en la parte izquierda de la pantalla, una vez que pulse un determinado feedback.
 - El usuario administrador podrá asignar un estado a un feedback desde el menú que aparezca cuando pulse sobre un feedback existente.
 - El sistema contendrá los siguientes estados disponibles para los feedbacks: Asignado, Aprobado, Hecho, Confirmado, Denegado, Notificado.
 - El sistema dispondrá de una política interna que regulará las transiciones de un estado a otro, permitiéndo únicamente las transiciones válidas. 
 - El usuario administrador podrá cambiar el estado de un feedback, desde el menú que aparece cuando pulse sobre un feedback de la lista de la derecha de la pantalla. 
 
-X **Asignar trabajador a un feedback (5)**
+V **Asignar trabajador a un feedback (5)**
 - El usuario administrador podrá asignar un trabajador a un feedback cuando el estado del mismo es Aprobado. Esto se hará desde la parte derecha de la pantalla, una vez que se pulse sobre un feedback.
 - El sistema permitirá asignar un trabajador a un feedback desde el menú que aparece una vez que pulse sobre un feedback en la parte derecha de la pantalla.
 
-X **Listar incidencias asignadas a worker (S)**
+V **Listar incidencias asignadas a worker (S)**
 - El sistema permitirá listar las incidencias que tiene asignadas un trabajador. Se mostrará un listado permanente en la parte derecha de la pantalla del trabajador
 - El usuario trabajador dispondrá de una lista con las incidencias que se le asignan. 
 
-X **Indicar tarea hecha/problema (S)**
+V **Indicar tarea hecha/problema (S)**
 - El sistema permitirá que una tarea(feedback) se almacene como finalizada, bien porque ha sido completada, bien porque ha surgido un problema y no se puede arreglar. 
 - El usuario administrador podrá marcar el estado de un feedback como Hecho ó Notificado, indicando que ese feedback no se debería seguir procesando. 
 
@@ -226,7 +226,7 @@ Web. De esta forma se puede probar la aplicación desplegándola en un servidor 
 especialmente útil a la hora de desarrollar o probar la aplicación Web, agilizando así el proceso
 del feedback.
 
-**añadir el despliegue de geoserver**
+Por último se dispone de dos ficheros llamados "resetDB.sh" y "dump.sh" (este último no está alojado en el repositorio de GitHub ya que contiene datos que no pueden ser compartidos por orden del centro universitario), los cuales han de ser ejecutados la primera vez que se va a iniciar la aplicación para crear y poblar todas las bases de datos.
 
 ## 3.4. Estrategia de control de versiones
 <a name="34" />
@@ -304,11 +304,12 @@ Se han tomado como datos históricos las velocidades de 28 y 47 puntos de histor
 
 ## 4.1. Resumen principal del documento
 <a name="41" />
-*Smart CampUZ* es una aplicación web centrada en ser un *"Smart Campus"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
 
-En este sprint se han completado las 6 entradas de la pila que se habían planificado, pasando todas ellas la definición de hecho establecida. La velocidad del sprint ha sido de **XXX** puntos de historia con un **XXX** de confianza, dado que solo hay un sprint de momento.
+*Smart CampUZ* es una aplicación web centrada en ser un *\"Smart Campus\"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
 
-Se ha conseguido un patrón **XXX** para la arquitectura del sistema y se han empleado numerosas tecnologías para la implementación del mismo. El despliegue se hace en local de forma automática gracias al software empleado para la construcción automática de la aplicación. Para ello se ha empleado la herramienta Gradle junto con el plugin Spring-Boot-Starter.
+En este sprint se han completado las 6 entradas de la pila que se habían planificado, pasando todas ellas la definición de hecho establecida. La velocidad del equipo es de entre 23 y 59 puntos de historia con una desviación típica de +- [8.96]*2.
+
+Se ha seguido un patrón de arquitectura hexagonal para el diseño del sistema y se han empleado numerosas tecnologías para la implementación del mismo. Se ha aplicado la técnica de *Domain Driven Design* pudiéndose apreciar elementos como *Entidades*, *Objetos Valor*, *Servicios* y *Repositorios*. El despliegue se hace en local de forma automática gracias al software empleado para la construcción automática de la aplicación. Para ello se ha empleado la herramienta Gradle junto con el plugin Spring-Boot-Starter. Dicho proceso incluye un cliente que se conecta con GeoServer, y paralelamente mantiene una conexión con el servidor de SpringBoot que a su vez se conecta con una base de datos PostgreSQL
 
 Como estrategia para el control de versiones se ha decidido emplear git y su aplicación web GitHub, y se ha creado una organización específica para el proyecto. Además, se sigue un workflow de tipo "integration-manager-workflow". Junto con esta herramienta se ha integrado otra más, en esta ocasión una de integración continua para verificar que la aplicación sigue compilándose y funcionando correctamente después de cada actualización del códifo. La herramienta empleada es TravisCI, y se ha hecho uso de ella también para la ejecución de tests automáticos. Para la documentación se ha empleado la wiki del repositorio de GitHub de la organización mientras se realizan los cambios en vivo y se mantiene actualizada, por otro lado también se ha empleado la herramienta de CVS Google Drive para mantener versiones entregables de la documentación en pdf de la wiki, así como algunos datos que no se quería que fuesen públicos, sobre todo los relacionados con la gestión.
 
@@ -316,7 +317,7 @@ Aprovechando las funcionalidades que ofrece GitHub, se ha hecho uso de su tabler
 
 Durante la retrospectiva realizada **XXX**
 
-Finalmente, se ha implementado una batería de tests unitarios automáticos con la herramienta MockMVC y JUnit 5, para el código de la API y la BBDD. Dichos tests se ejecutan en TravisCI cada vez que se hacen cambios en el código y cubren un total de **XXX**.
+Finalmente, se ha implementado una batería de tests unitarios automáticos con la herramienta MockMVC y JUnit 5, para el código de la API y la BBDD. Dichos tests se ejecutan en TravisCI cada vez que se hacen cambios en el código y cubren un total de 64.59%.
 
 ## 4.2. Grado de cumplimiento de los objetivos
 <a name="42" />
