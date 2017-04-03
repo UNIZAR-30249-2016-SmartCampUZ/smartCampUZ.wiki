@@ -356,7 +356,7 @@ Como estrategia para el control de versiones se ha decidido emplear git y su apl
 
 Aprovechando las funcionalidades que ofrece GitHub, se ha hecho uso de su tablero para emplearlo como tablero de Scrum, junto con sus funcionalidades de issues y milestones, permitiendo una organización muy cómoda y útil del trabajo del equipo.
 
-Durante la retrospectiva realizada **XXX**
+Durante la retrospectiva realizada tras la finalización del primer sprint, se han encontrado algunos defectos y/o carencias en el proyecto, la organización y el desarrollo del mismo que podrían mejorarse. Se an propuesto por tanto, una serie de mejoras para aquellas carencias que se consideran importantes o que podrían suponer un problema en el futuro.
 
 Finalmente, se ha implementado una batería de tests unitarios automáticos con la herramienta MockMVC y JUnit 5, para el código de la API y la BBDD. Dichos tests se ejecutan en TravisCI cada vez que se hacen cambios en el código y cubren un total de 64.59%.
 
