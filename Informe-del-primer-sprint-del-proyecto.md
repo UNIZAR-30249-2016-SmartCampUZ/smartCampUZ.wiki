@@ -322,27 +322,23 @@ Teniendo en cuenta que la retrospectiva se realizó entre los cuatro miembros de
 Analizando los resultados del apartado anterior, durante la reunión de retrospectiva se decidieron las siguientes medidas para mejorar la calidad tanto del proceso Scrum como del proyecto en sí: 
 
 #### Nombrado: 
-No ha obtenido una nota baja, pero sí se ha detectado un cambio necesario en algunos nombres con mismo significado, concretamente feedback y report, que se refieren a lo mismo.
+Aunque el nombrado no ha obtenido una nota baja, sí se ha detectado un cambio necesario en algunos nombres con mismo significado, concretamente feedback y report, que se refieren a lo mismo.
 
-Propiedad colectiva:
-Se es consciente de que los miembros están especializados cada uno en una parte del proyecto y no se proponen mejoras para solucionarlo.
+#### Propiedad colectiva:
+Se es consciente de que los miembros están especializados cada uno en una parte del proyecto y, dada la naturaleza del mismo, donde dadas las circumstancias lo más adecuado es el modelo que se está siguiendo, no se proponen mejoras para solucionarlo.
 
-Automatización del build:
-Se ha detectado que falta una parte de la automatización relacionada con la configuración de Geoserver.
+#### Automatización del build:
+Se ha detectado que falta una parte de la automatización. Concretamente, se trata de la instalación y despliegue de Geoserver. Se propone como mejora la creación de un script para la configuración automática de Geoserver.
 
-Se propone la mejora de hacer un script para la configuración automática de Geoserver.
-
-Tests de aceptación automáticos:
+#### Tests de aceptación automáticos:
 El sistema no cuenta con tests de aceptación automáticos y no se proponen mejoras para incluirlos dado que no son requisito de la asignatura y no se cuenta con el tiempo necesario para realizarlos.
 
-Estimación de entradas y tareas de la pila:
-Pese a que se ha detectado que las estimaciones se han desviado del tiempo invertido en ellas, no se propone ninguna mejora dado que se deben al desconocimiento tanto de la arquitectura del sistema como de las tecnologías empleadas. Además, dada la naturaleza de la asignatura, se exige una refactorización constante durante el desarrollo del trabajo y estamos obligados a seguir un ritmo de trabajo debido a los conocimientos iniciales de las tecnologías, que se han ido explicando a lo largo del sprint.
-Visibilidad del proyecto:
-No todos los miembros del equipo eran conscientes del estado actual del proyecto.
+#### Estimación de entradas y tareas de la pila:
+Pese a que se ha detectado que las estimaciones se han desviado del tiempo invertido en ellas, no se propone ninguna mejora dado que se deben al desconocimiento tanto de la arquitectura del sistema como de las tecnologías empleadas. Además, dada la naturaleza de la asignatura, se exige una refactorización constante durante el desarrollo del trabajo y se está obligado a seguir un ritmo de trabajo concreto puesto que los conocimientos iniciales de las tecnologías, que se han ido explicando a lo largo del sprint.
 
-Se propone que el equipo se comprometa a actualizar periódicamente el tablero canvan del proyecto en GitHub.
 
-Se propone también realizar una reunión semanal los lunes, presencial o por Skype, para responder preguntas del tipo: ¿Qué se ha hecho a lo largo de la semana? ¿Qué se va a hacer esta semana? ¿Alguna dificultad?
+#### Visibilidad del proyecto:
+La razón de una calificación tan baja en este apartado se debe a que en determinados momentos, no todos los miembros del equipo eran conscientes del estado actual del proyecto debido a una falta de feedback en las tareas que se iban realizando. Se propone como medida que el equipo se comprometa a actualizar periódicamente el tablero canvan del proyecto en GitHub. Además, como una medida alternativa se propone realizar una reunión semanal los lunes, presencial o por Skype, para responder preguntas del tipo: ¿Qué se ha hecho a lo largo de la semana? ¿Qué se va a hacer esta semana? ¿Alguna dificultad?
 
 # 4. Conclusiones
 <a name="4" />
