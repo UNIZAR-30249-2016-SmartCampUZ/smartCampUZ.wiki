@@ -336,7 +336,7 @@ Se van a numerar todos los puntos mínimos, de notable, y de sobresaliente, indi
 * Se ha puesto en marcha y se usa un servicio de mapas tipo WMS con los edificios disponibles del campus Río Ebro. Los mapas de este servicio se superponen en el cliente sobre el servicio externo de Open Street Map utilizando la herramienta Leaflet.js que proporciona un mapa de la zona. Esto se puede ver en la pantalla <a href="#25">Estado actual de la aplicación</a>.
 
 **Notable**
-* Se ha conseguido una cobertura de código con tests automáticos de más del 25%, en concreto un **XXX**. Esto se puede comprobar en el apartado <a href="#31">Estrategia y herramientas usadas para tests</a>, y además, gracias al *Badge* de la herramienta Codecov, en el readme del repositorio: https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ.
+* Se ha conseguido una cobertura de código con tests automáticos de más del 25%, en concreto un 64.59%. Esto se puede comprobar en el apartado <a href="#31">Estrategia y herramientas usadas para tests</a>, y además, gracias al *Badge* de la herramienta Codecov, en el readme del repositorio: https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ.
 * El modelo de dominio utiliza adecuadamente los servicios paquetes interfaces reveladoras, aserciones, funciones libres de efectos secundarios, y se puede comprobar en el package <a href="https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/tree/master/src/main/java/es/unizar/smartcampuz/model">model</a> del código del proyecto.
 * El estilo cartográfico de los edificios en el servicio de tipo WMS refleja el tipo de uso de cada espacio pudiéndose ver en la pantalla <a href="#25">Estado actual de la aplicación</a>.
 
