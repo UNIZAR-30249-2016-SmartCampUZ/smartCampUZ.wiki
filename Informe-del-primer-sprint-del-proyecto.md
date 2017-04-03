@@ -296,8 +296,53 @@ Se han tomado como datos históricos las velocidades de 28 y 47 puntos de histor
 ## 3.8. Resultados de la retrospectiva
 <a name="38" />
 
+Teniendo en cuenta que la retrospectiva se realizó entre los cuatro miembros del equipo Scrum y tomando como unidades de medida el 0, 1 y 2, se valoraron los siguientes aspectos del proyecto durante el primer Sprint:  
+ 
+ - La existencia de los suficientes test unitarios automáticos:  	8
+ - El desarrollo de un diseño simple de la aplicación: 		 	6
+ - Un sistema de nombrado adecuado e intuitivo:	 	 		6
+ - Una correcta y eficiente refactorización: 				8
+ - Directivas sobre propiedad colectiva: 				1
+ - La calidad de la documentación del diseño arquitectural: 		7
+ - Existencia y calidad de scripts para automatización del build:	5
+ - Existencia y calidad de un control de versiones:	 		8
+ - Calidad y claridad de las historias de usuario: 			6
+ - Existencia y calidad de test de aceptación automáticos: 		0
+ - Estimación inicial de entradas de la pila: 				4
+ - Estimación inicial de tareas: 					3
+ - Un ritmo de trabajo uniforme y repartido entre los integrantes: 	7
+ - Visibilidad del proyecto para todos los miembros del mismo: 		3
+ - Existencia y calidad y uso de un canal de comunicación: 		7
+ - Existencia, calidad y uso de herramientas Scrum: 			8
+
+
 ## 3.9. Medidas que se llevarán a cabo para mejorar
 <a name="39" />
+
+Analizando los resultados del apartado anterior, durante la reunión de retrospectiva se decidieron las siguientes medidas para mejorar la calidad tanto del proceso Scrum como del proyecto en sí: 
+
+#### Nombrado: 
+No ha obtenido una nota baja, pero sí se ha detectado un cambio necesario en algunos nombres con mismo significado, concretamente feedback y report, que se refieren a lo mismo.
+
+Propiedad colectiva:
+Se es consciente de que los miembros están especializados cada uno en una parte del proyecto y no se proponen mejoras para solucionarlo.
+
+Automatización del build:
+Se ha detectado que falta una parte de la automatización relacionada con la configuración de Geoserver.
+
+Se propone la mejora de hacer un script para la configuración automática de Geoserver.
+
+Tests de aceptación automáticos:
+El sistema no cuenta con tests de aceptación automáticos y no se proponen mejoras para incluirlos dado que no son requisito de la asignatura y no se cuenta con el tiempo necesario para realizarlos.
+
+Estimación de entradas y tareas de la pila:
+Pese a que se ha detectado que las estimaciones se han desviado del tiempo invertido en ellas, no se propone ninguna mejora dado que se deben al desconocimiento tanto de la arquitectura del sistema como de las tecnologías empleadas. Además, dada la naturaleza de la asignatura, se exige una refactorización constante durante el desarrollo del trabajo y estamos obligados a seguir un ritmo de trabajo debido a los conocimientos iniciales de las tecnologías, que se han ido explicando a lo largo del sprint.
+Visibilidad del proyecto:
+No todos los miembros del equipo eran conscientes del estado actual del proyecto.
+
+Se propone que el equipo se comprometa a actualizar periódicamente el tablero canvan del proyecto en GitHub.
+
+Se propone también realizar una reunión semanal los lunes, presencial o por Skype, para responder preguntas del tipo: ¿Qué se ha hecho a lo largo de la semana? ¿Qué se va a hacer esta semana? ¿Alguna dificultad?
 
 # 4. Conclusiones
 <a name="4" />
