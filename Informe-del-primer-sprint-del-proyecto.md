@@ -334,12 +334,12 @@ Se van a numerar todos los puntos mínimos, de notable, y de sobresaliente, indi
 
 **Notable**
 * Se ha conseguido una cobertura de código con tests automáticos de más del 25%, en concreto un **XXX**. Esto se puede comprobar en el apartado <a href="#31">Estrategia y herramientas usadas para tests</a>, y además, gracias al *Badge* de la herramienta Codecov, en el readme del repositorio: https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ.
-* El modelo de dominio utiliza adecuadamente los servicios paquetes interfaces reveladoras, aserciones, funciones libres de efectos secundarios, y se puede comprobar en el apartado <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>.
+* El modelo de dominio utiliza adecuadamente los servicios paquetes interfaces reveladoras, aserciones, funciones libres de efectos secundarios, y se puede comprobar en el package <a href="https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/tree/master/src/main/java/es/unizar/smartcampuz/model">model</a> del código del proyecto.
 * El estilo cartográfico de los edificios en el servicio de tipo WMS refleja el tipo de uso de cada espacio pudiéndose ver en la pantalla <a href="#25">Estado actual de la aplicación</a>.
 
 **Sobresaliente**
 * La funcionalidad obligatoria elegida es la cuatro, como es puede ver en el apartado <a href="#24">Pila de producto en su estado actual</a>.
-* Se ha dejado para el segundo sprint que la arquitectura del sistema es hexagonal como se puede ver en el apartado <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>.
+* La arquitectura del sistema es hexagonal como se puede apreciar en el orden de las capas en la sección <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>, en la cual se puede ver que por ejemplo la capa de infraestructura queda arriba, en medio la de aplicación y abajo la de modelo.
 * Se ha dejado para el segundo sprint que el servicio de mapas WMS se haya teselado y se use así desde el cliente.
 
 # ANEXO I: Bocetos de GUI
