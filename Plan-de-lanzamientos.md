@@ -58,20 +58,29 @@ Tras realizar el refinamiento de las historias de usuario con el dueño de produ
 - El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar feedback.
 
 **Gestionar estado de feedback (5)**
+- El usuario administrador dispondrá de un listado con todos los posibles estados de cada feedback que aparecerán en la parte derecha de la pantalla, una vez que pulse un determinado feedback.
+- El usuario administrador podrá asignar un estado a un feedback desde el menú que aparezca cuando pulse sobre un feedback existente.
+- El sistema contendrá los siguientes estados disponibles para los feedbacks: Asignado, Aprobado, Hecho, Confirmado, Denegado, Notificado.
+- El sistema dispondrá de una política interna que regulará las transiciones de un estado a otro, permitiéndo únicamente las transiciones válidas. 
+- El usuario administrador podrá cambiar el estado de un feedback, desde el menú que aparece cuando pulse sobre un feedback de la lista de la derecha de la pantalla. 
 
 **Asignar trabajador a un feedback (5)**
+- El usuario administrador podrá asignar un trabajador a un feedback cuando el estado del mismo es Asignado. Esto se hará desde la parte derecha de la pantalla, una vez que se pulse sobre un feedback.
+- El sistema permitirá asignar un trabajador a un feedback desde el menú que aparece una vez que pulse sobre un feedback en la parte derecha de la pantalla.
 
 **Listar incidencias asignadas a worker (S)**
+- El sistema permitirá listar las incidencias que tiene asignadas un trabajador. Se mostrará un listado permanente en la parte derecha de la pantalla del trabajador
+- El usuario trabajador dispondrá de una lista con las incidencias que se le asignan. 
 
 **Indicar tarea hecha/problema (S)**
+- El sistema permitirá que una tarea(feedback) se almacene como finalizada, bien porque ha sido completada, bien porque ha surgido un problema y no se puede arreglar. 
+- El usuario administrador podrá marcar el estado de un feedback como Hecho ó Notificado, indicando que ese feedback no se debería seguir procesando. 
 
 **Solicitar reserva de aula (L)**
 
 **Mandar correo de confirmación (S)**
 
 **Aprobar/denegar reserva de aula (M)**
-
-**Aplicar estilo cartográfico al servicio WMS (M)**
 
 **Teselar el servicio de mapas WMS (M)**
 
