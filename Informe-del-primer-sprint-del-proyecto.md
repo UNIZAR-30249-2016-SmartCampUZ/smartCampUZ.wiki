@@ -294,24 +294,24 @@ Se han tomado como datos históricos las velocidades de 28 y 47 puntos de histor
 ## 3.8. Resultados de la retrospectiva
 <a name="38" />
 
-Teniendo en cuenta que la retrospectiva se ha realizado entre los cuatro miembros del equipo Scrum y tomando como unidades de medida el 0, 1 y 2, se han valorado los siguientes aspectos del proyecto durante el primer Sprint:  
+Teniendo en cuenta que la retrospectiva se ha realizado entre los cuatro miembros del equipo Scrum y tomando como unidades de medida el 0, 1 y 2 (siendo el 0 un valor negativo y el 2 un valor positivo), se han valorado los siguientes aspectos del proyecto durante el primer Sprint:  
  
- - La existencia de los suficientes test unitarios automáticos:  	8
- - El desarrollo de un diseño simple de la aplicación: 		 	6
- - Un sistema de nombrado adecuado e intuitivo:	 	 		6
- - Una correcta y eficiente refactorización: 				8
- - Directivas sobre propiedad colectiva: 				1
- - La calidad de la documentación del diseño arquitectural: 		7
- - Existencia y calidad de scripts para automatización del build:	5
- - Existencia y calidad de un control de versiones:	 		8
- - Calidad y claridad de las historias de usuario: 			6
- - Existencia y calidad de test de aceptación automáticos: 		0
- - Estimación inicial de entradas de la pila: 				4
- - Estimación inicial de tareas: 					3
- - Un ritmo de trabajo uniforme y repartido entre los integrantes: 	7
- - Visibilidad del proyecto para todos los miembros del mismo: 		3
- - Existencia y calidad y uso de un canal de comunicación: 		7
- - Existencia, calidad y uso de herramientas Scrum: 			8
+ - Se ha observado que el proyecto cuenta con la existencia de suficientes test unitarios automáticos. Al tener como requisito obligatorio de la asignatura la cobertura de al menos un 25% del código mediante tests unitarios automáticos, desde un principio la mayor parte del código que se ha desarrollado ha sido respaldado por sus respectivos tests, lográndo una cobertura actual del 65%. Por lo tanto, el equipo decidió valorar esta directiva con un 8/8. 
+ - La métrica del diseño simple de la aplicación ha sido valorada con un 6/8 puesto que, aunque el equipo es consciente de que gracias a la constante refactorización que se ha ido haciendo, el diseño y estructura final del proyecto ha resultado bastante simple e intuitivo, no todos han coincidido en que se pueda seguir o entender a la perfección.
+ - Gracias al requisito de la asignatura que mencionaba que se debía seguir un sistema de nombrado adecuado e intuitivo, la métrica que adopta el mismo nombre ha obtenido una valoración del 6/8. El motivo por el cual no ha logrado la máxima puntuación es debido a que existe contradicción a lo largo tanto del código, como del informe sobre el término que representan los comentarios/sugerencias/incidencias que puede introducir un usuario en la aplicación; concrétamente, se emplean las palabras "feedback" o "report", ámbas refiriéndose a lo mismo.
+ - La métrica de una correcta y eficiente refactorización ha obtenido la máxima puntuación (8/8) puesto que se considera que globalmente, debido a las múltiples iniciativas de refactorización tanto del código como de la documentación, se han conseguido resultados satisfactorios que de otra manera no habrían sido posibles.
+ - Una de las métricas cuya puntuación ha resultado ser más negativa ha sido la propiedad colectiva: Aunque no es un problema para el desarrollo del proyecto actual, se es consciente de que existe esta carencia en el equipo dado que cada miembro está especializado en una o varias tecnologías, sin dominar por completo todas las involucradas. Es por ello que esta métrica ha obtenido una puntuación de 1/10.
+ - En cuanto a la calidad de la documentación del diseño arquitectural, se ha obtenido un 7/10 puesto que los diagramas se han diseñado adecuadamente, en paralelo al desarrollo del código tanto para un mejor entendimiento del código como para detectar fallos arquitecturales.
+ - La métrica que indica la existencia y calidad de scripts para automatización del build ha obtenido un 5/8. Si bien es cierto que actualmente existen scripts tanto para la compilación, integración de dependencias y el despliegue de la aplicación, se carece de uno para la parte de Geoserver.
+ - Como la existencia y calidad de un control de versiones es requisito de la asignatura y debido a que previamente se ha trabajado en otros proyectos donde también era una parte fundamental, esta métrica ha obtenido la máxima puntuación (8/8).
+ - Al estar trabajando con Scrum, una métrica muy interesante es la de calidad y claridad de las historias de usuario. Se es consciente de que inicialmente se desconocía el alcance del proyecto y a consecuencia de lo anterior esta métrica ha obtenido un 6/8.
+ - Dado que no es requisito de la asignatura, la existencia y calidad de test de aceptación automáticos ha obtenido un 0/8.
+ - En cuanto a la estimación inicial de entradas de la pila, debido al desconocimiento de la tecnología relacionada con los mapas y por tanto del alcance y dedicación estimada del proyecto, esta métrica ha obtenido un 4/8. Si bien es cierto que las entradas independientes de todo lo que tuvo que ver con el mapa habían sido estimadas razonablemente bien, lo demás ha resultado en un considerable desajuste. 
+ - Relacionada diréctamente con la métrica anterior, la estimación inicial de las tareas también ha obtenido una puntuación muy baja (3/8), por la misma razón que el punto anterior.
+ - La métrica referente a un ritmo de trabajo uniforme y repartido entre los integrantes ha obtenido una buena puntuación (7/8) puesto que se considera que el trabajo ha sido desarrollado de manera uniforme, siempre limitándonos a las restricciones impuestas por el desconocimiento de la tecnología relacionada con los mapas.
+ - La visibilidad del proyecto para todos los miembros del mismo ha sido otra métrica que ha obtenido una baja puntuación (3/8) debido a la falta de una herramienta o un proceso para la puesta en común de la visibilidad del proyecto. En muchos momentos, no todos los integrantes conocían el estado actual de la aplicación.
+ - En cuanto a la existencia, calidad y uso de un canal de comunicación, todos los miembros del equipo han concluído que tanto el grupo de Whatsapp del que disponía el equipo como el hecho de que los miembros del equipo coincidían físicamente todos los días en la universidad han hecho posible que la comunicación se lleve a cabo de una manera fácil y efectiva. No obstante, no se ha obtenido la máxima puntuación puesto que hubo ocasiones en las que algún miembro del equipo pasaba por alto ciertas menciones en el grupo de Whatsapp. Por ello, se ha valorado con un 7/8. 
+ - Por último, la existencia, calidad y uso de herramientas Scrum ha sido valorada con la máxima puntuación (8/8) ya que el proceso Scrum se ha seguido rigurósamente. Además, para todas las fases del mismo se han empleado herramientas como el proyecto de Git, una aplicación móvil para estimar las tareas y entradas de la pila e incluso el uso de post-its para planificar el sprint y hacer grooming de la pila.
 
 
 ## 3.9. Medidas que se llevarán a cabo para mejorar
