@@ -30,7 +30,7 @@
 ## 1.1 Descripción del documento
 <a name="11" />
 
-En este documento se describe el informe final del proyecto Smart CampUZ, desarrollado por el grupo “lis16_g1” y recoge los resultados de su primer sprint. En primer lugar, se va a realizar una descripción del proyecto junto con la descripción del equipo de desarrollo.
+En este documento se describe el informe final del primer sprint del proyecto Smart CampUZ, desarrollado por el grupo “lis16_g1” y recoge los resultados de su primer sprint. En primer lugar, se va a realizar una descripción del proyecto junto con la descripción del equipo de desarrollo.
 
 En segundo lugar, se va a hablar sobre el producto y su estado actual, enumerando así: el plan del producto, la planificación de los lanzamientos, un análisis de riesgos, la pila del producto en su estado actual, estado actual de la aplicación y vistas de la arquitectura del sistema.
 
@@ -41,9 +41,9 @@ En último lugar se va a realizar una conclusión del proyecto, además de un re
 ## 1.2 Descripción del proyecto y del equipo
 <a name="12" />
 
-*Smart CampUZ* es una aplicación web centrada en ser un *"Smart Campus"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
+*Smart CampUZ* es una aplicación web centrada en ser un "Smart Campus" del campus Río Ebro de la Universidad de Zaragoza. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
 
-El equipo del proyecto está formado por cuatro miembros: Rubén Moreno Jimeno, Iñigo Gascón Royo, Sergio Martín Segura y Catalin Constantine Dumitrache. Para el desarrollo de la aplicación se ha seguido la metodología Scrum, distribuyendo así los roles en:
+El equipo del proyecto está formado por cuatro miembros: Rubén Moreno Jimeno, Iñigo Gascón Royo, Sergio Martín Segura y Catalin Constantin Dumitrache. Para el desarrollo de la aplicación se ha seguido la metodología Scrum, distribuyendo así los roles en:
 - **Dueño del producto:** Rubén Béjar
 - **Scrum master:** Sergio Martín
 - **Equipo de desarrollo:** Rubén Moreno, Sergio Martín, Iñigo Gascón y Catalin Dumitrache
@@ -60,7 +60,7 @@ Dado que es un equipo multidisciplinar en el que cada uno de los miembros domina
 ## 2.1 Plan de producto
 <a name="21" />
 
-Smart CampUZ es una aplicación web centrada en ser un *"Smart Campus"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de incidencias, sugerencias y/o reservas.
+*Smart CampUZ* es una aplicación web centrada en ser un "Smart Campus" del campus Río Ebro de la Universidad de Zaragoza. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de incidencias, sugerencias y/o reservas.
 
 Un usuario anónimo o un usuario de tipo profesor puede indicar sugerencias o incidencias, y reservar un aula durante un periodo de horas en una determinada localización del campus interactuando con el mapa, teniendo los profesores preferencia en la reserva. 
 
@@ -111,8 +111,8 @@ En la siguiente tabla se recoge el estado actual de la pila junto con los criter
 
 V **Login (13)**
 - Esta funcionalidad estará accesible siempre desde el navbar.
-- El usuario podrá introducir un nombre de usuario ya registrado y una contraseña para completar el login y poder acceder a la aplicación.
-- El usuario no podrá autenticarse en el sistema con un nombre de usuario no registrado.
+- El usuario podrá introducir un email de un usuario ya registrado y una contraseña para completar el login y poder acceder a la aplicación.
+- El usuario no podrá autenticarse en el sistema con un email de un usuario no registrado.
 - El sistema comprobará que la contraseña introducida coincide con la contraseña del usuario.
 - El sistema redirigirá a la pantalla de administrador, a la de mantenimiento, o se quedará en la actual, dependiendo de si se ha autenticado como un usuario tipo administrador, mantenimiento, o profesor respectivamente.
 - Esta funcionalidad estará disponible como un *modal* que se abre desde el botón iniciar sesión en el navbar.
@@ -124,40 +124,40 @@ V **Dashboard (8)**
 - El sistema siempre mostrará un navbar con el logo y al menos, la funcionalidad de inicio de sesión en la parte superior de la pantalla.
 
 V **Indicar feedback (8)**
-- El usuario anónimo y el usuario profesor podrán reportar feedback.
-- El usuario podrá seleccionar una localización en el mapa, en la sección de la izquierda de la pantalla, para marcar la zona en la que quiere reportar feedback.
-- El sistema mostrará siempre la localización que se tiene seleccionada del mapa para reportar feedback.
-- El usuario no podrá reportar feedback sin haber seleccionado previamente una localización en el mapa.
-- El usuario tendrá visible permanentemente una opción en la sección de la derecha de la pantalla que muestre un formulario para reportar feedback.
+- El usuario anónimo y el usuario profesor podrán reportar *feedback*.
+- El usuario podrá seleccionar una localización en el mapa, en la sección de la izquierda de la pantalla, para marcar la zona en la que quiere reportar *feedback*.
+- El sistema mostrará siempre la localización que se tiene seleccionada del mapa para reportar *feedback*.
+- El usuario no podrá reportar *feedback* sin haber seleccionado previamente una localización en el mapa.
+- El usuario tendrá visible permanentemente una opción en la sección de la derecha de la pantalla que muestre un formulario para reportar *feedback*.
 - El formulario constará de una descripción de texto que no puede ser nulo y un botón para enviar la información al sistema.
 - El sistema mostrará un mensaje indicando si se ha realizado o no la petición y un breve texto explicativo.
 
 V **Listar y filtrar todos los feedback (8)**
-- El usuario administrador podrá listar y filtrar todos los feedbacks.
-- El usuario administrador tendrá visible permanentemente una opción en la sección de la derecha de la pantalla que permitirá mostrar el listado de todos los feedback.
-- El sistema mostrará inicialmente toda la lista de feedbacks sin aplicarle ningún filtro.
-- El usuario administrador podrá seleccionar una localización en el mapa, en la sección de la izquierda de la pantalla, para filtrar la lista de feedbacks por zona.
-- El usuario administrador podrá filtrar el listado con unas opciones, en la sección de la derecha de la pantalla, por el estado de los feedback.
-- El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar feedback.
+- El usuario administrador podrá listar y filtrar todos los *feedbacks*.
+- El usuario administrador tendrá visible permanentemente una opción en la sección de la derecha de la pantalla que permitirá mostrar el listado de todos los *feedback*.
+- El sistema mostrará inicialmente toda la lista de *feedbacks* sin aplicarle ningún filtro.
+- El usuario administrador podrá seleccionar una localización en el mapa, en la sección de la izquierda de la pantalla, para filtrar la lista de *feedbacks* por localización.
+- El usuario administrador podrá filtrar el listado con unas opciones, en la sección de la derecha de la pantalla, por el estado de los *feedback*.
+- El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar *feedback*.
 
 V **Gestionar estado de feedback (5)**
-- El usuario administrador dispondrá de un listado con todos los posibles estados de cada feedback que aparecerán en la parte derecha de la pantalla, una vez que pulse un determinado feedback.
-- El usuario administrador podrá asignar un estado a un feedback desde el menú que aparezca cuando pulse sobre un feedback existente.
-- El sistema contendrá los siguientes estados disponibles para los feedbacks: Asignado, Aprobado, Hecho, Confirmado, Denegado, Notificado.
-- El sistema dispondrá de una política interna que regulará las transiciones de un estado a otro, permitiéndo únicamente las transiciones válidas. 
-- El usuario administrador podrá cambiar el estado de un feedback, desde el menú que aparece cuando pulse sobre un feedback de la lista de la derecha de la pantalla. 
+- El usuario administrador dispondrá de un listado con todos los posibles estados de cada *feedback* que aparecerán en la parte derecha de la pantalla, una vez que pulse un determinado *feedback*.
+- El usuario administrador podrá asignar un estado a un *feedback* desde el menú que aparezca cuando pulse sobre un *feedback* existente.
+- El sistema contendrá los siguientes estados disponibles para los *feedbacks*: Asignado, Aprobado, Hecho, Confirmado, Denegado, Notificado.
+- El sistema dispondrá de una política interna que regulará las transiciones de un estado a otro, permitiendo únicamente las transiciones válidas. 
+- El usuario administrador podrá cambiar el estado de un *feedback*, desde el menú que aparece cuando pulse sobre un *feedback* de la lista de la derecha de la pantalla. 
 
 V **Asignar trabajador a un feedback (5)**
-- El usuario administrador podrá asignar un trabajador a un feedback cuando el estado del mismo es Asignado. Esto se hará desde la parte derecha de la pantalla, una vez que se pulse sobre un feedback.
-- El sistema permitirá asignar un trabajador a un feedback desde el menú que aparece una vez que pulse sobre un feedback en la parte derecha de la pantalla.
+- El usuario administrador podrá asignar un trabajador existente en el sistema a un *feedback* cuando el estado del mismo es Asignado. Esto se hará desde la parte derecha de la pantalla, una vez que se pulse sobre un *feedback*.
+- El sistema permitirá asignar un trabajador existente en el sistema a un *feedback* desde el menú que aparece una vez que pulse sobre un *feedback* en la parte derecha de la pantalla.
 
 X **Listar incidencias asignadas a worker (S)**
 - El sistema permitirá listar las incidencias que tiene asignadas un trabajador. Se mostrará un listado permanente en la parte derecha de la pantalla del trabajador
 - El usuario trabajador dispondrá de una lista con las incidencias que se le asignan. 
 
 X **Indicar tarea hecha/problema (S)**
-- El sistema permitirá que una tarea(feedback) se almacene como finalizada, bien porque ha sido completada, bien porque ha surgido un problema y no se puede arreglar. 
-- El usuario administrador podrá marcar el estado de un feedback como Hecho ó Notificado, indicando que ese feedback no se debería seguir procesando. 
+- El sistema permitirá que una *feedback* se almacene como finalizado, bien porque ha sido completado, bien porque ha surgido un problema y no se puede arreglar. 
+- El usuario administrador podrá marcar el estado de un *feedback* como Hecho ó Notificado, indicando que ese *feedback* no se debería seguir procesando. 
 
 X **Solicitar reserva de aula (L)**
 
@@ -183,13 +183,13 @@ Estos aspectos se pueden encontrar en este otro documento: [Vistas del sistema](
 ## 3.1. Estrategia y herramientas usadas para tests
 <a name="31" />
 
-Las pruebas realizadas para el sistema se han decidido realizar mediante tests automáticos unitarios y de integración. Para ello, se han empleado las herramientas JUnit 5 y MockMVC, proporcionadas por el framework SpringMVC. Mediante estos tests, se han probado tanto la API pública con las funcionalidades que se le ofrecen al cliente, como los servicios privados empleados por estas funcionalidades. Además, también se han probado los repositorios, entidades y objetos valor pertenecientes al modelo de datos del sistema. 
+Las pruebas realizadas para el sistema se han decidido lleva a cabo mediante tests automáticos unitarios y de integración. Para ello, se han empleado las herramientas JUnit 5 y MockMVC, proporcionadas por el framework SpringMVC. Mediante estos tests, se han probado tanto la API pública con las funcionalidades que se le ofrecen al cliente, como los servicios privados empleados por estas funcionalidades. Además, también se han probado los repositorios, entidades y objetos valor pertenecientes al modelo de datos del sistema. 
 
 MockMVC permite realizar peticiones REST a un *endpoint* de la misma forma que la haría el cliente desde el front-end. De esta forma, se realizan peticiones a cada uno de los servicios que se ofrecen para probar que todos y cada uno de ellos funcionan correctamente, no sólo con peticiones válidas sino, claro está, con todas aquellas que podrían dar problemas, probando así la gestión de errores de cada funcionalidad. Dado que MockMVC crea peticiones HTTP para enviarlas a un *endpoint* y Spring se ocupa del mapeo, los tests realizados con esta herramienta se consideran tests de integración.
 
 Por otro lado, como se ha mencionado, se cuenta también con tests unitarios, en este caso todos aquellos que se ocupan de probar lo relativo a la persistencia del sistema, es decir, entidades, objetos valor y repositorios del modelo.
 
-En relación a la cobertura de los tests que se han mencionado, se ha decidido integrar en el proyecto una nueva herramienta que permite, mediante un análisis del código, mostrar en cada estado del proyecto la cobertura del código en ese momento. Dicha herramienta es Codecov, la cual ha sido integrada con GitHub, dándole acceso al repositorio para realizar el análisis tras cada *commit* y *pull request* y mostrarlo en un nuevo comentario. De esta forma, Codecov muestra si la cobertura del código ha aumentado, descendido o si sigue igual tras añadir el contenido que se incluya en dicho *commit* o *pull request*.
+En relación a la cobertura de los tests que se han mencionado, se ha decidido integrar en el proyecto una nueva herramienta que permite, mediante un análisis del código, mostrar en cada estado del proyecto la cobertura del código en ese momento. Dicha herramienta es Codecov, la cual se ha integrado con GitHub, dándole acceso al repositorio para realizar el análisis tras cada *commit* y *pull request* y mostrarlo en un nuevo comentario. De esta forma, Codecov muestra si la cobertura del código ha aumentado, descendido o si sigue igual tras añadir el contenido que se incluya en dicho *commit* o *pull request*.
 
 En el momento de la finalización de este primer sprint se ha conseguido alcanzar un 64,59% de cobertura total del proyecto, como puede verse en las figuras **X1**, que muestra el estado actual del proyecto, y **X2**, que muestra el progreso de la cobertura del proyecto a lo largo del sprint.
 
@@ -203,7 +203,7 @@ En el momento de la finalización de este primer sprint se ha conseguido alcanza
 <a name="32" />
 
 - Todo el equipo de desarrollo pre-verifica los criterios de satisfacción (10 minutos).
-- El producto ha sido incluido en la rama master del repositorio de la organización y supera todos los test de integración y automáticos con TravisCI, siguiendo un *[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)* (10 minutos).
+- El producto ha sido incluido en la rama master del repositorio de la organización y supera todos los test unitarios y de integración automáticos con TravisCI, siguiendo un *[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)* (10 minutos).
 - Tanto código de producto como su API están correctamente documentados siguiendo los estándares definidos en el documento de [estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares) (10 minutos).
 - El código del producto sigue los estándares de codificación definidos en el documento de [estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares) (5 minutos).
 - Los nombres de las variables, métodos y clases tienen que ser mínimamente descriptivos, así como guardar una consistencia semántica entre las distintas capas de implementación si se refieren al mismo concepto.
@@ -212,7 +212,7 @@ En el momento de la finalización de este primer sprint se ha conseguido alcanza
 <a name="33" />
 
 Para la construcción automática del software se ha hecho uso de la herramienta
-Gradle. Esta herramienta es un sistema de construcción automático open source que se basa
+Gradle. Esta herramienta es un sistema de construcción automático OpenSource que se basa
 en los conceptos de construcción de Apache Ant y Apache Maven, e introduce un lenguaje
 específico de dominio basado en Groovy (DLS) en lugar del formulario XML utilizado por
 Apache Maven para declarar la configuración del proyecto.
@@ -224,31 +224,31 @@ Web. De esta forma se puede probar la aplicación desplegándola en un servidor 
 especialmente útil a la hora de desarrollar o probar la aplicación Web, agilizando así el proceso
 del feedback.
 
-Por último se dispone de dos ficheros llamados "resetDB.sh" y "dump.sh" (este último no está alojado en el repositorio de GitHub ya que contiene datos que no pueden ser compartidos por orden del centro universitario), los cuales han de ser ejecutados la primera vez que se va a iniciar la aplicación para crear y poblar todas las bases de datos.
+Por último se dispone de dos ficheros llamados "resetDB.sh" y "dump.sh" (este último no está alojado en el repositorio de GitHub ya que contiene datos que no pueden ser compartidos por orden del centro universitario), los cuales han de ejecutarse la primera vez que se va a iniciar la aplicación para crear y poblar todas las bases de datos.
 
 ## 3.4. Estrategia de control de versiones
 <a name="34" />
 
 Dada la importancia de agilizar el proceso de desarrollo del proyecto, pero sin dejar de
 lado un buen control de versiones, se ha decidido usar la herramienta GitHub creando una
-organización llamada smartCampUZ y siguiendo un workflow tipo “*[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)*". De esta forma la organización posee un repositorio upstream al cual nadie puede hacer ningún tipo de push directo (salvo en excepciones y situaciones extremas). A su vez, cada
-miembro de la organización realiza un fork del upstream para tener su propio repositorio local
+organización llamada "smartCampUZ" y siguiendo un workflow tipo “*[Integration-manager workflow](https://git-scm.com/book/it/v2/Distributed-Git-Distributed-Workflows)*". De esta forma la organización posee un repositorio *upstream* al cual nadie puede hacer ningún tipo de *push* directo (salvo en excepciones y situaciones extremas). A su vez, cada
+miembro de la organización realiza un *fork* del *upstream* para tener su propio repositorio local
 y remoto. Los miembros de la organización van realizando sus cambios en local y haciendo
-push a su remoto. Cuando quieran integrar algo lo suficientemente interesante y estable al
-upstream realizan una pull request desde su remoto. Una vez hecha, dos miembros del grupo
-se encargan de revisarla, dar su aprobación, dejar feedback, o requerir cambios en la misma.
-Dicha pull request solo puede ser mergeada cuando los dos revisores han dado su aprobación,
-se ha hecho pull del upstream en la rama remota y resuelto los conflictos, y se han pasado con
+*push* a su remoto. Cuando quieran integrar algo lo suficientemente interesante y estable al
+*upstream* realizan una *pull request* desde su remoto. Una vez hecha, dos miembros del grupo
+se encargan de revisarla, dar su aprobación, dejar *feedback*, o requerir cambios en la misma.
+Dicha *pull request* solo puede ser "mergeada" cuando los dos revisores han dado su aprobación,
+se ha hecho *pull* del *upstream* en la rama remota y resuelto los conflictos, y se han pasado con
 éxito los tests automáticos de *TravisCI*.
 
 De esta forma se consigue mantener una frecuencia de trabajo paralela y rápida entre
-los miembros del grupo, una rama upstream lo más estable posible, y un control mínimo de
+los miembros del grupo, una rama *upstream* lo más estable posible, y un control mínimo de
 que todo el trabajo integrado en la misma ha pasado una revisión y posee un grado de calidad
 aceptable.
 
 Para la organización de los documentos y de la gestión del proyecto se han usado dos herramientas: 
 Por un lado la plataforma de Google Drive, en la cual se ha mantenido un seguimiento de los documentos
-en formato pdf de las versiones finales entregables, y algunos datos que se querían mantener en privado, sobre todo relacionados con la gestión. Se ha creado una organización en el directorio para que se pueda realizar una gestión adecuada del mismo siguiendo la siguiente estructura:
+en formato pdf de las versiones finales entregables, y algunos datos que se querían mantener en privado, especialmente relacionados con la gestión. Se ha creado una organización en el directorio para que se pueda realizar una gestión adecuada del mismo siguiendo la siguiente estructura:
 ````
 1_Gestión
 2_Documentación producto
@@ -264,7 +264,7 @@ en formato pdf de las versiones finales entregables, y algunos datos que se quer
 5_Presentaciones
 Z_Cosas
 ````
-Por otro lado se han utilizado la wiki de GitHub del repositorio principal de la organización [Smart CampUZ](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki) en la cual se ha mantenido la documentación del producto constantemente actualizada por el equipo.
+Por otro lado, se ha utilizado la wiki de GitHub del repositorio principal de la organización [Smart CampUZ](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki) en la cual se ha mantenido la documentación del producto constantemente actualizada por el equipo.
 
 ## 3.5. Esfuerzos por persona y por actividad
 <a name="35" />
@@ -276,7 +276,7 @@ Esta sección permanece de forma privada, siendo interna de la organización. ú
 
 Como muestra el diagrama de *burnup* de la **Figura X**, durante las cuatro primeras semanas incluidas en el sprint no se pudieron completar ninguna de las entradas planificadas, principalmente debido al desconocimiento de algunas de las tecnologías involucradas en su funcionamiento. Además, el modelo de dominio de la aplicación también se fue discutiendo y refinando a lo largo de esas semanas, por lo que otras entradas que no requerían necesariamente de las tecnologías mencionadas también quedaron pendientes de desarrollo para semanas posteriores. 
 
-A lo largo de la quinta semana, se finalizó el Login del sistema, el cual había empezado a desarrollarse en semanas previas y se alargó debido a una de las nuevas tecnologías empleadas en su implementación y, principalmente, al refinamiento del modelo de dominio, que obligó a realizar ciertas modificaciones sobre este. De esta forma, se completaron los primeros 13 puntos de historia del sprint.
+A lo largo de la quinta semana, se finalizó el Login del sistema, el cual había empezado a desarrollarse en semanas previas y se alargó debido a una de las nuevas tecnologías empleadas en su implementación y, principalmente, al refinamiento del modelo de dominio, que obligó a realizar ciertas modificaciones sobre éste. De esta forma, se completaron los primeros 13 puntos de historia del sprint.
 
 En las dos semanas posteriores se finalizaron el resto de entradas pendientes, completando 13 puntos de historia más en la primera semana y los 21 restantes en la segunda, llegando así a los 47 PH totales que conformaban el sprint. Como ya se ha mencionado, la tardía finalización de estas entradas se ha debido al progresivo aprendizaje de las tecnologías necesarias que le eran desconocidas al equipo de desarrollo, así como al refinamiento del modelo de dominio. La semana final del sprint, habiendo finalizado las entradas de la pila previstas, se dedicó a realizar retrospectiva y la debida documentación.
 
@@ -289,19 +289,19 @@ En las dos semanas posteriores se finalizaron el resto de entradas pendientes, c
 
 Dado que el equipo sólo ha llevado a cabo un sprint, y por tanto sólo se tienen datos de éste, se ha decidido tomar datos históricos de proyectos anteriores en los que han participado 3 de los 4 miembros del equipo. De esta forma, tenemos unos datos aproximados para calcular un rango de velocidades, el cual se desechará una vez se tengan suficientes datos del equipo actual para calcular una velocidad más precisa.
 
-Se han tomado como datos históricos las velocidades de 28 y 47 puntos de historia, los cuales se han sumado a los 47 puntos de historia del sprint actual para realizar la media. Mediante el cálculo de una distribución normal al 95%, se ha concluido que el rango de velocidades del equipo es de entre 23 y 59 puntos de historia (calculados como la media de los 3 datos +- la desviación típica [8.96]*2).
+Se han tomado como datos históricos las velocidades de 28 y 47 puntos de historia, los cuales se han sumado a los 47 puntos de historia del sprint actual para realizar la media. Mediante el cálculo de una distribución normal al 95% de confianza, se ha concluido que el rango de velocidades del equipo es de entre 23 y 59 puntos de historia (calculados como la media de los 3 datos +- la desviación típica [8.96]*2).
 
 ## 3.8. Resultados de la retrospectiva
 <a name="38" />
 
-Teniendo en cuenta que la retrospectiva se ha realizado entre los cuatro miembros del equipo Scrum y tomando como unidades de medida el 0, 1 y 2 (siendo el 0 un valor negativo y el 2 un valor positivo), se han valorado los siguientes aspectos del proyecto durante el primer Sprint:  
+Teniendo en cuenta que la retrospectiva se ha realizado entre los cuatro miembros del equipo Scrum y, tomando como unidades de medida el 0, 1 y 2 (siendo el 0 un valor negativo y el 2 un valor positivo), se han valorado los siguientes aspectos del proyecto durante el primer Sprint:  
  
  - Se ha observado que el proyecto cuenta con la existencia de suficientes test unitarios automáticos. Al tener como requisito obligatorio de la asignatura la cobertura de al menos un 25% del código mediante tests unitarios automáticos, desde un principio la mayor parte del código que se ha desarrollado ha sido respaldado por sus respectivos tests, lográndo una cobertura actual del 65%. Por lo tanto, el equipo decidió valorar esta directiva con un 8/8. 
  - La métrica del diseño simple de la aplicación ha sido valorada con un 6/8 puesto que, aunque el equipo es consciente de que gracias a la constante refactorización que se ha ido haciendo, el diseño y estructura final del proyecto ha resultado bastante simple e intuitivo, no todos han coincidido en que se pueda seguir o entender a la perfección.
  - Gracias al requisito de la asignatura que mencionaba que se debía seguir un sistema de nombrado adecuado e intuitivo, la métrica que adopta el mismo nombre ha obtenido una valoración del 6/8. El motivo por el cual no ha logrado la máxima puntuación es debido a que existe contradicción a lo largo tanto del código, como del informe sobre el término que representan los comentarios/sugerencias/incidencias que puede introducir un usuario en la aplicación; concrétamente, se emplean las palabras "feedback" o "report", ámbas refiriéndose a lo mismo.
  - La métrica de una correcta y eficiente refactorización ha obtenido la máxima puntuación (8/8) puesto que se considera que globalmente, debido a las múltiples iniciativas de refactorización tanto del código como de la documentación, se han conseguido resultados satisfactorios que de otra manera no habrían sido posibles.
- - Una de las métricas cuya puntuación ha resultado ser más negativa ha sido la propiedad colectiva: Aunque no es un problema para el desarrollo del proyecto actual, se es consciente de que existe esta carencia en el equipo dado que cada miembro está especializado en una o varias tecnologías, sin dominar por completo todas las involucradas. Es por ello que esta métrica ha obtenido una puntuación de 1/10.
- - En cuanto a la calidad de la documentación del diseño arquitectural, se ha obtenido un 7/10 puesto que los diagramas se han diseñado adecuadamente, en paralelo al desarrollo del código tanto para un mejor entendimiento del código como para detectar fallos arquitecturales.
+ - Una de las métricas cuya puntuación ha resultado ser más negativa ha sido la propiedad colectiva: aunque no es un problema para el desarrollo del proyecto actual, se es consciente de que existe esta carencia en el equipo dado que cada miembro está especializado en una o varias tecnologías, sin dominar por completo todas las involucradas. Es por ello que esta métrica ha obtenido una puntuación de 1/10.
+ - En cuanto a la calidad de la documentación del diseño arquitectural, se ha obtenido un 7/8 puesto que los diagramas se han diseñado adecuadamente, en paralelo al desarrollo del código tanto para un mejor entendimiento del código como para detectar fallos arquitecturales.
  - La métrica que indica la existencia y calidad de scripts para automatización del build ha obtenido un 5/8. Si bien es cierto que actualmente existen scripts tanto para la compilación, integración de dependencias y el despliegue de la aplicación, se carece de uno para la parte de Geoserver.
  - Como la existencia y calidad de un control de versiones es requisito de la asignatura y debido a que previamente se ha trabajado en otros proyectos donde también era una parte fundamental, esta métrica ha obtenido la máxima puntuación (8/8).
  - Al estar trabajando con Scrum, una métrica muy interesante es la de calidad y claridad de las historias de usuario. Se es consciente de que inicialmente se desconocía el alcance del proyecto y a consecuencia de lo anterior esta métrica ha obtenido un 6/8.
@@ -343,44 +343,44 @@ La razón de una calificación tan baja en este apartado se debe a que en determ
 ## 4.1. Resumen principal del documento
 <a name="41" />
 
-*Smart CampUZ* es una aplicación web centrada en ser un *\"Smart Campus\"* del campus Río Ebro. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
+*Smart CampUZ* es una aplicación web centrada en ser un \"Smart Campus\" del campus Río Ebro de la Universidad de Zaragoza. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
 
-En este sprint se han completado las 6 entradas de la pila que se habían planificado, pasando todas ellas la definición de hecho establecida. La velocidad del equipo es de entre 23 y 59 puntos de historia con una desviación típica de +- [8.96]*2.
+En este sprint se han completado las 6 entradas de la pila que se habían planificado, pasando todas ellas la definición de hecho establecida. La velocidad del equipo es de entre 23 y 59 puntos de historia con un intervalo de confianza del 95%.
 
 Se ha seguido un patrón de arquitectura hexagonal para el diseño del sistema y se han empleado numerosas tecnologías para la implementación del mismo. Se ha aplicado la técnica de *Domain Driven Design* pudiéndose apreciar elementos como *Entidades*, *Objetos Valor*, *Servicios* y *Repositorios*. El despliegue se hace en local de forma automática gracias al software empleado para la construcción automática de la aplicación. Para ello se ha empleado la herramienta Gradle junto con el plugin Spring-Boot-Starter. Dicho proceso incluye un cliente que se conecta con GeoServer, y paralelamente mantiene una conexión con el servidor de SpringBoot que a su vez se conecta con una base de datos PostgreSQL
 
-Como estrategia para el control de versiones se ha decidido emplear git y su aplicación web GitHub, y se ha creado una organización específica para el proyecto. Además, se sigue un workflow de tipo "integration-manager-workflow". Junto con esta herramienta se ha integrado otra más, en esta ocasión una de integración continua para verificar que la aplicación sigue compilándose y funcionando correctamente después de cada actualización del códifo. La herramienta empleada es TravisCI, y se ha hecho uso de ella también para la ejecución de tests automáticos. Para la documentación se ha empleado la wiki del repositorio de GitHub de la organización mientras se realizan los cambios en vivo y se mantiene actualizada, por otro lado también se ha empleado la herramienta de CVS Google Drive para mantener versiones entregables de la documentación en pdf de la wiki, así como algunos datos que no se quería que fuesen públicos, sobre todo los relacionados con la gestión.
+Como estrategia para el control de versiones se ha decidido emplear git y su aplicación web GitHub, y se ha creado una organización específica para el proyecto. Además, se sigue un workflow de tipo "Integration-manager-workflow". Junto con esta herramienta se ha integrado otra más, en esta ocasión una de integración continua para verificar que la aplicación sigue compilándose y funcionando correctamente después de cada actualización del código. La herramienta empleada es TravisCI, y se ha hecho uso de ella también para la ejecución de tests automáticos. Para la documentación se ha empleado la wiki del repositorio de GitHub de la organización mientras se realizan los cambios en vivo y se mantiene actualizada, por otro lado también se ha empleado la herramienta de CVS Google Drive para mantener versiones entregables de la documentación en PDF de la wiki, así como algunos datos que no se quería que fuesen públicos, sobre todo los relacionados con la gestión.
 
-Aprovechando las funcionalidades que ofrece GitHub, se ha hecho uso de su tablero para emplearlo como tablero de Scrum, junto con sus funcionalidades de issues y milestones, permitiendo una organización muy cómoda y útil del trabajo del equipo.
+Aprovechando las funcionalidades que ofrece GitHub, se ha hecho uso de su tablero para emplearlo como tablero de Scrum, junto con sus funcionalidades de *issues* y *milestones*, permitiendo una organización muy cómoda y útil del trabajo del equipo.
 
-Durante la retrospectiva realizada tras la finalización del primer sprint, se han encontrado algunos defectos y/o carencias en el proyecto, la organización y el desarrollo del mismo que podrían mejorarse. Se an propuesto por tanto, una serie de mejoras para aquellas carencias que se consideran importantes o que podrían suponer un problema en el futuro.
+Durante la retrospectiva realizada tras la finalización del primer sprint, se han encontrado algunos defectos y/o carencias en el proyecto, la organización y el desarrollo del mismo que podrían mejorarse. Se han propuesto, por tanto, una serie de mejoras para aquellas carencias que se consideran importantes o que podrían suponer un problema en el futuro.
 
-Finalmente, se ha implementado una batería de tests unitarios automáticos con la herramienta MockMVC y JUnit 5, para el código de la API y la BBDD. Dichos tests se ejecutan en TravisCI cada vez que se hacen cambios en el código y cubren un total de 64.59%.
+Finalmente, se ha implementado una batería de tests unitarios y de integración automáticos con las herramientas MockMVC y JUnit 5 para el código de la API y la BBDD. Dichos tests se ejecutan en TravisCI cada vez que se hacen cambios en el código y cubren un total de 64.59%.
 
 ## 4.2. Grado de cumplimiento de los objetivos
 <a name="42" />
 En esta sección se va a indicar explícitamente el grado de cumplimiento de cada objetivo de los indicados en la sección de evaluación de la presentación de la asignatura.
 
-Se van a numerar todos los puntos mínimos, de notable, y de sobresaliente, indicando si se cumplen o no para poder sacar una conclusión de la nota a la que se quiere optar.
+Se van a enumerar todos los puntos mínimos, de notable, y de sobresaliente, indicando si se cumplen o no para poder sacar una conclusión de la nota a la que se quiere optar.
 
 **Mínimos**
-* El código del proyecto se encuentran alojados en el repositorio https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ y todo el trabajo de la aplicación ha sido desarrollada sobre él pudiéndose observar en las gráficas. Para la documentación se ha ido utilizando la wiki del repositorio anterior https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki. 
-* Para la compilación y gestión de dependencias se ha utilizado la herramienta gradle, y se puede ver en el fichero https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/blob/master/build.gradle.
+* El código del proyecto se encuentran alojados en el repositorio https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ y todo el trabajo de la aplicación ha sido desarrollado sobre él pudiéndose observar en las gráficas. Para la documentación se ha ido utilizando la wiki del repositorio mencionado https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki. 
+* Para la compilación y gestión de dependencias se ha utilizado la herramienta Gradle, y se puede ver en el fichero https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/blob/master/build.gradle.
 * Se ha llevado un control de esfuerzos continuo en el apartado "1_Gestión" de la plataforma Google Drive y se puede ver que se han ido realizando todas las entregas mensualmente en el moodle de la asignatura.
 * Como se puede ver en el apartado <a href="#24">Pila de producto en su estado actual</a>, la aplicación cumple adecuadamente con sus requisitos.
 * La documentación arquitectural es la adecuada al momento del proyecto, refleja fielmente el sistema, e incluye las tres vistas exigidas: módulos, componentes y conectores, y despliegue del sistema. Se puede comprobar en el apartado <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>.
-* La arquitectura del sistema es hexagonal como se puede apreciar en el orden de las capas en la sección <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>, en la cual se puede ver que por ejemplo la capa de infraestructura queda arriba, en medio la de aplicación y abajo la de modelo.
+* La arquitectura del sistema es hexagonal como se puede apreciar en el orden de las capas en la sección <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>, en la cual se puede ver que, por ejemplo, la capa de infraestructura queda arriba, en medio la de aplicación y abajo la de modelo.
 * Se usan adecuadamente los conceptos de entidades, objetos valor, agregados, fatorías y respositorios como se pueden ver en el apartado <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>.
 * Se ha puesto en marcha y se usa un servicio de mapas tipo WMS con los edificios disponibles del campus Río Ebro. Los mapas de este servicio se superponen en el cliente sobre el servicio externo de Open Street Map utilizando la herramienta Leaflet.js que proporciona un mapa de la zona. Esto se puede ver en la pantalla <a href="#25">Estado actual de la aplicación</a>.
 
 **Notable**
-* Se ha conseguido una cobertura de código con tests automáticos de más del 25%, en concreto un 64.59%. Esto se puede comprobar en el apartado <a href="#31">Estrategia y herramientas usadas para tests</a>, y además, gracias al *Badge* de la herramienta Codecov, en el readme del repositorio: https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ.
-* El modelo de dominio utiliza adecuadamente los servicios paquetes interfaces reveladoras, aserciones, funciones libres de efectos secundarios, y se puede comprobar en el package <a href="https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/tree/master/src/main/java/es/unizar/smartcampuz/model">model</a> del código del proyecto.
+* Se ha conseguido una cobertura de código con tests automáticos de más del 25%, en concreto un 64.59%. Esto se puede comprobar en el apartado <a href="#31">Estrategia y herramientas usadas para tests</a>, y además, gracias al *badge* de la herramienta Codecov, en el readme del repositorio: https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ.
+* El modelo de dominio utiliza adecuadamente los servicios, paquetes, interfaces reveladoras, aserciones, funciones libres de efectos secundarios, y se puede comprobar en el package <a href="https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/tree/master/src/main/java/es/unizar/smartcampuz/model">model</a> del código del proyecto.
 * El estilo cartográfico de los edificios en el servicio de tipo WMS refleja el tipo de uso de cada espacio pudiéndose ver en la pantalla <a href="#25">Estado actual de la aplicación</a>.
 
 **Sobresaliente**
 * La funcionalidad obligatoria elegida es la cuatro, como es puede ver en el apartado <a href="#24">Pila de producto en su estado actual</a>.
-* La arquitectura del sistema es hexagonal como se puede apreciar en el orden de las capas en la sección <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>, en la cual se puede ver que por ejemplo la capa de infraestructura queda arriba, en medio la de aplicación y abajo la de modelo.
+* La arquitectura del sistema es hexagonal como se puede apreciar en el orden de las capas en la sección <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>, en la cual se puede ver que, por ejemplo, la capa de infraestructura queda arriba, en medio la de aplicación y abajo la de modelo.
 * Se ha dejado para el segundo sprint que el servicio de mapas WMS se haya teselado y se use así desde el cliente.
 
 # ANEXO I: Bocetos de GUI
