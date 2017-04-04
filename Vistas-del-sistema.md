@@ -8,7 +8,7 @@
 ## 1.1 Modelo de datos - Vista de módulos
 
 ### Descripción de la vista
-En esta vista se pueden apreciar los elementos del modelo de datos así como sus relaciones entre sí. El diseño se ha hecho bajo la técnica de *Domain Driven Design* cumpliendo sus pautas y principios. Por ello los únicos elementos que aparecen en él son Entidades, Objetos Valor, Servicios y Repositorios. De manera inherente encontramos también los agregados de Worker y Report. En este momento aun no se ha considerado necesaria la inclusión de ningún objeto factoría.
+En esta vista se pueden apreciar los elementos del modelo de datos así como sus relaciones entre sí. El diseño se ha hecho bajo la técnica de *Domain Driven Design* cumpliendo sus pautas y principios. Por ello, los únicos elementos que aparecen en él son Entidades, Objetos Valor, Servicios y Repositorios. De manera inherente encontramos también los agregados de Worker y Report. En este momento aun no se ha considerado necesaria la inclusión de ningún objeto factoría.
 
 ### Exposición de Razones
 Las únicas decisiones de peso que cabría destacar son con la relación entre la entidad Worker y la entidad Report ya que existían tres soluciones posibles:
@@ -26,9 +26,9 @@ Finalmente la tercera opción y la que fue escogida por equipo fue dotar de nave
 ## 1.2 Visión general del sistema - Vista de CyC
 
 ### Descripción de la vista
-Este vista es especialmente interesante debido a que muestra la clara organización en 3 capas siguiendo el principio de arquitectura hexagonal. Gracias al principio de inversión de dependencias los objetos del modelo no actúan directamente con las implementaciones de la capa de infraestructura, la cual no están autorizados a usar.
+Esta vista es especialmente interesante debido a que muestra la clara organización en 3 capas siguiendo el principio de arquitectura hexagonal. Gracias al principio de inversión de dependencias, los objetos del modelo no actúan directamente con las implementaciones de la capa de infraestructura, la cual no están autorizados a usar.
 
-También es interesante el papel que juega GeoServer, que ofrece una API propia que es usada automáticamente por el frontend para visualizar los mapas de forma transparente para el usuario.
+También es interesante el papel que juega GeoServer, que ofrece una API propia que es usada automáticamente por el front-end para visualizar los mapas de forma transparente para el usuario.
 
 ### Exposición de Razones
 Las decisiones han sido escasas ya que la arquitectura hexagonal dicta claramente las responsabilidades de los elementos dada su naturaleza. La única decisión que se afrontó en este aspecto fue entre la externalización de la persistencia en dos sistemas de bases de datos diferentes, uno para GeoServer y otro para el servicio web, o su implementación en una misma. Finalmente se optó por la segunda opción debido a su sencillez de implementación. No obstante una posible mejora sería utilizar los SGDBs específicos más adecuados por su rendimiento en función de las necesidades.
@@ -40,7 +40,7 @@ Las decisiones han sido escasas ya que la arquitectura hexagonal dicta clarament
 ## 1.3 Despliegue - Vista de distribución
 
 ### Descripción de la vista
-En esta vista se puede apreciar el despliegue de la aplicación siendo Spring el contenedor de la misma y con GeoServer como servicio auxiliar. La base de datos en PostgreSQL almacena tanto los mapas como la información necesaria para el funcionamiento de la aplicación y el modelo.
+En esta vista se puede apreciar el despliegue de la aplicación siendo Spring el contenedor de la misma y con GeoServer como servicio externo. La base de datos en PostgreSQL almacena tanto los mapas como la información necesaria para el funcionamiento de la aplicación y el modelo.
 
 ### Exposición de Razones
 Como se ha comentado en el punto anterior, la principal decisión es con respecto a los sistemas de persistencia decidiendo implementar en una primera fase un servidor *single node* no escalable pero dejando abierta la posibilidad de reemplazar el sistema de almacenamiento de una forma sencilla.
