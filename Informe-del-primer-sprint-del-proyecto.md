@@ -34,9 +34,9 @@ En este documento se describe el informe final del proyecto Smart CampUZ, desarr
 
 En segundo lugar, se va a hablar sobre el producto y su estado actual, enumerando así: el plan del producto, la planificación de los lanzamientos, un análisis de riesgos, la pila del producto en su estado actual, estado actual de la aplicación y vistas de la arquitectura del sistema.
 
-En tercer lugar se desarrollan los detalles del proceso de desarrollo de la aplicación , es decir: estrategia y herramientas usadas para tests y cobertura de los tests automáticos implementados, definiciones de hecho, estrategia para la construcción automática del software, estrategia de control de versiones que se sigue, esfuerzos por persona y por actividades, diagrama de trabajo completado, velocidad del equipo, resultados de la última retrospectiva y cualquier otro aspecto relacionado con el proceso de trabajo y la gestión del proyecto, además de medidas que se llevarán a cabo para mejorar lo citado anteriormente.
+En tercer lugar se van a desarrollar los detalles del proceso de desarrollo de la aplicación , es decir: estrategia y herramientas usadas para tests y cobertura de los tests automáticos implementados, definiciones de hecho, estrategia para la construcción automática del software, estrategia de control de versiones que se sigue, esfuerzos por persona y por actividades, diagrama de trabajo completado, velocidad del equipo, resultados de la última retrospectiva y cualquier otro aspecto relacionado con el proceso de trabajo y la gestión del proyecto, además de medidas que se llevarán a cabo para mejorar lo citado anteriormente.
 
-En último lugar se realiza una conclusión del proyecto, además de un resumen de lo principal del documento y el grado de cumplimiento de cada objetivo de los indicados en la sección de evaluación del proyecto de la presentación de la asignatura. Además, se incluye un anexo con el manual de usuario de la aplicación.
+En último lugar se va a realizar una conclusión del proyecto, además de un resumen de lo principal del documento y el grado de cumplimiento de cada objetivo de los indicados en la sección de evaluación del proyecto de la presentación de la asignatura.
 
 ## 1.2 Descripción del proyecto y del equipo
 <a name="12" />
@@ -52,7 +52,7 @@ Dado que es un equipo multidisciplinar en el que cada uno de los miembros domina
 - **Rubén Moreno Jimeno:** Front-end Developer, Configuration Manager, Graphical Designer, Testing Engineer.
 - **Iñigo Gascón Royo:** Back-end Developer, Testing Engineer, Quality Assurance, Configuration Manager.
 - **Sergio Martín Segura:** Back-end Developer, Testing Engineer.
-- **Catalin Constantine Dumitrache:** Front-end Developer, Back-end Developer, Testing Engineer.
+- **Catalin Constantin Dumitrache:** Front-end Developer, Back-end Developer, Testing Engineer.
 
 # 2 Producto
 <a name="2" />
@@ -72,13 +72,13 @@ Por último, un usuario de tipo mantenimiento, puede ver las incidencias que tie
 <a name="22" />
 
 **- Lanzamiento del proyecto (2017/02/13 - 2017/02/22)**
-Reunión de lanzamiento del proyecto en la que se decidirán los roles de *Scrum* a seguir por el equipo de desarrollo, definición del primer sprint, creación de la pila del producto inicial y la planificación de lanzamiento y *grooming* inicial de la pila del producto
+Reunión de lanzamiento del proyecto en la que se han decidido los roles de *Scrum* a seguir por el equipo de desarrollo, definición del primer sprint, creación de la pila del producto inicial y la planificación de lanzamiento y *grooming* inicial de la pila del producto
 
 **- Primer lanzamiento - Primer Sprint (2017/02/23- 2017/04/06)**
 Realización del primer Sprint del primer lanzamiento del producto, incluyendo únicamente los requisitos de iniciar sesión, visualizar dashboard, indicar feedback, listar y filtrar feedback, gestionar estado de feedback, y asignar trabajador a un feedback.
 
 **- Primer lanzamiento - Segundo Sprint (2017/04/07 - 2017/05/18)**
-Realización del segundo Sprint del primer lanzamiento del producto y finalización del mismo, incluyendo las funcionalidades del primer sprint y las siguientes: listar incidencias asignadas a worker, indicar tarea hecha/problema, solicitar reserva de aula, mandar correo de confirmación, aprobar/denegar reserva de aula, aplicar estilo cartográfico al servicio WMS, y teselar el servicio de mapas WMS.
+Realización del segundo Sprint del primer lanzamiento del producto y finalización del mismo, incluyendo las funcionalidades del primer sprint y las siguientes: listar incidencias asignadas a worker, indicar tarea hecha/problema, solicitar reserva de aula, mandar correo de confirmación, aprobar/denegar reserva de aula, y teselar el servicio de mapas WMS.
 
 **- Segundo lanzamiento (2017/05/18 - 2017/07/01)**
 Realización del segundo lanzamiento, incluyendo las funcionalidades del primero y las siguientes: listar los feedback de una localización, solicitar cancelación de reserva de aula, y cancelación de reserva de aula.
@@ -86,7 +86,7 @@ Realización del segundo lanzamiento, incluyendo las funcionalidades del primero
 ## 2.3 Análisis de riesgos
 <a name="23" />
 
-Esta sección realiza un inventario de los riesgos potenciales del proceso de desarrollo más importante. Anticipando lo que puede ocurrir, es posible mitigar el riesgo tomando las medidas oportunas. Los riesgos aplican directamente al proceso de desarrollo o tienen una consecuencia directa sobre el proceso de desarrollo. El registro y monitorización de estos riesgos continúa después de que se haya redactado este informe, ya que es un proceso continuo.
+Esta sección realiza un inventario de los riesgos potenciales del proceso de desarrollo más importantes. Anticipando lo que puede ocurrir, es posible mitigar el riesgo tomando las medidas oportunas. Los riesgos aplican directamente al proceso de desarrollo o tienen una consecuencia directa sobre el proceso de desarrollo. El registro y monitorización de estos riesgos continúa después de que se haya redactado este informe, ya que es un proceso continuo.
 
 Los siguientes riesgos se han identificado para el proceso de desarrollo, con un total de 4 riesgos de nivel alto, y 2 de nivel medio:
 
@@ -141,21 +141,21 @@ V **Listar y filtrar todos los feedback (8)**
 - El sistema mostrará siempre la localización que se tiene seleccionada del mapa para filtrar feedback.
 
 V **Gestionar estado de feedback (5)**
-- El usuario administrador dispondrá de un listado con todos los posibles estados de cada feedback que aparecerán en la parte izquierda de la pantalla, una vez que pulse un determinado feedback.
+- El usuario administrador dispondrá de un listado con todos los posibles estados de cada feedback que aparecerán en la parte derecha de la pantalla, una vez que pulse un determinado feedback.
 - El usuario administrador podrá asignar un estado a un feedback desde el menú que aparezca cuando pulse sobre un feedback existente.
 - El sistema contendrá los siguientes estados disponibles para los feedbacks: Asignado, Aprobado, Hecho, Confirmado, Denegado, Notificado.
 - El sistema dispondrá de una política interna que regulará las transiciones de un estado a otro, permitiéndo únicamente las transiciones válidas. 
 - El usuario administrador podrá cambiar el estado de un feedback, desde el menú que aparece cuando pulse sobre un feedback de la lista de la derecha de la pantalla. 
 
 V **Asignar trabajador a un feedback (5)**
-- El usuario administrador podrá asignar un trabajador a un feedback cuando el estado del mismo es Aprobado. Esto se hará desde la parte derecha de la pantalla, una vez que se pulse sobre un feedback.
+- El usuario administrador podrá asignar un trabajador a un feedback cuando el estado del mismo es Asignado. Esto se hará desde la parte derecha de la pantalla, una vez que se pulse sobre un feedback.
 - El sistema permitirá asignar un trabajador a un feedback desde el menú que aparece una vez que pulse sobre un feedback en la parte derecha de la pantalla.
 
-V **Listar incidencias asignadas a worker (S)**
+X **Listar incidencias asignadas a worker (S)**
 - El sistema permitirá listar las incidencias que tiene asignadas un trabajador. Se mostrará un listado permanente en la parte derecha de la pantalla del trabajador
 - El usuario trabajador dispondrá de una lista con las incidencias que se le asignan. 
 
-V **Indicar tarea hecha/problema (S)**
+X **Indicar tarea hecha/problema (S)**
 - El sistema permitirá que una tarea(feedback) se almacene como finalizada, bien porque ha sido completada, bien porque ha surgido un problema y no se puede arreglar. 
 - El usuario administrador podrá marcar el estado de un feedback como Hecho ó Notificado, indicando que ese feedback no se debería seguir procesando. 
 
@@ -164,8 +164,6 @@ X **Solicitar reserva de aula (L)**
 X **Mandar correo de confirmación (S)**
 
 X **Aprobar/denegar reserva de aula (M)**
-
-X **Aplicar estilo cartográfico al servicio WMS (M)**
 
 X **Teselar el servicio de mapas WMS (M)**
 
@@ -185,13 +183,13 @@ Estos aspectos se pueden encontrar en este otro documento: [Vistas del sistema](
 ## 3.1. Estrategia y herramientas usadas para tests
 <a name="31" />
 
-Las pruebas para el sistema se han decidido realizar mediante tests automáticos unitarios y de integración. Para ello, se han empleado las herramientas JUnit 5 y MockMVC, proporcionadas por el framework SpringMVC. Mediante estos tests, se han probado tanto la API pública con las funcionalidades que se le ofrecen al cliente, como los servicios privados empleados por estas funcionalidades. Además, también se han probado los repositorios, entidades y objetos valor pertenecientes al modelo de datos del sistema. 
+Las pruebas realizadas para el sistema se han decidido realizar mediante tests automáticos unitarios y de integración. Para ello, se han empleado las herramientas JUnit 5 y MockMVC, proporcionadas por el framework SpringMVC. Mediante estos tests, se han probado tanto la API pública con las funcionalidades que se le ofrecen al cliente, como los servicios privados empleados por estas funcionalidades. Además, también se han probado los repositorios, entidades y objetos valor pertenecientes al modelo de datos del sistema. 
 
 MockMVC permite realizar peticiones REST a un *endpoint* de la misma forma que la haría el cliente desde el front-end. De esta forma, se realizan peticiones a cada uno de los servicios que se ofrecen para probar que todos y cada uno de ellos funcionan correctamente, no sólo con peticiones válidas sino, claro está, con todas aquellas que podrían dar problemas, probando así la gestión de errores de cada funcionalidad. Dado que MockMVC crea peticiones HTTP para enviarlas a un *endpoint* y Spring se ocupa del mapeo, los tests realizados con esta herramienta se consideran tests de integración.
 
 Por otro lado, como se ha mencionado, se cuenta también con tests unitarios, en este caso todos aquellos que se ocupan de probar lo relativo a la persistencia del sistema, es decir, entidades, objetos valor y repositorios del modelo.
 
-En relación a la cobertura de los tests que se han mencionado, se ha decidido integrar en el proyecto una nueva herramienta que permite, mediante un análisis estático del código, mostrar en cada estado del proyecto la cobertura del código en ese momento. Dicha herramienta es Codecov, la cual puede integrarse fácilmente con GitHub, dándole acceso al repositorio para realizar el análisis tras cada *commit* y *pull request* y mostrarlo en un nuevo comentario. De esta forma, Codecov muestra si la cobertura del código ha aumentado, descendido o si sigue igual tras añadir el contenido que se incluya en dicho *commit* o *pull request*.
+En relación a la cobertura de los tests que se han mencionado, se ha decidido integrar en el proyecto una nueva herramienta que permite, mediante un análisis del código, mostrar en cada estado del proyecto la cobertura del código en ese momento. Dicha herramienta es Codecov, la cual ha sido integrada con GitHub, dándole acceso al repositorio para realizar el análisis tras cada *commit* y *pull request* y mostrarlo en un nuevo comentario. De esta forma, Codecov muestra si la cobertura del código ha aumentado, descendido o si sigue igual tras añadir el contenido que se incluya en dicho *commit* o *pull request*.
 
 En el momento de la finalización de este primer sprint se ha conseguido alcanzar un 64,59% de cobertura total del proyecto, como puede verse en las figuras **X1**, que muestra el estado actual del proyecto, y **X2**, que muestra el progreso de la cobertura del proyecto a lo largo del sprint.
 
@@ -296,7 +294,7 @@ Se han tomado como datos históricos las velocidades de 28 y 47 puntos de histor
 ## 3.8. Resultados de la retrospectiva
 <a name="38" />
 
-Teniendo en cuenta que la retrospectiva se realizó entre los cuatro miembros del equipo Scrum y tomando como unidades de medida el 0, 1 y 2, se valoraron los siguientes aspectos del proyecto durante el primer Sprint:  
+Teniendo en cuenta que la retrospectiva se ha realizado entre los cuatro miembros del equipo Scrum y tomando como unidades de medida el 0, 1 y 2, se han valorado los siguientes aspectos del proyecto durante el primer Sprint:  
  
  - La existencia de los suficientes test unitarios automáticos:  	8
  - El desarrollo de un diseño simple de la aplicación: 		 	6
@@ -321,23 +319,22 @@ Teniendo en cuenta que la retrospectiva se realizó entre los cuatro miembros de
 
 Analizando los resultados del apartado anterior, durante la reunión de retrospectiva se decidieron las siguientes medidas para mejorar la calidad tanto del proceso Scrum como del proyecto en sí: 
 
-#### Nombrado: 
+*Nombrado:*  
 Aunque el nombrado no ha obtenido una nota baja, sí se ha detectado un cambio necesario en algunos nombres con mismo significado, concretamente feedback y report, que se refieren a lo mismo.
 
-#### Propiedad colectiva:
-Se es consciente de que los miembros están especializados cada uno en una parte del proyecto y, dada la naturaleza del mismo, donde dadas las circumstancias lo más adecuado es el modelo que se está siguiendo, no se proponen mejoras para solucionarlo.
+*Propiedad colectiva:*  
+Se es consciente de que los miembros están especializados cada uno en una parte del proyecto y, dada la naturaleza del mismo, donde lo más adecuado es el modelo que se está siguiendo, no se proponen mejoras para solucionarlo.
 
-#### Automatización del build:
+*Automatización del build:*  
 Se ha detectado que falta una parte de la automatización. Concretamente, se trata de la instalación y despliegue de Geoserver. Se propone como mejora la creación de un script para la configuración automática de Geoserver.
 
-#### Tests de aceptación automáticos:
+*Tests de aceptación automáticos:*  
 El sistema no cuenta con tests de aceptación automáticos y no se proponen mejoras para incluirlos dado que no son requisito de la asignatura y no se cuenta con el tiempo necesario para realizarlos.
 
-#### Estimación de entradas y tareas de la pila:
+*Estimación de entradas y tareas de la pila:*  
 Pese a que se ha detectado que las estimaciones se han desviado del tiempo invertido en ellas, no se propone ninguna mejora dado que se deben al desconocimiento tanto de la arquitectura del sistema como de las tecnologías empleadas. Además, dada la naturaleza de la asignatura, se exige una refactorización constante durante el desarrollo del trabajo y se está obligado a seguir un ritmo de trabajo concreto puesto que los conocimientos iniciales de las tecnologías, que se han ido explicando a lo largo del sprint.
 
-
-#### Visibilidad del proyecto:
+*Visibilidad del proyecto:*  
 La razón de una calificación tan baja en este apartado se debe a que en determinados momentos, no todos los miembros del equipo eran conscientes del estado actual del proyecto debido a una falta de feedback en las tareas que se iban realizando. Se propone como medida que el equipo se comprometa a actualizar periódicamente el tablero canvan del proyecto en GitHub. Además, como una medida alternativa se propone realizar una reunión semanal los lunes, presencial o por Skype, para responder preguntas del tipo: ¿Qué se ha hecho a lo largo de la semana? ¿Qué se va a hacer esta semana? ¿Alguna dificultad?
 
 # 4. Conclusiones
