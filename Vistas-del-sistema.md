@@ -7,6 +7,7 @@ El diseño de la aplicación se ha realizado siguiendo el patrón Cliente/Servid
 1. <a href="#3">Despliegue - Vista de distribución</a>
 
 <a name="1" />
+
 ## 1.1 Modelo de datos - Vista de módulos
 
 ### Descripción de la vista
