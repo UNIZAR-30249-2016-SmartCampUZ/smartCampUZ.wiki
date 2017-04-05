@@ -1,10 +1,12 @@
 # Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue
+
+El diseño de la aplicación se ha realizado siguiendo el patrón Cliente/Servidor con una interfaz HTTP orientada a procedimientos. Las tecnologías que se han decidido implementar son: *Spring Framework* como contenedor de la aplicación web por todas sus facilidades y posibilidades de extensión. *JUnit4* como framework de testing. *Gradle* para automatizar la construcción de la aplicación. *AngularJS* como framework de forntend. *Hibernate* como framework de persistencia que encapsula el acceso a la base de datos *PostgreSQL*, escogida por su soporte para datos y búsquedas espaciales. *GeoServer* como servidor de imágenes georeferenciadas. *TravisCI* como herramienta de testing automática junto con *Codecov*, ambas usadas en entornos de integración continua.
+
 1. <a href="#1">Modelo de datos - Vista de módulos</a>
 1. <a href="#2">Visión general del sistema - Vista de CyC</a>
 1. <a href="#3">Despliegue - Vista de distribución</a>
 
 <a name="1" />
-
 ## 1.1 Modelo de datos - Vista de módulos
 
 ### Descripción de la vista
