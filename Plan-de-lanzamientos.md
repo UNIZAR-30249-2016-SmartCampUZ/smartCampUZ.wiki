@@ -69,24 +69,32 @@ Tras realizar el refinamiento de las historias de usuario con el dueño de produ
 - El sistema permitirá asignar un trabajador existente en el sistema a un *feedback* desde el menú que aparece una vez que pulse sobre un feedback en la parte derecha de la pantalla.
 
 **Listar incidencias asignadas a worker (S)**
-- El sistema permitirá listar las incidencias que tiene asignadas un trabajador. Se mostrará un listado permanente en la parte derecha de la pantalla del trabajador
-- El usuario trabajador dispondrá de una lista con las incidencias que se le asignan. 
+- El sistema permitirá listar las incidencias que tiene asignadas un trabajador. Se mostrará un listado permanente en la parte derecha de la pantalla del trabajador.
+- Cada incidencia listada contendrá la localización, descripción y título.
 
 **Indicar tarea hecha/problema (S)**
-- El sistema permitirá que un *feedback* se almacene como finalizado, bien porque ha sido completado, bien porque ha surgido un problema y no se puede arreglar. 
-- El usuario administrador podrá marcar el estado de un *feedback* como Hecho ó Notificado, indicando que ese *feedback* no se debería seguir procesando. 
+- El usuario trabajador podrá marcar una tarea como Hecha o como Problema.
+- El sistema le asignará un estado de Hecho o de Problema a la tarea y desparecerá de la lista del worker.
+
+**Listar huecos de un día**
+- El back-end devolverá un listado de 24 horas indicando cuales están reservadas y cuales no.
 
 **Solicitar reserva de aula (L)**
+- El front-end enviará un listado de 24 horas indicando cuales se quieren reservar, ademas de localización, correo, descripción y día.
 
 **Mandar correo de confirmación (S)**
+- El sistema enviará un correo al usuario que haya solicitado una reserva para informarle de que se ha aprobado o denegado dicha reserva.
 
 **Aprobar/denegar reserva de aula (M)**
+- El usuario administrador podrá aprobar o denegar una reserva.
+- En caso de aprobar una reserva, el sistema denegará todas aquellas que coincidan en día, hora y localización, indicando front-end de que éstas se han borrado para que actualice la lista y se le informe al administrador.
 
 **Teselar el servicio de mapas WMS (M)**
 
 **Ver reservas pendientes**
+- El usuario administrador contará con un listado de reservas pendientes.
+- Cada reserva mostrará la localización, correo del solicitante, descripción, día, listado de horas y tipo de usuario (no registrado o profesor).
 
-**Listar huecos de un día**
 
 ## Lanzamiento 2
 **Listar los feedback de una localización**  
