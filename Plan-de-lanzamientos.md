@@ -84,6 +84,10 @@ Tras realizar el refinamiento de las historias de usuario con el dueño de produ
 
 **Teselar el servicio de mapas WMS (M)**
 
+**Ver reservas pendientes**
+
+**Listar huecos de un día**
+
 ## Lanzamiento 2
 **Listar los feedback de una localización**  
 **Solicitar cancelación de reserva de aula**  
