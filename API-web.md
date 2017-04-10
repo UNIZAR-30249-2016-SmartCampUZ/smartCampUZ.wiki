@@ -54,7 +54,7 @@ Status 200: | Status 404:
 ----------- | -----------
 `{ "feedbacks":[{ "state":string, "worker":string, "description":string, "title":string, "location":string, "id":number }] }` | A string with a description message.
 
-*Note: A request with an empty location field will result in a response with all of the feedbacks.*
+*Note: A request with a location value field equal to 0 will result in a response with all of the feedbacks.*
 
 # 4. Manage feedback state
 <a name="state" />
