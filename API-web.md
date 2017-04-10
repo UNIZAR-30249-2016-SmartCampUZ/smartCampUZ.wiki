@@ -11,7 +11,7 @@
 1. <a href="#availableHours">List available hours</a>
 1. <a href="#listReservations">List pending reservations</a>
 1. <a href="#markReport">Request reservation</a>
-1. <a href="#listReservations">List pending reservations</a>
+1. <a href="#approveOrDenyReservation">Approve/deny reservation</a>
 
 # 1. Sign In
 <a name="signIn" />
@@ -215,3 +215,24 @@ POST /reservation
 Status 200: | Status 404: 
 ----------- | -----------
 A string with a description message. | A string with a description message.
+
+# 13. Approve/deny reservation
+<a name="approveOrDenyReservation" />
+
+PUT /reservation
+
+**Request headers**
+```
+{ "Authorization": "Bearer " + token }
+```
+**Request body:**
+```
+{ "id": number, "approved": boolean}
+```
+
+**Response:**
+
+Status 200: | Status 404: 
+----------- | -----------
+`{ "deletedRequests": [number]}` | A string with a description message.
+*Note: [deletedRequests] is an array with all the IDs of the reservations that are no longer able to be approved and have been deleted.*
