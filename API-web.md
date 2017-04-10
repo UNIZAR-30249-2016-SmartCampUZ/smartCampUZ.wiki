@@ -8,6 +8,8 @@
 1. <a href="#locationFromCoords">Get location information from specific coordinates</a>
 1. <a href="#reportsOfWorker">List reports of a worker</a>
 1. <a href="#markReport">Mark report as DONE or TROUBLE</a>
+1. <a href="#availableHours">List available hours</a>
+1. <a href="#markReport">Mark report as DONE or TROUBLE</a>
 
 # 1. Sign In
 <a name="signIn" />
@@ -162,3 +164,20 @@ PUT /markReport
 Status 200: | Status 404: 
 ----------- | -----------
 A string with a description message. | A string with a description message.
+
+# 10. List available hours
+<a name="availableHours" />
+
+GET /availableHours
+
+**Request headers**
+```
+{ "location": string, "day": number, "month": number }
+```
+
+**Response:**
+
+Status 200: | Status 404: 
+----------- | -----------
+`{"availableHours": [boolean]}` | A string with a description message.
+*Note: [availableHours] is a 24-length boolean array. A true value will imply an available hour.*
