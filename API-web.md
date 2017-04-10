@@ -9,7 +9,7 @@
 1. <a href="#reportsOfWorker">List reports of a worker</a>
 1. <a href="#markReport">Mark report as DONE or TROUBLE</a>
 1. <a href="#availableHours">List available hours</a>
-1. <a href="#markReport">Mark report as DONE or TROUBLE</a>
+1. <a href="#listReservations">List pending reservations</a>
 
 # 1. Sign In
 <a name="signIn" />
@@ -181,3 +181,19 @@ Status 200: | Status 404:
 ----------- | -----------
 `{"availableHours": [boolean]}` | A string with a description message.
 *Note: [availableHours] is a 24-length boolean array. A true value will imply an available hour.*
+
+# 11. List pending reservations
+<a name="listReservations" />
+
+GET /listReservations
+
+**Request headers**
+```
+{ "Authorization": "Bearer " + token }
+```
+
+**Response:**
+
+Status 200: | Status 404: 
+----------- | -----------
+`{"reservations": [{"id": number, "location": string, "day": number, "month": number, "professor": boolean, "email": string, "description": string}] }` | A string with a description message.
