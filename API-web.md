@@ -1,11 +1,13 @@
 # API web
 1. <a href="#signIn">Sign In</a>
-1. <a href="#feedack">Feedback</a>
-1. <a href="#list">List and filter feedback</a>
-1. <a href="#state">Manage feedback state</a>
+1. <a href="#report">Report</a>
+1. <a href="#list">List and filter reports</a>
+1. <a href="#state">Manage report state</a>
 1. <a href="#woker">Assign worker to report</a>
 1. <a href="#listWokers">List all the workers in the system</a>
 1. <a href="#locationFromCoords">Get location information from specific coordinates</a>
+1. <a href="#reportsOfWorker">List reports of a worker</a>
+1. <a href="#markReport">Mark report as DONE or TROUBLE</a>
 
 # 1. Sign In
 <a name="signIn" />
@@ -23,10 +25,10 @@ Status 200: | Status 404:
 
 *Note: Type values can be: 'professor', 'maintenance', 'admin'.*
 
-# 2. Feedback
-<a name="feedback" />
+# 2. Report
+<a name="report" />
 
-POST /reportFeedback
+POST /report
 
 **Request body:**
 ```
@@ -38,10 +40,10 @@ Status 200: | Status 404:
 ----------- | -----------
 A string with a description message. | A string with a description message.
 
-# 3. List and filter feedback
+# 3. List and filter reports
 <a name="list" />
 
-GET /listFeedback
+GET /listReports
 
 **Request headers**
 ```
@@ -52,11 +54,11 @@ GET /listFeedback
 
 Status 200: | Status 404: 
 ----------- | -----------
-`{ "feedbacks":[{ "state":string, "worker":string, "description":string, "title":string, "location":string, "id":number }] }` | A string with a description message.
+`{ "reports":[{ "state":string, "worker":string, "description":string, "title":string, "location":string, "id":number }] }` | A string with a description message.
 
-*Note: A request with a location value field equal to 0 will result in a response with all of the feedbacks.*
+*Note: A request with a location value field equal to 0 will result in a response with all of the reports.*
 
-# 4. Manage feedback state
+# 4. Manage report state
 <a name="state" />
 
 PUT /state
@@ -86,7 +88,7 @@ PUT /assignWorker
 ```
 **Request body:**
 ```
-{ "id":number, "worker":string }
+{ "id":number, "worker":number }
 ```
 **Response:**
 
@@ -124,3 +126,39 @@ GET /locationFromCoords
 Status 200: | Status 404: 
 ----------- | -----------
 `{ "id":string, "type":string, "name":string }` | A string with a description message.
+
+# 8. List reports of a worker
+<a name="reportsOfWorker" />
+
+GET /listWorkerReports
+
+**Request headers**
+```
+{ "Authorization": "Bearer " + token, "idWorker": number }
+```
+
+**Response:**
+
+Status 200: | Status 404: 
+----------- | -----------
+`{ "reports":[{ "description":string, "title":string, "location":string, "id":number }] }` | A string with a description message.
+
+# 9. Mark report as DONE or TROUBLE
+<a name="markReport" />
+
+PUT /markReport
+
+**Request headers**
+```
+{ "Authorization": "Bearer " + token }
+```
+**Request body:**
+```
+{ "idReport":number, "done":boolean }
+```
+
+**Response:**
+
+Status 200: | Status 404: 
+----------- | -----------
+A string with a description message. | A string with a description message.
