@@ -237,4 +237,5 @@ PUT /reservation
 Status 200: | Status 404: 
 ----------- | -----------
 `{ "deletedRequests": [number]}` | A string with a description message.
+
 *Note: [deletedRequests] is an array with all the IDs of the reservations that are no longer able to be approved and have been deleted.*
