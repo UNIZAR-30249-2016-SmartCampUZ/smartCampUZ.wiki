@@ -10,7 +10,7 @@
 1. <a href="#markReport">Mark report as DONE or TROUBLE</a>
 1. <a href="#availableHours">List available hours</a>
 1. <a href="#listReservations">List pending reservations</a>
-1. <a href="#markReport">Request reservation</a>
+1. <a href="#requestReservation">Request reservation</a>
 1. <a href="#approveOrDenyReservation">Approve/deny reservation</a>
 
 # 1. Sign In
@@ -202,7 +202,7 @@ Status 200: | Status 404:
 `{"reservations": [{"id": number, "location": string, "day": number, "month": number, "professor": boolean, "email": string, "description": string}] }` | A string with a description message.
 
 # 12. Request reservation
-<a name="markReport" />
+<a name="requestReservation" />
 
 POST /reservation
 
