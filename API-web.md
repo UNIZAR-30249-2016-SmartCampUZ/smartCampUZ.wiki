@@ -182,6 +182,7 @@ GET /availableHours
 Status 200: | Status 404: 
 ----------- | -----------
 `{"availableHours": [boolean]}` | A string with a description message.
+
 *Note: [availableHours] is a 24-length boolean array. A true value will imply an available hour.*
 
 # 11. List pending reservations
