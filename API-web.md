@@ -192,7 +192,7 @@ GET /listReservations
 
 **Request headers**
 ```
-{ "Authorization": "Bearer " + token }
+{ "Authorization": "Bearer " + token, "location":string }
 ```
 
 **Response:**
@@ -208,8 +208,9 @@ POST /reservation
 
 **Request body:**
 ```
-{ "location": string, "day": number, "month": number, "email": string, "description": string }
+{ "location": string, "day": number, "month": number, "email": string, "description": string, "requestedHours": [boolean] }
 ```
+*Note: [requestedHours] is a 24-length boolean array. A true value will imply a requested hour.*
 
 **Response:**
 
