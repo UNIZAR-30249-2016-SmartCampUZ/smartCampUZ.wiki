@@ -138,7 +138,7 @@ GET /listWorkerReports
 
 **Request headers**
 ```
-{ "Authorization": "Bearer " + token, "idWorker": number }
+{ "Authorization": "Bearer " + token, "emailWorker": number }
 ```
 
 **Response:**
