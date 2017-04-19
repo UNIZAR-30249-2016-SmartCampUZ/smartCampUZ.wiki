@@ -25,7 +25,7 @@ POST /signIn
 
 Status 200: | Status 404: 
 ----------- | -----------
-**Headers:** `{ "Token":string }` **Body:**`{ "userName":string, "email":string, "type":string }` | A string with a description message.
+**Headers:** `{ "Token":string }` **Body:**`{ "email":string, "type":string }` | A string with a description message.
 
 *Note: Type values can be: 'professor', 'maintenance', 'admin'.*
 
