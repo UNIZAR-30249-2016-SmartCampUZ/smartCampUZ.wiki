@@ -60,7 +60,7 @@ Status 200: | Status 404:
 ----------- | -----------
 `{ "reports":[{ "state":string, "worker":string, "description":string, "title":string, "location":string, "id":number }] }` | A string with a description message.
 
-*Note: A request with a location value field equal to 0 will result in a response with all of the reports.*
+*Note: A request with a location field equal to 0 or blank will result in a response with all of the reports.*
 
 # 4. Manage report state
 <a name="state" />
@@ -200,6 +200,8 @@ GET /listReservations
 Status 200: | Status 404: 
 ----------- | -----------
 `{"reservations": [{"id": number, "location": string, "day": number, "month": number, "professor": boolean, "email": string, "description": string}] }` | A string with a description message.
+
+*Note: A request with a location field equal to 0 or blank will result in a response with all of the reports.*
 
 # 12. Request reservation
 <a name="requestReservation" />
