@@ -4,7 +4,7 @@
 - Ir a localhost:8080/geoserver
 - Iniciar sesión con user: admin y password: geoserver
 - En el menú de la izquierda de geoserver ir al apartado Tile caching y pulsar sobre TileLayers.
-- A continuación, aparece alguna TileLayer, se deben borrar todas (seleccionar todas y pulsar Remove selected cached layers en la parte superior). 
+- A continuación, si aparece alguna TileLayer, se deben borrar todas (seleccionar todas y pulsar Remove selected cached layers en la parte superior). 
 - Se deben agregar todas las layers una por una (Add a new cached layer -> y PULSAR SOBRE EL LINK DE LA COLUMNA NAME).
 - Ir al tab Tile Caching
 - Marcar Create a cached layer for this layer
