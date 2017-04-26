@@ -14,3 +14,6 @@ Bienvenido a la wiki de ***Smart CampUZ***. Por favor, elige un tema en la barra
 * [Vistas del sistema](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Vistas-del-sistema)
 * [API web](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/API-web)
 * [Estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares)
+
+**Configuración del mapa**
+* [Teselado](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Teselado)
