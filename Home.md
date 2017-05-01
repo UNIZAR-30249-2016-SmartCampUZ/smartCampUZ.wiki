@@ -7,6 +7,7 @@ Bienvenido a la wiki de ***Smart CampUZ***. Por favor, elige un tema en la barra
 **Documentación del producto**
 * [Plan de lanzamientos](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Plan-de-lanzamientos)
 * [Informe del primer sprint](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Informe-del-primer-sprint-del-proyecto)
+* [Informe final del proyecto](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Informe-final-del-proyecto)
 * [Estado actual de la aplicación](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Estado-actual-de-la-aplicaci%C3%B3n)
 * [Bocetos de GUI](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Bocetos-de-GUI)
 
