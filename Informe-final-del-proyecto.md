@@ -191,13 +191,15 @@ Por otro lado, como se ha mencionado, se cuenta también con tests unitarios, en
 
 En relación a la cobertura de los tests que se han mencionado, se ha decidido integrar en el proyecto una nueva herramienta que permite, mediante un análisis del código, mostrar en cada estado del proyecto la cobertura del código en ese momento. Dicha herramienta es Codecov, la cual se ha integrado con GitHub, dándole acceso al repositorio para realizar el análisis tras cada *commit* y *pull request*. De esta forma, Codecov muestra si la cobertura del código ha aumentado, descendido o si sigue igual tras añadir el contenido que se incluya en dicho *commit* o *pull request*.
 
-En el momento de la finalización del segundo sprint y, por tanto, del primer lanzamiento, se ha conseguido alcanzar un 71,56% de cobertura total del proyecto, como puede verse en las figuras **X1**, que muestra el estado actual del proyecto, y **X2**, que muestra el progreso de la cobertura del proyecto a lo largo del sprint.
+En el momento de la finalización del primer sprint se consiguió alcanzar un 64,59% de cobertura total del proyecto, como puede verse en las figuras **X1**, que muestra el estado del proyecto en ese momento, y **X2**, que muestra el progreso de la cobertura del proyecto a lo largo del sprint.
 
 [[images/charts/Coverage.png]]
 **Figura X1**. Cobertura del proyecto al final del primer sprint.
 
 [[images/charts/coverage-chart.png]]
 **Figura X2**. Gráfica del progreso de la cobertura del proyecto en el primer sprint.
+
+Finalmente, tras finalizar el segundo y último sprint del primer lanzamiento del proyecto, la cobertura total del proyecto ha alcanzado el 71,56%, tal como se muestra en la figura **X3**. Además, en la figura **X4**también puede apreciarse el avance de dicha cobertura tanto desde el comienzo del proyecto como del final del sprint anterior.
 
 ## 3.2. Definición de hecho
 <a name="32" />
