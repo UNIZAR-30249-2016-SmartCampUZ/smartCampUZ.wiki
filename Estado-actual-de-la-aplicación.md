@@ -7,6 +7,10 @@ Las funcionalidades actuales con sus respectivas GUI se pueden ver en el siguien
 1. <a href="#4">Listar y filtrar feedback</a>
 1. <a href="#5">Gestionar estado de feedback</a>
 1. <a href="#6">Asignar trabajador a un feedback</a>
+1. <a href="#7">Hacer reserva</a>
+1. <a href="#8">Listar reservas</a>
+1. <a href="#9">Aprobar o denegar reservas</a>
+1. <a href="#10">Indicar tarea hecha o problema</a>
 
 # 1. Acceso de usuario
 <a name="1" />
@@ -31,6 +35,22 @@ Las funcionalidades actuales con sus respectivas GUI se pueden ver en el siguien
 # 6. Asignar trabajador a un feedback
 <a name="6" />
 [[images/captures/6_asignar_trabajador.png]]
+
+# 7. Hacer reserva
+<a name="7" />
+[[images/captures/7_hacer_reserva.png]]
+
+# 8. Listar reservas
+<a name="8" />
+[[images/captures/8_listar_reserva.png]]
+
+# 9. Aprobar o denegar reservas
+<a name="9" />
+[[images/captures/9_gestionar_reservas.png]]
+
+# 10. Indicar tarea hecha o problema
+<a name="10" />
+[[images/captures/10_tarea_hecha_problema.png]]
 
 Todas las funcionalidades implementadas son plenamente usables y alcanzan un nivel de calidad suficiente para un lanzamiento al final del sprint. La navegación por la web se realiza de forma cómoda e intuitiva mejorando la experiencia de usuario gracias a una implementación del cliente de tipo SPA (Single Page Application).
 
