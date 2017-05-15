@@ -300,6 +300,9 @@ Durante la cuarta semana se finalizaron dos de las entradas de la pila del sprin
 
 Finalmente, durante la sexta semana, se completaron todos los tests de las funcionalidades mencionadas y se dieron por finalizadas las entradas de la pila, dando así por completados los 32 puntos de historia. La última semana, al igual que en el primer sprint, se empleó para redactar la documentación correspondiente al segundo sprint.
 
+
+Para finalizar, se presenta el diagrama de *burnup* correspondiente al primer lanzamiento del proyecto (Figura X3), el cual consta de los dos sprints ya explicados en esta misma sección. Tal y como se ha expuesto, se completaron hasta 47 puntos de historia durante el primer sprint y otros 32 más en el segundo, resultando por tanto en un total de 79 PH en el primer lanzamiento.
+
 ## 3.7. Velocidad del equipo
 <a name="37" />
 
