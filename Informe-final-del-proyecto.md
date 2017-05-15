@@ -189,9 +189,9 @@ MockMVC permite realizar peticiones REST a un *endpoint* de la misma forma que l
 
 Por otro lado, como se ha mencionado, se cuenta también con tests unitarios, en este caso todos aquellos que se ocupan de probar lo relativo a la persistencia del sistema, es decir, entidades, objetos valor y repositorios del modelo.
 
-En relación a la cobertura de los tests que se han mencionado, se ha decidido integrar en el proyecto una nueva herramienta que permite, mediante un análisis del código, mostrar en cada estado del proyecto la cobertura del código en ese momento. Dicha herramienta es Codecov, la cual se ha integrado con GitHub, dándole acceso al repositorio para realizar el análisis tras cada *commit* y *pull request* y mostrarlo en un nuevo comentario. De esta forma, Codecov muestra si la cobertura del código ha aumentado, descendido o si sigue igual tras añadir el contenido que se incluya en dicho *commit* o *pull request*.
+En relación a la cobertura de los tests que se han mencionado, se ha decidido integrar en el proyecto una nueva herramienta que permite, mediante un análisis del código, mostrar en cada estado del proyecto la cobertura del código en ese momento. Dicha herramienta es Codecov, la cual se ha integrado con GitHub, dándole acceso al repositorio para realizar el análisis tras cada *commit* y *pull request*. De esta forma, Codecov muestra si la cobertura del código ha aumentado, descendido o si sigue igual tras añadir el contenido que se incluya en dicho *commit* o *pull request*.
 
-En el momento de la finalización de este primer sprint se ha conseguido alcanzar un 64,59% de cobertura total del proyecto, como puede verse en las figuras **X1**, que muestra el estado actual del proyecto, y **X2**, que muestra el progreso de la cobertura del proyecto a lo largo del sprint.
+En el momento de la finalización del segundo sprint y, por tanto, del primer lanzamiento, se ha conseguido alcanzar un 71,56% de cobertura total del proyecto, como puede verse en las figuras **X1**, que muestra el estado actual del proyecto, y **X2**, que muestra el progreso de la cobertura del proyecto a lo largo del sprint.
 
 [[images/charts/Coverage.png]]
 **Figura X1**. Cobertura del proyecto al final del primer sprint.
