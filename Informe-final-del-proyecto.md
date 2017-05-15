@@ -282,15 +282,23 @@ Esta sección permanece de forma privada, siendo interna de la organización. ú
 ## 3.6. Diagramas de trabajo
 <a name="36" />
 
-Como muestra el diagrama de *burnup* de la **Figura X**, durante las cuatro primeras semanas incluidas en el sprint no se pudieron completar ninguna de las entradas planificadas, principalmente debido al desconocimiento de algunas de las tecnologías involucradas en su funcionamiento. Además, el modelo de dominio de la aplicación también se fue discutiendo y refinando a lo largo de esas semanas, por lo que otras entradas que no requerían necesariamente de las tecnologías mencionadas también quedaron pendientes de desarrollo para semanas posteriores. 
+Como muestra el diagrama de *burnup* de la **Figura X**, durante las cuatro primeras semanas incluidas en el primer sprint no se pudieron completar ninguna de las entradas planificadas, principalmente debido al desconocimiento de algunas de las tecnologías involucradas en su funcionamiento. Además, el modelo de dominio de la aplicación también se fue discutiendo y refinando a lo largo de esas semanas, por lo que otras entradas que no requerían necesariamente de las tecnologías mencionadas también quedaron pendientes de desarrollo para semanas posteriores. 
 
-A lo largo de la quinta semana, se finalizó el Login del sistema, el cual había empezado a desarrollarse en semanas previas y se alargó debido a una de las nuevas tecnologías empleadas en su implementación y, principalmente, al refinamiento del modelo de dominio, que obligó a realizar ciertas modificaciones sobre éste. De esta forma, se completaron los primeros 13 puntos de historia del sprint.
+A lo largo de la quinta semana, se finalizó el Login del sistema, el cual había empezado a desarrollarse en semanas previas y se alargó debido a una de las nuevas tecnologías empleadas en su implementación y, principalmente, al refinamiento del modelo de dominio, que obligó a realizar ciertas modificaciones sobre éste. De esta forma, se completaron los primeros 13 puntos de historia del primer sprint.
 
 En las dos semanas posteriores se finalizaron el resto de entradas pendientes, completando 13 puntos de historia más en la primera semana y los 21 restantes en la segunda, llegando así a los 47 PH totales que conformaban el sprint. Como ya se ha mencionado, la tardía finalización de estas entradas se ha debido al progresivo aprendizaje de las tecnologías necesarias que le eran desconocidas al equipo de desarrollo, así como al refinamiento del modelo de dominio. La semana final del sprint, habiendo finalizado las entradas de la pila previstas, se dedicó a realizar retrospectiva y la debida documentación.
 
 [[images/charts/Diagrama_burnup.png]]
 
-**Figura X**. Diagrama de burnup del primer sprint.
+**Figura X**. Diagrama de *burnup* del primer sprint.
+
+Pasando a continuación al segundo y último sprint del primer lanzamiento, se puede observar en la **Figura X2** que se han completado los 32 puntos de historia planificados al comienzo del sprint, dando así por finalizado el primer lanzamiento del proyecto.
+
+Al igual que sucedió en el primer sprint, no se llegaron a completar ninguna de las entradas de la pila durante las 3 primeras semanas. No obstante, dado que esas semanas coincidieron con días no lectivos debido a la Semana Santa, se aprovechó para avanzar gran parte del trabajo previsto para el sprint y dejarlo listo para finalizarlo en unas pocas horas más. 
+
+Durante la cuarta semana se finalizaron dos de las entradas de la pila del sprint, completando así 6 puntos de historia de los 32 totales planificados. También durante esa semana se completó la integración entre el modelo y la aplicación de las entradas de pila restantes, que habían sido desarrolladas durante las tres semanas previas. No obstante, no se dieron por completadas dichas entradas de la pila debido a que faltaban los tests correspondientes a todas las funcionalidades implementadas e integradas.
+
+Finalmente, durante la sexta semana, se completaron todos los tests de las funcionalidades mencionadas y se dieron por finalizadas las entradas de la pila, dando así por completados los 32 puntos de historia. La última semana, al igual que en el primer sprint, se empleó para redactar la documentación correspondiente al segundo sprint.
 
 ## 3.7. Velocidad del equipo
 <a name="37" />
