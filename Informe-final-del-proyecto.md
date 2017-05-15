@@ -304,7 +304,7 @@ Finalmente, durante la sexta semana, se completaron todos los tests de las funci
 
 **Figura X2**. Diagrama de *burnup* del segundo sprint.
 
-Para finalizar, se presenta el diagrama de *burnup* correspondiente al primer lanzamiento del proyecto (Figura X3), el cual consta de los dos sprints ya explicados en esta misma sección. Tal y como se ha expuesto, se completaron hasta 47 puntos de historia durante el primer sprint y otros 32 más en el segundo, resultando por tanto en un total de 79 PH en el primer lanzamiento.
+Por último, se presenta el diagrama de *burnup* correspondiente al primer lanzamiento del proyecto (Figura X3), el cual consta de los dos sprints ya explicados en esta misma sección. Tal y como se ha expuesto, se completaron hasta 47 puntos de historia durante el primer sprint y otros 32 más en el segundo, resultando por tanto en un total de 79 PH en el primer lanzamiento.
 
 [[images/charts/BurnupFinal.png]]
 
