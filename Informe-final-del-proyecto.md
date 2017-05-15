@@ -30,7 +30,7 @@
 ## 1.1 Descripción del documento
 <a name="11" />
 
-En este documento se describe el informe final del primer sprint del proyecto Smart CampUZ, desarrollado por el grupo “lis16_g1” y recoge los resultados de su primer sprint. En primer lugar, se va a realizar una descripción del proyecto junto con la descripción del equipo de desarrollo.
+En este documento se describe el informe final del proyecto Smart CampUZ, desarrollado por el grupo “lis16_g1” y recoge los resultados de sus sprints. En primer lugar, se va a realizar una descripción del proyecto junto con la descripción del equipo de desarrollo.
 
 En segundo lugar, se va a hablar sobre el producto y su estado actual, enumerando así: el plan del producto, la planificación de los lanzamientos, un análisis de riesgos, la pila del producto en su estado actual, estado actual de la aplicación y vistas de la arquitectura del sistema.
 
