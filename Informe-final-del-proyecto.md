@@ -199,7 +199,7 @@ En el momento de la finalización del primer sprint se consiguió alcanzar un 64
 [[images/charts/coverage-chart.png]]
 **Figura X2**. Gráfica del progreso de la cobertura del proyecto en el primer sprint.
 
-Finalmente, tras finalizar el segundo y último sprint del primer lanzamiento del proyecto, la cobertura total del proyecto ha alcanzado el 71,56%, tal como se muestra en la figura **X3**. Además, en la figura **X4**también puede apreciarse el avance de dicha cobertura tanto desde el comienzo del proyecto como del final del sprint anterior.
+Finalmente, tras finalizar el segundo y último sprint del primer lanzamiento del proyecto, la cobertura total del proyecto ha alcanzado el 71,56%, tal como se muestra en la figura **X3**. Además, en la figura **X4** también puede apreciarse el avance de dicha cobertura tanto desde el comienzo del proyecto como del final del sprint anterior.
 
 [[images/charts/Coverage2.png]]
 **Figura X3**. Cobertura del proyecto al final del primer lanzamiento.
