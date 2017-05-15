@@ -232,7 +232,7 @@ Web. De esta forma se puede probar la aplicación desplegándola en un servidor 
 especialmente útil a la hora de desarrollar o probar la aplicación Web, agilizando así el proceso
 del feedback.
 
-Por último se dispone de dos ficheros llamados "resetDB.sh" y "dump.sh" (este último no está alojado en el repositorio de GitHub ya que contiene datos que no pueden ser compartidos por orden del centro universitario), los cuales han de ejecutarse la primera vez que se va a iniciar la aplicación para crear y poblar todas las bases de datos.
+Por último se dispone de tres ficheros llamados "resetDB.sh", "dump.sh", y "geoconfig.sh" (estos dos últimos no están alojados en el repositorio de GitHub ya que contienen datos que no pueden ser compartidos por orden del centro universitario), los dos primeros han de ejecutarse la primera vez que se va a iniciar la aplicación para crear y poblar todas las bases de datos, el último ha de ejecutarse para instalar y configurar geoserver.
 
 ## 3.4. Estrategia de control de versiones
 <a name="34" />
@@ -371,7 +371,7 @@ La razón de una calificación tan baja en este apartado se debe a que en determ
 
 *Smart CampUZ* es una aplicación web centrada en ser un \"Smart Campus\" del campus Río Ebro de la Universidad de Zaragoza. Se trata de un sistema de información y aplicaciones que da soporte a las distintas actividades y necesidades del campus universitario, más en específico a la gestión de reservas de aulas y la gestión de sugerencias o incidencias por parte de usuarios anónimos, profesores, personal de mantenimiento y administradores/gestores. La aplicación cuenta con un mapa interactivo del lugar, con el cual se puede interactuar para facilitar la localización/filtro de dichas funcionalidades.
 
-En este sprint se han completado las 6 entradas de la pila que se habían planificado, pasando todas ellas la definición de hecho establecida. La velocidad del equipo es de entre 23 y 59 puntos de historia con un intervalo de confianza del 95%.
+En el primer sprint se han completado las seis entradas de la pila que se habían planificado, pasando todas ellas la definición de hecho establecida. Durante el segundo sprint, también se han completado las ocho entradas planificadas. Se ha llegado, por tannto, al primer lanzamiento del producto con todo el desarrollo planificado realizado. La velocidad del equipo es de entre 24.5 y 54.5 puntos de historia calculado con una distribución normal al 95%.
 
 Se ha seguido un patrón de arquitectura hexagonal para el diseño del sistema y se han empleado numerosas tecnologías para la implementación del mismo. Se ha aplicado la técnica de *Domain Driven Design* pudiéndose apreciar elementos como *Entidades*, *Objetos Valor*, *Servicios* y *Repositorios*. El despliegue se hace en local de forma automática gracias al software empleado para la construcción automática de la aplicación. Para ello se ha empleado la herramienta Gradle junto con el plugin Spring-Boot-Starter. Dicho proceso incluye un cliente que se conecta con GeoServer, y paralelamente mantiene una conexión con el servidor de SpringBoot que a su vez se conecta con una base de datos PostgreSQL
 
@@ -381,7 +381,7 @@ Aprovechando las funcionalidades que ofrece GitHub, se ha hecho uso de su tabler
 
 Durante la retrospectiva realizada tras la finalización del primer sprint, se han encontrado algunos defectos y/o carencias en el proyecto, la organización y el desarrollo del mismo que podrían mejorarse. Se han propuesto, por tanto, una serie de mejoras para aquellas carencias que se consideran importantes o que podrían suponer un problema en el futuro.
 
-Finalmente, se ha implementado una batería de tests unitarios y de integración automáticos con las herramientas MockMVC y JUnit 5 para el código de la API y la BBDD. Dichos tests se ejecutan en TravisCI cada vez que se hacen cambios en el código y cubren un total de 64.59%.
+Finalmente, se ha implementado una batería de tests unitarios y de integración automáticos con las herramientas MockMVC y JUnit 5 para el código de la API y la BBDD. Dichos tests se ejecutan en TravisCI cada vez que se hacen cambios en el código y cubren un total de 71.56%.
 
 ## 4.2. Grado de cumplimiento de los objetivos
 <a name="42" />
@@ -400,14 +400,14 @@ Se van a enumerar todos los puntos mínimos, de notable, y de sobresaliente, ind
 * Se ha puesto en marcha y se usa un servicio de mapas tipo WMS con los edificios disponibles del campus Río Ebro. Los mapas de este servicio se superponen en el cliente sobre el servicio externo de Open Street Map utilizando la herramienta Leaflet.js que proporciona un mapa de la zona. Esto se puede ver en la pantalla <a href="#25">Estado actual de la aplicación</a>.
 
 **Notable**
-* Se ha conseguido una cobertura de código con tests automáticos de más del 25%, en concreto un 64.59%. Esto se puede comprobar en el apartado <a href="#31">Estrategia y herramientas usadas para tests</a>, y además, gracias al *badge* de la herramienta Codecov, en el readme del repositorio: https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ.
+* Se ha conseguido una cobertura de código con tests automáticos de más del 25%, en concreto un 71.56%. Esto se puede comprobar en el apartado <a href="#31">Estrategia y herramientas usadas para tests</a>, y además, gracias al *badge* de la herramienta Codecov, en el readme del repositorio: https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ.
 * El modelo de dominio utiliza adecuadamente los servicios, paquetes, interfaces reveladoras, aserciones, funciones libres de efectos secundarios, y se puede comprobar en el package <a href="https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/tree/master/src/main/java/es/unizar/smartcampuz/model">model</a> del código del proyecto.
 * El estilo cartográfico de los edificios en el servicio de tipo WMS refleja el tipo de uso de cada espacio pudiéndose ver en la pantalla <a href="#25">Estado actual de la aplicación</a>.
 
 **Sobresaliente**
 * La funcionalidad obligatoria elegida es la cuatro, como es puede ver en el apartado <a href="#24">Pila de producto en su estado actual</a>.
 * La arquitectura del sistema es hexagonal como se puede apreciar en el orden de las capas en la sección <a href="#26">Arquitectura del sistema y aspectos interesantes sobre la implementación y el despliegue</a>, en la cual se puede ver que, por ejemplo, la capa de infraestructura queda arriba, en medio la de aplicación y abajo la de modelo.
-* Se ha dejado para el segundo sprint que el servicio de mapas WMS se haya teselado y se use así desde el cliente.
+* El servicio de mapas de WMS se ha teselado, y se usa así desde el cliente, como se puede ver durante la ejecución de la aplicación y en la página de la wiki <a href="https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Teselado">Teselado</a>.
 
 # ANEXO I: Bocetos de GUI
 <a name="anexo1" />
