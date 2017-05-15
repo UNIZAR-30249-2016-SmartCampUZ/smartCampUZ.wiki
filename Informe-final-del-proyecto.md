@@ -313,9 +313,9 @@ Para finalizar, se presenta el diagrama de *burnup* correspondiente al primer la
 ## 3.7. Velocidad del equipo
 <a name="37" />
 
-Dado que el equipo sólo ha llevado a cabo un sprint, y por tanto sólo se tienen datos de éste, se ha decidido tomar datos históricos de proyectos anteriores en los que han participado 3 de los 4 miembros del equipo. De esta forma, tenemos unos datos aproximados para calcular un rango de velocidades, el cual se desechará una vez se tengan suficientes datos del equipo actual para calcular una velocidad más precisa.
+El equipo completó un total de 6 entradas de pila durante el primer sprint, lo que corresponde a 47 puntos de historia según las estimaciones realizadas durante la planificación. Por otro lado, durante el segundo sprint se completaron otras 8 entradas más de la pila, que según las estimaciones correspondían a 32 puntos de historia. En total, suman 14 entradas de pila y 79 puntos de historia para el primer lanzamiento.
 
-Se han tomado como datos históricos las velocidades de 28 y 47 puntos de historia, los cuales se han sumado a los 47 puntos de historia del sprint actual para realizar la media. Mediante el cálculo de una distribución normal al 95% de confianza, se ha concluido que el rango de velocidades del equipo es de entre 23 y 59 puntos de historia (calculados como la media de los 3 datos +- la desviación típica [8.96]*2).
+Son estos datos los que se han tomado (47 y 32 PH) como velocidades del equipo para calcular la velocidad media de éste para cada sprint. Para ello, se ha calculado una distribución normal al 95% de confianza y se ha concluido que el rango de velocidades es de entre 24,5 y 54,5 puntos de historia (calculados como la media de los 2 datos +- la desviación típica [7,5]*2).
 
 ## 3.8. Resultados de la retrospectiva
 <a name="38" />
