@@ -42,7 +42,7 @@ Las funcionalidades actuales con sus respectivas GUI se pueden ver en el siguien
 
 # 8. Listar reservas
 <a name="8" />
-[[images/captures/8_listar_reserva.PNG]]
+[[images/captures/8_listar_reservas.PNG]]
 
 # 9. Aprobar o denegar reservas
 <a name="9" />
