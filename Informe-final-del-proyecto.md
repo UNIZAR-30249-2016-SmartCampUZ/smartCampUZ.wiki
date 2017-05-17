@@ -151,21 +151,31 @@ V **Asignar trabajador a un feedback (5)**
 - El usuario administrador podrá asignar un trabajador existente en el sistema a un *feedback* cuando el estado del mismo es Asignado. Esto se hará desde la parte derecha de la pantalla, una vez que se pulse sobre un *feedback*.
 - El sistema permitirá asignar un trabajador existente en el sistema a un *feedback* desde el menú que aparece una vez que pulse sobre un *feedback* en la parte derecha de la pantalla.
 
-X **Listar incidencias asignadas a worker (S)**
+V **Listar incidencias asignadas a worker (S)**
 - El sistema permitirá listar las incidencias que tiene asignadas un trabajador. Se mostrará un listado permanente en la parte derecha de la pantalla del trabajador
 - El usuario trabajador dispondrá de una lista con las incidencias que se le asignan. 
 
-X **Indicar tarea hecha/problema (S)**
-- El sistema permitirá que una *feedback* se almacene como finalizado, bien porque ha sido completado, bien porque ha surgido un problema y no se puede arreglar. 
+V **Indicar tarea hecha/problema (S)**
+- El sistema permitirá que un *feedback* se almacene como finalizado, bien porque ha sido completado, o bien porque ha surgido un problema y no se puede arreglar. 
 - El usuario administrador podrá marcar el estado de un *feedback* como Hecho ó Notificado, indicando que ese *feedback* no se debería seguir procesando. 
 
-X **Solicitar reserva de aula (L)**
+V **Solicitar reserva de aula (L)**
+- El sistema permitirá la reserva de aulas por parte de usuarios que dispongan de correo electrónico.
+- El sistema dispondrá de una interfaz intuitiva en la mitad derecha de la pantalla donde el usuario tendrá disponible un sistema de calendario y horas para reservar un aula en el horario que desee. 
+- El sistema dispondrá de una política sobre horarios de apertura/cierre del campus en los que no se podrán reservar aulas. 
+- El usuario deberá hacer click sobre una estancia del campus para tener acceso al listado de horas disponibles para dicha estancia.
+- El usuario deberá proporcionar su correo electrónico al igual que una descripción del uso que va a hacer de la estancia.   
 
-X **Mandar correo de confirmación (S)**
+V **Aprobar/denegar reserva de aula (M)**
+- El sistema deberá permitir al administrador aprobar/denegar solicitudes pendientes de reserva de aulas.
+- El administrador deberá disponer de un listado con todas las solicitudes de reservas sin resolver.
+- El sistema debe eliminar aquellas solicitudes de reserva de aula incompatibles con otra que acaba de ser aprobada por el administrador. 
 
-X **Aprobar/denegar reserva de aula (M)**
+V **Mandar correo de confirmación (S)**
+- El sistema deberá enviar un correo para notificar al usuario de la aprobación/denegación de una reserva tanto cuando el administrador apruebe/deniegue dicha reserva como cuando el administrador apruebe una reserva que es incompatible con otras. 
 
-X **Teselar el servicio de mapas WMS (M)**
+V **Teselar el servicio de mapas WMS (M)**
+- El sistema debe servir los mapas del campus mediante un servicio de teselado WMS. 
 
 ## 2.5 Estado actual de la aplicación
 <a name="25" />
@@ -320,7 +330,8 @@ Son estos datos los que se han tomado (47 y 32 PH) como velocidades del equipo p
 ## 3.8. Resultados de la retrospectiva
 <a name="38" />
 
-Teniendo en cuenta que la retrospectiva se ha realizado entre los cuatro miembros del equipo Scrum y, tomando como unidades de medida el 0, 1 y 2 (siendo el 0 un valor negativo y el 2 un valor positivo), se han valorado los siguientes aspectos del proyecto durante el primer Sprint:  
+### 3.8.1. Primer Sprint
+Teniendo en cuenta que la retrospectiva se realizó entre los cuatro miembros del equipo Scrum y, tomando como unidades de medida el 0, 1 y 2 (siendo el 0 un valor negativo y el 2 un valor positivo), se valoraron los siguientes aspectos del proyecto durante el primer Sprint:  
  
  - Se ha observado que el proyecto cuenta con la existencia de suficientes test unitarios automáticos. Al tener como requisito obligatorio de la asignatura la cobertura de al menos un 25% del código mediante tests unitarios automáticos, desde un principio la mayor parte del código que se ha desarrollado ha sido respaldado por sus respectivos tests, lográndo una cobertura actual del 65%. Por lo tanto, el equipo decidió valorar esta directiva con un 8/8. 
  - La métrica del diseño simple de la aplicación ha sido valorada con un 6/8 puesto que, aunque el equipo es consciente de que gracias a la constante refactorización que se ha ido haciendo, el diseño y estructura final del proyecto ha resultado bastante simple e intuitivo, no todos han coincidido en que se pueda seguir o entender a la perfección.
@@ -339,6 +350,13 @@ Teniendo en cuenta que la retrospectiva se ha realizado entre los cuatro miembro
  - En cuanto a la existencia, calidad y uso de un canal de comunicación, todos los miembros del equipo han concluído que tanto el grupo de Whatsapp del que disponía el equipo como el hecho de que los miembros del equipo coincidían físicamente todos los días en la universidad han hecho posible que la comunicación se lleve a cabo de una manera fácil y efectiva. No obstante, no se ha obtenido la máxima puntuación puesto que hubo ocasiones en las que algún miembro del equipo pasaba por alto ciertas menciones en el grupo de Whatsapp. Por ello, se ha valorado con un 7/8. 
  - Por último, la existencia, calidad y uso de herramientas Scrum ha sido valorada con la máxima puntuación (8/8) ya que el proceso Scrum se ha seguido rigurósamente. Además, para todas las fases del mismo se han empleado herramientas como el proyecto de Git, una aplicación móvil para estimar las tareas y entradas de la pila e incluso el uso de post-its para planificar el sprint y hacer grooming de la pila.
 
+### 3.8.2. Segundo Sprint
+Teniendo en cuenta que la retrospectiva se realizó entre los cuatro miembros del equipo Scrum y utilizando el mismo sistema de autoevaluación que en el Sprint anterior, se valoraron los siguientes aspectos del proyecto durante el segundo Sprint: 
+
+-La propiedad colectiva, aunque durante este Sprint ha mejorado (pasándo del 1/8 a 3/8), sigue siendo un punto bajo para el equipo. No obstante, al igual que en el Sprint anterior, esto no resulta un problema ya que debido a la forma de trabajo autoimpuesta en el equipo, algunos integrantes conocen más algunas tecnologías y otros dominan más otras.
+-Al igual que en el primer Sprint también, los test de aceptación han obtenido una valoración de 0/8 puesto que no son requisito y no se van a implementar.
+-Este segundo Sprint ha tenido la peculiaridad de que se ha desarrollado durante el segundo cuatrimestre del curso y por tanto la Semana Santa estaba justo en medio. Es por ello que durante esos días libres el equipo fue capaz de dedicarle mucho más tiempo al proyecto y por lo tanto la métrica de ritmo uniforme se ha visto afectada, pasándo de un 7 a un 6 sobre 8. No obstante, no es un factor negativo; el equipo fue capaz gracias a eso de terminar tareas en menos tiempo que en el Sprint anterior. Además, el ritmo del trabajo también se ha visto sesgado por la necesidad de los integrantes de avanzar con sus TFGs, al tratarse del último curso de la carrera.
+-La visibilidad del proyecto pasa a valorarse en un 3 sobre 8 y viene relacionado con el punto anterior. Debido a los factores anteriormente mencionados, se mantuvieron menos reuniones que las del Sprint anterior lo que desembocó en algunas ocasiones en desconcierto acerca del estado del proyecto. No obstante, por el grupo de Whatsapp el equipo intentó actualizar más frecuentemente las tareas que se iban completando. Además, en este Sprint, se ha hecho un uso más estricto del tablero Kanban de GIT y por tanto en todo momento se veían reflejadas aquellas tareas en progreso, realizadas y por hacer. 
 
 ## 3.9. Medidas que se llevarán a cabo para mejorar
 <a name="39" />
@@ -363,6 +381,7 @@ Pese a que se ha detectado que las estimaciones se han desviado del tiempo inver
 *Visibilidad del proyecto:*  
 La razón de una calificación tan baja en este apartado se debe a que en determinados momentos, no todos los miembros del equipo eran conscientes del estado actual del proyecto debido a una falta de feedback en las tareas que se iban realizando. Se propone como medida que el equipo se comprometa a actualizar periódicamente el tablero canvan del proyecto en GitHub. Además, como una medida alternativa se propone realizar una reunión semanal los lunes, presencial o por Skype, para responder preguntas del tipo: ¿Qué se ha hecho a lo largo de la semana? ¿Qué se va a hacer esta semana? ¿Alguna dificultad?
 
+Las anteriores medidas corresponden al primer Sprint. El segundo no necesita una amplia explicación puesto que los puntos cuya valoración ha sido menor de la aceptada (tomando como un resultado razonable un 6/8) han tenido sus causas en circumstancias ajenas al equipo, debiéndose más al entorno de trabajo y las fechas en las que se ha desarrollado el proyecto. Como un posible aspecto de mejora sobre el segundo Sprint se podría considerar la realización de alguna reunión guía para dejar sentadas las bases sobre las tecnologías a usar en el proyecto y la instrucción de los integrantes en el desarrollo de prototipos con dichas tecnologías, que sirva de punto de inicio para un autoaprendizaje más fácil y sencillo.
 # 4. Conclusiones
 <a name="4" />
 
