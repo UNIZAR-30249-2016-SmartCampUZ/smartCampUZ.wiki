@@ -21,7 +21,7 @@ La primera de ellas era prescindir totalmente de su relación y referenciar al W
 La segunda opción era una relación bidireccional que permitiera la navegabilidad desde ambos puntos. Si bien era interesante dicha posibilidad, no era necesaria en este momento así que tampoco se optó por esta.
 
 Finalmente la tercera opción y la que fue escogida por equipo fue dotar de navegabilidad desde el Report al Worker ya que era una relación más intuitiva y que iba a ser necesaria en un futuro temprano.
-
+### Diagrama
 [[images/diagrams/Modelo.png]]
 
 <a name="2" />
@@ -36,7 +36,13 @@ También es interesante el papel que juega GeoServer, que ofrece una API propia 
 ### Exposición de Razones
 Las decisiones han sido escasas ya que la arquitectura hexagonal dicta claramente las responsabilidades de los elementos dada su naturaleza. La única decisión que se afrontó en este aspecto fue entre la externalización de la persistencia en dos sistemas de bases de datos diferentes, uno para GeoServer y otro para el servicio web, o su implementación en una misma. Finalmente se optó por la segunda opción debido a su sencillez de implementación. No obstante una posible mejora sería utilizar los SGDBs específicos más adecuados por su rendimiento en función de las necesidades.
 
+Ambos diagramas representan el mismo nivel de abstracción en componentes pero de diferencian en el detalle de sus conectores.
+
+### Diagrama de alto nivel
 [[images/diagrams/Bajo nivel - Diagrama CyC.png]]
+
+### Diagrama de bajo nivel
+[[images/diagrams/Bajo nivel - Diagrama CyCv2.png]]
 
 <a name="3" />
 
@@ -48,4 +54,5 @@ En esta vista se puede apreciar el despliegue de la aplicación siendo Spring el
 ### Exposición de Razones
 Como se ha comentado en el punto anterior, la principal decisión es con respecto a los sistemas de persistencia decidiendo implementar en una primera fase un servidor *single node* no escalable pero dejando abierta la posibilidad de reemplazar el sistema de almacenamiento de una forma sencilla.
 
+### Diagrama
 [[images/diagrams/Despliegue.png]]
