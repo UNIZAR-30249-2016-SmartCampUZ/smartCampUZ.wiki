@@ -2,10 +2,10 @@
 
 El diseño de la aplicación se ha realizado siguiendo el patrón Cliente/Servidor con una interfaz HTTP orientada a procedimientos. Las tecnologías que se han decidido implementar son: *Spring Framework* como contenedor de la aplicación web por todas sus facilidades y posibilidades de extensión. *JUnit4* como framework de testing. *Gradle* para automatizar la construcción de la aplicación. *AngularJS* como framework de forntend. *Hibernate* como framework de persistencia que encapsula el acceso a la base de datos *PostgreSQL*, escogida por su soporte para datos y búsquedas espaciales. *GeoServer* como servidor de imágenes georeferenciadas. *TravisCI* como herramienta de testing automática junto con *Codecov*, ambas usadas en entornos de integración continua.
 
-1.1 <a href="#1">Modelo de clases - Vista de módulos</a>
-1.2 <a href="#2">Visión general del sistema - Vista de CyC</a>
-1.3 <a href="#3">Paquetes - Vista de módulos</a>
-1.4 <a href="#4">Despliegue - Vista de distribución</a>
+1. <a href="#1">Modelo de clases - Vista de módulos</a>
+1. <a href="#2">Visión general del sistema - Vista de CyC</a>
+1. <a href="#3">Paquetes - Vista de módulos</a>
+1. <a href="#4">Despliegue - Vista de distribución</a>
 
 <a name="1" />
 
@@ -44,7 +44,10 @@ Esta vista es especialmente interesante debido a que muestra la clara organizaci
 También es interesante el papel que juega GeoServer, que ofrece una API propia que es usada automáticamente por el front-end para visualizar los mapas de forma transparente para el usuario.
 
 ### Interfaces
-- [Geoserver](http://docs.geoserver.org/stable/en/user/rest)
+- [Geo API](http://docs.geoserver.org/stable/en/user/rest)
+- [RESTful API](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/API-web)
+- [App Interface (*application* package)](https://unizar-30249-2016-smartcampuz.github.io/)
+- [Model Interface (*model* package)](https://unizar-30249-2016-smartcampuz.github.io/)
 
 
 ### Exposición de Razones
@@ -82,4 +85,4 @@ En esta vista se puede apreciar el despliegue de la aplicación siendo Spring el
 Como se ha comentado en el punto anterior, la principal decisión es con respecto a los sistemas de persistencia decidiendo implementar en una primera fase un servidor *single node* no escalable pero dejando abierta la posibilidad de reemplazar el sistema de almacenamiento de una forma sencilla.
 
 ### Diagrama
-[[images/diagrams/Diagrama de paquetes.png]]
+[[images/diagrams/Despliegue.png]]
