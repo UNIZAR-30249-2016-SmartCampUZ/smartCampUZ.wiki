@@ -7,3 +7,6 @@
 
 # Admin dashboard
 [[images/gui/Admin.PNG]]
+
+# Worker dashboard
+[[images/gui/Worker.PNG]]
