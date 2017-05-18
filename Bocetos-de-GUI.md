@@ -8,5 +8,5 @@
 # Admin dashboard
 [[images/gui/Admin.PNG]]
 
-# Admin dashboard
+# Worker dashboard
 [[images/gui/Worker.PNG]]
