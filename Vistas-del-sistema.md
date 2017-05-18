@@ -66,7 +66,7 @@ Ambos diagramas representan el mismo nivel de abstracción en componentes pero d
 ## 1.3 Paquetes - Vista de módulos
 
 ### Descripción de la vista
-En esta vista de aprecia la organización de la aplicación completa en paquetes respetando las tres capas de la arquitectura exagonal desde el enfoque del código estático. El detalle de los módulos pertenecientes a la capa del Modelo se ha expuesto previamente en el apartado <a href="#1">Modelo de datos - Vista de módulos</a>.
+En esta vista se aprecia la organización en paquetes de la aplicación completa respetando las tres capas de la arquitectura exagonal desde el enfoque del código estático. El detalle de los módulos pertenecientes a la capa del Modelo se ha expuesto previamente en el apartado <a href="#1">Modelo de datos - Vista de módulos</a>.
 
 ### Exposición de Razones
 Poco cabe destacar en este apartado. Las relaciones de uso se han respetado adecuadamente de modo que las capas inferiores no están autorizadas a usar código de capas superiores habiéndose recurriendo a la inversión de dependencias para no incumplir este aspecto.
