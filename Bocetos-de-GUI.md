@@ -6,4 +6,11 @@
 [[images/gui/DashboardReport.PNG]]
 
 # Admin dashboard
-[[images/gui/Admin.PNG]]
+## List reports
+[[images/gui/AdminReport.PNG]]
+
+## List reservations
+[[images/gui/AdminReservation.PNG]]
+
+# Worker dashboard
+[[images/gui/Worker.PNG]]
