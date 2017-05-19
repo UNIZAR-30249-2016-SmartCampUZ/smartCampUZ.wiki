@@ -11,7 +11,7 @@ Documentación del software
 * [Vistas del sistema](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Vistas-del-sistema)
 * [API web](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/API-web)
 * [Estándares](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Est%C3%A1ndares)
-* [Manual de usuario](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Maual-de-usuario)
+* [Manual de usuario](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Manual-de-usuario)
 
 Configuración del mapa
 * [Teselado](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Teselado)
