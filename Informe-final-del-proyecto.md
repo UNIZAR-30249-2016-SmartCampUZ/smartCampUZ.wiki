@@ -151,30 +151,38 @@ V **Asignar trabajador a un feedback (5)**
 - El usuario administrador podrá asignar un trabajador existente en el sistema a un *feedback* cuando el estado del mismo es Asignado. Esto se hará desde la parte derecha de la pantalla, una vez que se pulse sobre un *feedback*.
 - El sistema permitirá asignar un trabajador existente en el sistema a un *feedback* desde el menú que aparece una vez que pulse sobre un *feedback* en la parte derecha de la pantalla.
 
-V **Listar incidencias asignadas a worker (S)**
+V **Listar incidencias asignadas a worker (2)**
 - El sistema permitirá listar las incidencias que tiene asignadas un trabajador. Se mostrará un listado permanente en la parte derecha de la pantalla del trabajador
 - El usuario trabajador dispondrá de una lista con las incidencias que se le asignan. 
 
-V **Indicar tarea hecha/problema (S)**
+V **Indicar tarea hecha/problema (3)**
 - El sistema permitirá que un *feedback* se almacene como finalizado, bien porque ha sido completado, o bien porque ha surgido un problema y no se puede arreglar. 
 - El usuario administrador podrá marcar el estado de un *feedback* como Hecho ó Notificado, indicando que ese *feedback* no se debería seguir procesando. 
 
-V **Solicitar reserva de aula (L)**
+V **Listar slots libres (8)**
+- El sistema permitirá listar las horas disponibles para su reserva de cada estancia sobre la que el usuario haga click.
+- El listado incluirá tanto las horas disponibles como las que no se pueden reservar, diferenciándo las segundas (resaltándolas en color rojo) de las primeras.
+
+V **Ver reservas pendientes (5)**
+- El sistema permitirá mostrar en pantalla las reservas de aulas pendientes de aprobar o denegar mediante un sencillo listado.
+- El usuario administrador podrá ver el listado de reservas pendientes desde la parte derecha de su interfaz.
+
+V **Solicitar reserva de aula (13)**
 - El sistema permitirá la reserva de aulas por parte de usuarios que dispongan de correo electrónico.
 - El sistema dispondrá de una interfaz intuitiva en la mitad derecha de la pantalla donde el usuario tendrá disponible un sistema de calendario y horas para reservar un aula en el horario que desee. 
 - El sistema dispondrá de una política sobre horarios de apertura/cierre del campus en los que no se podrán reservar aulas. 
 - El usuario deberá hacer click sobre una estancia del campus para tener acceso al listado de horas disponibles para dicha estancia.
 - El usuario deberá proporcionar su correo electrónico al igual que una descripción del uso que va a hacer de la estancia.   
 
-V **Aprobar/denegar reserva de aula (M)**
+V **Aprobar/denegar reserva de aula (8)**
 - El sistema deberá permitir al administrador aprobar/denegar solicitudes pendientes de reserva de aulas.
 - El administrador deberá disponer de un listado con todas las solicitudes de reservas sin resolver.
 - El sistema debe eliminar aquellas solicitudes de reserva de aula incompatibles con otra que acaba de ser aprobada por el administrador. 
 
-V **Mandar correo de confirmación (S)**
+V **Mandar correo de confirmación (1)**
 - El sistema deberá enviar un correo para notificar al usuario de la aprobación/denegación de una reserva tanto cuando el administrador apruebe/deniegue dicha reserva como cuando el administrador apruebe una reserva que es incompatible con otras. 
 
-V **Teselar el servicio de mapas WMS (M)**
+V **Teselar el servicio de mapas WMS (2)**
 - El sistema debe servir los mapas del campus mediante un servicio de teselado WMS. 
 
 ## 2.5 Estado actual de la aplicación
