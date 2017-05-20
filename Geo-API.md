@@ -11,7 +11,8 @@ GET /geoserver/gwc/service/wms
 service=WMS   
 request=GetMap   
 layers=Smart_CampUZ:**[mapID]**   
-styles=&format=image/png   
+styles=[null]
+format=image/png   
 transparent=true   
 version=1.1.0   
 continuousWorld=false   
