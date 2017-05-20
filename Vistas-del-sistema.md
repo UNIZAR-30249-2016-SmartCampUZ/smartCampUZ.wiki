@@ -44,7 +44,7 @@ Esta vista es especialmente interesante debido a que muestra la clara organizaci
 También es interesante el papel que juega GeoServer, que ofrece una API propia que es usada automáticamente por el front-end para visualizar los mapas de forma transparente para el usuario.
 
 ### Interfaces
-- [Geo API](http://docs.geoserver.org/stable/en/user/rest)
+- [Geo API](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/Geo-API)
 - [RESTful API](https://github.com/UNIZAR-30249-2016-SmartCampUZ/smartCampUZ/wiki/API-web)
 - [App Interface (*application* package)](https://unizar-30249-2016-smartcampuz.github.io/)
 - [Model Interface (*model* package)](https://unizar-30249-2016-smartcampuz.github.io/)
